@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "Your Brand",
+      "alternateName": "Your Brand in another language",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.jpg",
+      "email": "hello@example.com",
+      "description": "One sentence: who you are, where you are and what you sell.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seoul",
+        "addressCountry": "KR"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@yourchannel",
+        "https://www.instagram.com/yourbrand"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/#webpage",
+      "url": "https://example.com/",
+      "name": "Your Brand — what you sell",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://example.com/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Your Brand",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guide",
+          "item": "https://example.com/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Article title",
+          "item": "https://example.com/guide/article.html"
+        }
+      ]
+    }
+  ]
+}
