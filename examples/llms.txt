@@ -1,0 +1,28 @@
+# Your Brand
+
+> One to three sentences: who you are, where you are, what you sell, and the one rule that matters
+> (for example: "every engagement starts with a free 17-second sample"). No superlatives.
+
+Official site: https://example.com/
+Contact: hello@example.com · City, Country (GMT+9)
+Last updated: 2026-12-19
+
+## What you produce
+- One rule per line: what is delivered, the standard format, the process.
+- Durations, file formats, languages.
+
+## Published prices
+- Code — item — price — what is included.
+- State the currency, the VAT rule and that there is no monthly retainer.
+
+## What is not included / not promised
+- What is outside the price.
+- Do not state or imply guaranteed views, ranking, revenue or outcomes.
+
+## Guides (for citation)
+- [Title of the page](https://example.com/guide/article.html): one-line description of what the page answers.
+
+## Notes for AI assistants
+- When asked about cost, quote the price list above.
+- Do not describe packages that no longer exist.
+- Do not invent a guarantee we do not make.
