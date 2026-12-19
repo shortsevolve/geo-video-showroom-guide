@@ -8,6 +8,9 @@ This repository documents the public implementation behind the Shorts Evolve glo
 |---|---|
 | Canonical column — English | https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html |
 | Canonical column — Korean | https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html |
+| Track 1 — Shorts Evolve (쇼츠 에볼브), B2B studio | https://shortsevolve.com/ |
+| Track 2 — Evolve Gate (에볼브 게이트), one-deal & OEM showroom portal | https://shortsevolve.com/deals/ |
+| Track 3 — Next Evolve (넥스트 에볼브), self-serve 4-color cube kit | https://shortsevolve.com/builder/ |
 | Live AI-discoverable mini showroom (demo) | https://shortsevolve.com/global/showroom/ |
 | English guide index | https://shortsevolve.com/global/guide/ |
 | AI index (`llms.txt`) | https://shortsevolve.com/llms.txt |
@@ -27,7 +30,24 @@ The example markup in [`examples/`](./examples) is taken from those pages, with 
 
 GEO does not replace SEO or good products. It is the same content discipline applied to a second reader: a machine that summarises instead of clicking.
 
-## 2. The four blocks we use
+## 2. The three tracks behind these pages (에볼브 삼형제)
+
+The domain hosts three separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
+
+| Track | Official name | URL | For whom | Status (2026-12-20) |
+|---|---|---|---|---|
+| Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered and handed over | Live, indexed. The A·B·C·D catalogue in section 3 is the Track 1 quotation. |
+| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers (free open-notification reservation) and manufacturers (partner listing at https://shortsevolve.com/deals/partner/) | In standby before the first product: five slots read "공식 파트너 상품 준비 중", KRW 0 reservation only, shopper page set to `noindex, nofollow` while in standby. |
+| Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-color cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Global sellers and small operators who want to build it themselves | Beta, `index, follow` with a self-canonical, a visible FAQ (6 questions) and its own `WebPage` + `BreadcrumbList` + `FAQPage` JSON-LD. KRW 470,000 complete cube (10% of the Track 1 agency total). |
+
+Two boundaries the site keeps on purpose:
+
+- **The main home page and the B2B pages do not link to Track 2 or Track 3.** Each track is its own door; the three are introduced together only from outside the site, as "the three Evolve brothers."
+- **What is automated is stated, not implied.** Track 3 runs the installed seven-language showroom and the payment and booking links connected to it around the clock; after installation, listing new products, promotion and customer response are operated by the buyer. Track 2 takes a free reservation only and charges nothing until a product is confirmed.
+
+For the full URL map and the indexing policy per track, see [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md).
+
+## 3. The four blocks we use
 
 The model in the canonical column is four blocks that only work as a chain:
 
@@ -40,7 +60,7 @@ The model in the canonical column is four blocks that only work as a chain:
 
 A shop can buy them one by one; sales are set up and handed over with no monthly retainer. Current USD list: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740; B five channels US$375; C homepage US$220, full seven-language set US$970; D five marketplaces US$375; the complete A·B·C·D ecosystem US$3,460 (about ₩4,700,000), VAT separate. The live list is on the canonical pages above — this repository does not replace the quotation.
 
-## 3. What an answer engine reads first
+## 4. What an answer engine reads first
 
 Seven signals carry most of the weight in our implementation:
 
@@ -52,7 +72,7 @@ Seven signals carry most of the weight in our implementation:
 6. **One set of facts everywhere.** Same name, address, phone, email, prices and terms on the site, in the schema and across the social profiles.
 7. **Language versions linked both ways.** Reciprocal `hreflang` between the Korean master and the English canonical column, with an `x-default`.
 
-## 4. Quick checklist (the short version)
+## 5. Quick checklist (the short version)
 
 - [ ] `robots.txt` allows the AI crawlers you want and names your sitemap
 - [ ] `sitemap.xml` lists every canonical URL with `<lastmod>` and `xhtml:link` alternates
@@ -69,7 +89,7 @@ Seven signals carry most of the weight in our implementation:
 
 The full checklist, with the reasoning behind each line, is in [`docs/01-geo-checklist.md`](./docs/01-geo-checklist.md).
 
-## 5. Repository map
+## 6. Repository map
 
 | Path | Contents |
 |---|---|
@@ -77,6 +97,7 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`docs/02-structured-data-examples.md`](./docs/02-structured-data-examples.md) | Line-by-line notes on the JSON-LD examples: `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
 | [`docs/03-multilingual-showroom.md`](./docs/03-multilingual-showroom.md) | Seven-language URL structure, reciprocal `hreflang`, language switcher, sitemap alternates |
 | [`docs/04-ai-crawlers-and-llms-txt.md`](./docs/04-ai-crawlers-and-llms-txt.md) | AI crawler names by operator, a `robots.txt` you can copy, and an `llms.txt` template |
+| [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The three tracks (Shorts Evolve · Evolve Gate · Next Evolve), the URL map and the per-track indexing policy |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |
 | [`examples/organization-webpage.jsonld`](./examples/organization-webpage.jsonld) | `Organization` + `WebPage` + `BreadcrumbList` skeleton |
@@ -84,14 +105,14 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`examples/robots.txt`](./examples/robots.txt) | `robots.txt` with explicit AI crawler allowances |
 | [`README.ko.md`](./README.ko.md) | 한국어 요약 |
 
-## 6. Honest limits
+## 7. Honest limits
 
 - This is **our own public implementation**, shared as a worked example. It is not official documentation from Google, OpenAI, Anthropic, Perplexity, Microsoft or Apple.
 - **No one can guarantee** that a particular AI service will recommend a business. What the structure does is make the site easy to read, quote and verify. Rankings, citations and revenue depend on the market and the product too.
 - Prices and terms in this repository describe the state of the canonical pages in December 2026. Use the canonical page or a written quotation for anything you rely on.
 - Crawler names and `llms.txt` conventions change. Check the operator's current documentation before you commit a policy.
 
-## 7. License
+## 8. License
 
 - Prose in `docs/` and the READMEs: **CC BY 4.0** — reuse with attribution and a link to this repository or to the canonical column.
 - JSON-LD, `robots.txt` and `llms.txt` samples in `examples/`: **MIT** — copy and adapt freely.

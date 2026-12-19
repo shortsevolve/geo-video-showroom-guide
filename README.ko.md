@@ -16,6 +16,23 @@
 | 사이트맵 | https://shortsevolve.com/sitemap.xml |
 | 크롤러 정책 (`robots.txt`) | https://shortsevolve.com/robots.txt |
 
+## 에볼브 삼형제 (3트랙)
+
+한 도메인 아래에 세 갈래 트랙이 있습니다. 고객과 색인 상태는 다르지만, 약속하는 것과 약속하지 않는 것의 기준은 같습니다.
+
+| 트랙 | 공식명 | 주소 | 대상 | 상태 (2026-12-20) |
+|---|---|---|---|---|
+| 트랙 1 | **쇼츠 에볼브 (Shorts Evolve)** — B2B 도맡아 제작 스튜디오 | https://shortsevolve.com/ | 브랜드·병원·프랜차이즈 | 라이브·색인됨. 아래 A·B·C·D 단가표는 트랙 1의 견적 기준 |
+| 트랙 2 | **에볼브 게이트 (Evolve Gate)** — 글로벌 원딜·OEM 쇼룸 | https://shortsevolve.com/deals/ | 쇼핑객(무료 오픈 알림 예약)·제조사(입점: https://shortsevolve.com/deals/partner/) | 첫 상품 전 대기 중: 다섯 슬롯 "공식 파트너 상품 준비 중", 결제 0원 예약만, 쇼핑객 페이지는 대기 중 `noindex, nofollow` |
+| 트랙 3 | **넥스트 에볼브 (Next Evolve)** — 4색 큐브 셀프 디지털 쇼룸·마케팅 키트 | https://shortsevolve.com/builder/ | 직접 운영하려는 글로벌 셀러·소상공인 | 베타, `index, follow` + self-canonical, 화면 FAQ 6문항과 `WebPage`+`BreadcrumbList`+`FAQPage` JSON-LD. 완전체 47만 원(트랙 1 대행가의 1/10) |
+
+지키는 경계 두 가지:
+
+- **본진과 B2B 페이지는 트랙 2·3으로 링크하지 않습니다.** 세 트랙은 각자의 문이며, "에볼브 삼형제"로 함께 소개하는 것은 사이트 밖에서입니다.
+- **자동인 것은 먼저 밝힙니다.** 트랙 3에서 24시간 도는 것은 설치된 7개국어 쇼룸과 거기에 연결된 결제·예약 링크까지이고, 설치 후 새 상품 등록·홍보·고객 응대는 구매자가 직접 운영합니다. 트랙 2는 무료 예약만 받고 상품이 확정되기 전에는 비용을 받지 않습니다.
+
+전체 URL 지도와 트랙별 색인 정책은 [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md)에 있습니다.
+
 ## 핵심 요약 3줄
 
 - **검색의 변화:** 포털 키워드 1등(SEO)의 시대에서 **AI가 먼저 추천하고 인용하는 GEO(Generative Engine Optimization)** 의 시대로.
@@ -49,6 +66,7 @@
 | `docs/02-structured-data-examples.md` | JSON-LD 예제 해설 — `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
 | `docs/03-multilingual-showroom.md` | 7개 국어 URL 구조, 상호 `hreflang`, 언어 전환, 사이트맵 대체 링크 |
 | `docs/04-ai-crawlers-and-llms-txt.md` | 운영사별 AI 크롤러 이름, 복사해 쓰는 `robots.txt`, `llms.txt` 템플릿 |
+| `docs/05-three-tracks-architecture.md` | 에볼브 삼형제(쇼츠 에볼브·에볼브 게이트·넥스트 에볼브) URL 지도와 트랙별 색인 정책 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
