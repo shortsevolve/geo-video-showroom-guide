@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shortsevolve.com/#org",
+      "name": "Shorts Evolve",
+      "alternateName": "쇼츠 에볼브",
+      "url": "https://shortsevolve.com/global/",
+      "logo": "https://shortsevolve.com/hub/logo.jpg",
+      "email": "shortsevolve.ai@gmail.com",
+      "description": "Worldwide AI short-form video studio producing 22–25-second vertical video ads from a single photo or a one-line brief, subtitled for five short-form channels.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seoul",
+        "addressCountry": "KR"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@shortsevolvekr",
+        "https://www.instagram.com/shortsevolve",
+        "https://www.tiktok.com/@shortsevolve",
+        "https://www.facebook.com/profile.php?id=61597298396840"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html#article",
+      "headline": "Portal No. 1 Is Over: AI Recommends First, and the Customer Buys On the Spot in a Showroom of Their Own",
+      "description": "Why splitting video, website and marketing across three vendors breaks the path to a sale, and how Shorts Evolve designs A (17-second AI video), B (five channels), C (seven-language showroom and GEO) and D (Google Shopping feed) as one system.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://shortsevolve.com/#org"
+      },
+      "publisher": {
+        "@id": "https://shortsevolve.com/#org"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html"
+      },
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "@id": "https://shortsevolve.com/global/guide/"
+      },
+      "articleSection": "AI search & GEO",
+      "keywords": "GEO, Generative Engine Optimization, AI search, AI-readable showroom, JSON-LD, seven-language showroom, short-form video, 17-second video",
+      "about": {
+        "@type": "Service",
+        "name": "AI short-form video and GEO showroom production",
+        "provider": {
+          "@id": "https://shortsevolve.com/#org"
+        }
+      },
+      "translationOfWork": {
+        "@type": "Article",
+        "url": "https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html",
+        "inLanguage": "ko"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does it mean that portal No. 1 is over?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the buying journey increasingly starts with a question to an AI assistant rather than a keyword typed into a portal. The assistant names a few businesses and the buyer checks those, so being the page the assistant can read, quote and verify matters more than a single search ranking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is GEO (Generative Engine Optimization)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GEO, Generative Engine Optimization, is the practice of preparing a website and its surrounding pages so that AI answer engines such as ChatGPT, Perplexity, Gemini and Claude can find, read, quote and cite the business accurately. Where SEO competes for a place in a list of links, GEO aims to be one of the few sources an answer is built from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a 17-second video need a showroom?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 17-second video earns the first three seconds of attention, but it cannot answer the next question a buyer asks: what it costs, what is included and where to buy. The showroom is the page that carries those answers in a form both the buyer and an AI assistant can read, with the video embedded on the same page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the A·B·C·D blocks and how much do they cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A is short-form video: A-1 US$580 (2 main films plus one 17-second service film), A-2 US$1,160 and A-3 US$1,740. B is five social channels, US$75 each or US$375 for all five. C is the web and showroom suite: homepage C-1 US$220, link hub, mobile card, extra language and each checkout US$75, and the full seven-language set US$970. D is five global marketplaces, US$375 for all five. The complete A·B·C·D ecosystem is US$3,460 (about ₩4,700,000). VAT 10% is separate and there is no monthly retainer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why buy all four blocks from one studio instead of three separate vendors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the four blocks only work as a chain. The video is the hook, the channels distribute it, the showroom converts and gives AI a citable source, and the product feed puts the item into shopping results. Sold separately, each vendor stops at the edge of its own deliverable; one studio designs the hand-offs between them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes a page readable by an AI assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A page an AI assistant can quote usually has six things: crawl access for AI crawlers in robots.txt; structured data (JSON-LD) that matches the visible text — Organization, Article, FAQPage, Product, Offer and VideoObject; question-shaped headings with the answer in the first paragraph; tables with real numbers, units and dates; the same facts across the site and every social profile; and language versions joined by reciprocal hreflang, an llms.txt index and a sitemap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does the seven-language showroom cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Korean, English, Japanese, Chinese, Spanish, French and Hindi, with each page connected to the others by reciprocal hreflang links and a visible language switch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Shorts Evolve guarantee that ChatGPT or another AI will recommend us?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. No one can guarantee the answer of a particular AI service. What we promise is the structure that lets AI engines find and quote the site — the markup, the languages, the index files and the consistent facts — and the published terms on this page. Ranking, citations and revenue depend on the market and the product too, so we do not promise them as numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does an engagement start and what is free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every engagement starts with one free 17-second custom sample of your own brand, made before any payment, with storyboard approval before production. Request it at https://shortsevolve.com/global/#sample or email shortsevolve.ai@gmail.com. Replies come from Seoul (GMT+9), usually within one business day."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Shorts Evolve",
+          "item": "https://shortsevolve.com/global/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Global guide",
+          "item": "https://shortsevolve.com/global/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI-first showroom & GEO",
+          "item": "https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html"
+        }
+      ]
+    }
+  ]
+}
