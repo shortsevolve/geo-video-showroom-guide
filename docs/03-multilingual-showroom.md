@@ -1,6 +1,11 @@
-# 03 · The seven-language showroom
+# 03 · The multilingual showroom
 
-Our showroom and guide exist in seven languages:
+Our pages carry three sizes of language set, on purpose: the canonical guide
+column is a Korean/English pair, the LightShield brand pages run in seven
+languages (the table below), and the Evolve Gate shopper showroom runs in
+fourteen languages (section 7).
+
+The seven-language set:
 
 | Language | Code | Example path |
 |---|---|---|
@@ -74,6 +79,7 @@ The Korean page links back in the same way. A visitor (and a crawler) can walk t
 - Korean master sits at the root `/` (`/guide/…`).
 - English sits under `/global/` (`/global/guide/…`), with `hreflang="en"` and `og:locale` `en_US`, alternate `ko_KR`.
 - Brand pages that exist in all seven languages sit under `/tape/<code>/…` with reciprocal links among all seven.
+- The fourteen-language Evolve Gate showroom sits under `/deals/` and `/deals/{code}/` — one path per language, reciprocal `hreflang` plus `x-default` (section 7).
 - Never put a language in a query string (`?lang=en`) — it splits the canonical URL.
 
 ## 5. Keeping the facts equal
@@ -87,8 +93,40 @@ A translated page is a different page, not a different offer.
 
 ## 6. What to translate first
 
-If you cannot publish all seven at once, the order that paid off for us:
+If you cannot publish every language at once, the order that paid off for us:
 
 1. **The page that answers the price question** in English (buyers ask "how much" in every language).
 2. **The core column that explains the model** in English, with `translationOfWork` pointing back to the master.
 3. The brand or product page in the languages of the countries you actually ship to.
+
+## 7. The fourteen-language Evolve Gate showroom
+
+The shopper showroom at https://shortsevolve.com/deals/ is live in fourteen
+languages (as of 2026-12-22). Each language has its own path and canonical URL,
+and every one of the fourteen pages carries the same reciprocal `hreflang` set
+plus `x-default` (English):
+
+| # | Language | Code | Direction | Path |
+|---|---|---|---|---|
+| 1 | Korean | `ko` | LTR | `/deals/` |
+| 2 | English | `en` | LTR | `/deals/en/` |
+| 3 | Japanese | `ja` | LTR | `/deals/ja/` |
+| 4 | Chinese | `zh` | LTR | `/deals/zh/` |
+| 5 | Spanish | `es` | LTR | `/deals/es/` |
+| 6 | French | `fr` | LTR | `/deals/fr/` |
+| 7 | Hindi | `hi` | LTR | `/deals/hi/` |
+| 8 | German | `de` | LTR | `/deals/de/` |
+| 9 | Arabic | `ar` | RTL | `/deals/ar/` |
+| 10 | Portuguese | `pt` | LTR | `/deals/pt/` |
+| 11 | Italian | `it` | LTR | `/deals/it/` |
+| 12 | Thai | `th` | LTR | `/deals/th/` |
+| 13 | Indonesian | `id` | LTR | `/deals/id/` |
+| 14 | Vietnamese | `vi` | LTR | `/deals/vi/` |
+
+- The Arabic page is `<html lang="ar" dir="rtl">` and its layout mirrors.
+- `x-default` is https://shortsevolve.com/deals/en/.
+- The partner listing page (https://shortsevolve.com/deals/partner/) carries the
+  same fourteen `hreflang` alternates.
+- The full `hreflang` block, the sitemap alternates and a launch-day checklist
+  are in [`06-the-end-of-search-and-14-language-showroom.md`](./06-the-end-of-search-and-14-language-showroom.md).
+
