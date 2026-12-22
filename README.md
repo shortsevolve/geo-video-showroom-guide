@@ -30,20 +30,22 @@ The example markup in [`examples/`](./examples) is taken from those pages, with 
 
 GEO does not replace SEO or good products. It is the same content discipline applied to a second reader: a machine that summarises instead of clicking.
 
+**The End of Search (검색의 종말)** is the name we use for the shift behind this work: the ranked list of links stops being the only, or the main, door a buyer walks through; an assistant reads the structured pages and recommends. The practical answer is a showroom that states its facts in the buyer's language. Our Evolve Gate showroom runs in fourteen languages, and the checklist for it is in [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md).
+
 ## 2. The three tracks behind these pages (에볼브 삼형제)
 
 The domain hosts three separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
 
-| Track | Official name | URL | For whom | Status (2026-12-20) |
+| Track | Official name | URL | For whom | Status (2026-12-22) |
 |---|---|---|---|---|
 | Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered and handed over | Live, indexed. The A·B·C·D catalogue in section 3 is the Track 1 quotation. |
-| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers (free open-notification reservation) and manufacturers (partner listing at https://shortsevolve.com/deals/partner/) | In standby before the first product: five slots read "공식 파트너 상품 준비 중", KRW 0 reservation only, shopper page set to `noindex, nofollow` while in standby. |
+| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers and manufacturers (partner listing at https://shortsevolve.com/deals/partner/, live and `index, follow`) | Shopper showroom live in 14 languages, on hold before opening: the first listing is a 72-hour time deal for our own digital starter product, and the shopper page stays `noindex, nofollow` until the final review opens it. |
 | Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-color cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Global sellers and small operators who want to build it themselves | Beta, `index, follow` with a self-canonical, a visible FAQ (6 questions) and its own `WebPage` + `BreadcrumbList` + `FAQPage` JSON-LD. KRW 470,000 complete cube (10% of the Track 1 agency total). |
 
 Two boundaries the site keeps on purpose:
 
 - **The main home page and the B2B pages do not link to Track 2 or Track 3.** Each track is its own door; the three are introduced together only from outside the site, as "the three Evolve brothers."
-- **What is automated is stated, not implied.** Track 3 runs the installed seven-language showroom and the payment and booking links connected to it around the clock; after installation, listing new products, promotion and customer response are operated by the buyer. Track 2 takes a free reservation only and charges nothing until a product is confirmed.
+- **What is automated is stated, not implied.** Track 3 runs the installed 14-language showroom and the payment and booking links connected to it around the clock; after installation, listing new products, promotion and customer response are operated by the buyer. Track 2's shopper page stays closed to indexing until the first listing opens.
 
 For the full URL map and the indexing policy per track, see [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md).
 
@@ -55,10 +57,10 @@ The model in the canonical column is four blocks that only work as a chain:
 |---|---|---|
 | **A · AI video** | A 17-second vertical hero video, plus 22–25-second main films and 30–45-second service films. 9:16, 1080×1920, subtitles burned in and as a separate file. | The hook that earns the first 3 seconds. |
 | **B · Five channels** | YouTube, Instagram, TikTok, Facebook, Threads — the same master cut to each channel's ratio, cover, title and tags; profile, description, contact details and hours made identical. | Distribution, and the same facts everywhere an assistant may look. |
-| **C · Showroom & GEO** | A homepage / mini showroom in seven languages (Korean, English, Japanese, Chinese, Spanish, French, Hindi) with question-shaped headings, tables, FAQ, JSON-LD, `llms.txt`, sitemap and reciprocal `hreflang`. | The citable source and the place a buyer checks the price and buys. |
+| **C · Showroom & GEO** | A homepage / mini showroom in fourteen languages (Korean, English, Japanese, Chinese, Spanish, French, Hindi, German, Arabic (RTL), Portuguese, Italian, Thai, Indonesian, Vietnamese) with question-shaped headings, tables, FAQ, JSON-LD, `llms.txt`, sitemap and reciprocal `hreflang`. | The citable source and the place a buyer checks the price and buys. |
 | **D · Google Shopping feed** | A standard product feed and `Product` / `Offer` structured data connected to Merchant Center and five global marketplaces. | Product cards in search and shopping results. |
 
-A shop can buy them one by one; sales are set up and handed over with no monthly retainer. Current USD list: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740; B five channels US$375; C homepage US$220, full seven-language set US$970; D five marketplaces US$375; the complete A·B·C·D ecosystem US$3,460 (about ₩4,700,000), VAT separate. The live list is on the canonical pages above — this repository does not replace the quotation.
+A shop can buy them one by one; sales are set up and handed over with no monthly retainer. Current USD list: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740; B five channels US$375; C homepage US$220, 14-language showroom add-on US$450, full C set (14 languages) US$970; D five marketplaces US$375; the complete A·B·C·D ecosystem US$3,460 (about ₩4,700,000), VAT separate. The live list is on the canonical pages above — this repository does not replace the quotation.
 
 ## 4. What an answer engine reads first
 
@@ -95,9 +97,10 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 |---|---|
 | [`docs/01-geo-checklist.md`](./docs/01-geo-checklist.md) | 25-point GEO checklist (crawl, structured data, content, languages, consistency, verification) |
 | [`docs/02-structured-data-examples.md`](./docs/02-structured-data-examples.md) | Line-by-line notes on the JSON-LD examples: `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
-| [`docs/03-multilingual-showroom.md`](./docs/03-multilingual-showroom.md) | Seven-language URL structure, reciprocal `hreflang`, language switcher, sitemap alternates |
+| [`docs/03-multilingual-showroom.md`](./docs/03-multilingual-showroom.md) | Multilingual URL structure, reciprocal `hreflang`, language switcher, sitemap alternates — including the 14-language Evolve Gate showroom |
 | [`docs/04-ai-crawlers-and-llms-txt.md`](./docs/04-ai-crawlers-and-llms-txt.md) | AI crawler names by operator, a `robots.txt` you can copy, and an `llms.txt` template |
 | [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The three tracks (Shorts Evolve · Evolve Gate · Next Evolve), the URL map and the per-track indexing policy |
+| [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) | The End of Search: why the 14-language GEO showroom is the unit now, the `hreflang`/sitemap blocks, a launch-day checklist and the honest limits |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |
 | [`examples/organization-webpage.jsonld`](./examples/organization-webpage.jsonld) | `Organization` + `WebPage` + `BreadcrumbList` skeleton |
