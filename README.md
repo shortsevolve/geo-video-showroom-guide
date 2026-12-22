@@ -10,7 +10,8 @@ This repository documents the public implementation behind the Shorts Evolve glo
 | Canonical column — Korean | https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html |
 | Track 1 — Shorts Evolve (쇼츠 에볼브), B2B studio | https://shortsevolve.com/ |
 | Track 2 — Evolve Gate (에볼브 게이트), one-deal & OEM showroom portal | https://shortsevolve.com/deals/ |
-| Track 3 — Next Evolve (넥스트 에볼브), self-serve 4-color cube kit | https://shortsevolve.com/builder/ |
+| US export column — English (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
+| US export column — Korean (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
 | Live AI-discoverable mini showroom (demo) | https://shortsevolve.com/global/showroom/ |
 | English guide index | https://shortsevolve.com/global/guide/ |
 | AI index (`llms.txt`) | https://shortsevolve.com/llms.txt |
@@ -32,20 +33,21 @@ GEO does not replace SEO or good products. It is the same content discipline app
 
 **The End of Search (검색의 종말)** is the name we use for the shift behind this work: the ranked list of links stops being the only, or the main, door a buyer walks through; an assistant reads the structured pages and recommends. The practical answer is a showroom that states its facts in the buyer's language. Our Evolve Gate showroom runs in fourteen languages, and the checklist for it is in [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md).
 
-## 2. The three tracks behind these pages (에볼브 삼형제)
+The latest live column applies the same method to US export: **[US Export Marketing for Korean SMEs: 17-Second Shorts Before the Amazon Listing, a 14-Language Product Showroom and a US LLC in One Stop](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html)** (Korean: https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html), with the repository notes in [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md).
 
-The domain hosts three separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
+## 2. The two tracks behind these pages
 
-| Track | Official name | URL | For whom | Status (2026-12-22) |
+The domain hosts two separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
+
+| Track | Official name | URL | For whom | Status (2026-12-23) |
 |---|---|---|---|---|
 | Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered and handed over | Live, indexed. The A·B·C·D catalogue in section 3 is the Track 1 quotation. |
-| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers and manufacturers (partner listing at https://shortsevolve.com/deals/partner/, live and `index, follow`) | Shopper showroom live in 14 languages, on hold before opening: the first listing is a 72-hour time deal for our own digital starter product, and the shopper page stays `noindex, nofollow` until the final review opens it. |
-| Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-color cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Global sellers and small operators who want to build it themselves | Beta, `index, follow` with a self-canonical, a visible FAQ (6 questions) and its own `WebPage` + `BreadcrumbList` + `FAQPage` JSON-LD. KRW 470,000 complete cube (10% of the Track 1 agency total). |
+| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers and manufacturers (partner listing at https://shortsevolve.com/deals/partner/, live and `index, follow`) | Shopper showroom live in 14 languages and `index, follow` since 2026-12-22: the first listing is a 72-hour time deal for our own digital starter product (regular KRW 200,000 → KRW 99,000, VAT separate; USD 75), 2026-12-23 09:00 – 2026-12-26 09:00 KST, free reservation with 0 won upfront. |
 
 Two boundaries the site keeps on purpose:
 
-- **The main home page and the B2B pages do not link to Track 2 or Track 3.** Each track is its own door; the three are introduced together only from outside the site, as "the three Evolve brothers."
-- **What is automated is stated, not implied.** Track 3 runs the installed 14-language showroom and the payment and booking links connected to it around the clock; after installation, listing new products, promotion and customer response are operated by the buyer. Track 2's shopper page stays closed to indexing until the first listing opens.
+- **The main home page and the B2B pages do not link to Track 2.** Each track is its own door; the two are introduced together only from outside the site.
+- **A closed shelf is not indexed.** Track 2's shopper page stayed `noindex, nofollow` while its shelves were empty; the `noindex` came off in the same change that opened the first listing, together with its sitemap and `llms.txt` entries.
 
 For the full URL map and the indexing policy per track, see [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md).
 
@@ -99,7 +101,8 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`docs/02-structured-data-examples.md`](./docs/02-structured-data-examples.md) | Line-by-line notes on the JSON-LD examples: `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
 | [`docs/03-multilingual-showroom.md`](./docs/03-multilingual-showroom.md) | Multilingual URL structure, reciprocal `hreflang`, language switcher, sitemap alternates — including the 14-language Evolve Gate showroom |
 | [`docs/04-ai-crawlers-and-llms-txt.md`](./docs/04-ai-crawlers-and-llms-txt.md) | AI crawler names by operator, a `robots.txt` you can copy, and an `llms.txt` template |
-| [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The three tracks (Shorts Evolve · Evolve Gate · Next Evolve), the URL map and the per-track indexing policy |
+| [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The two tracks (Shorts Evolve · Evolve Gate), the URL map and the per-track indexing policy |
+| [`docs/07-us-export-amazon-showroom-llc.md`](./docs/07-us-export-amazon-showroom-llc.md) | US export for Korean SMEs: six steps before an Amazon US listing, the 17.00-second structure, the 14-language product showroom, US LLC · EIN · address · mail assistant, and the US Entry All-in-One (KRW 10,000,000, 5:3:2) |
 | [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) | The End of Search: why the 14-language GEO showroom is the unit now, the `hreflang`/sitemap blocks, a launch-day checklist and the honest limits |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |

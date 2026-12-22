@@ -10,32 +10,34 @@
 |---|---|
 | 영문 정본 칼럼 | https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html |
 | 국문 본질 칼럼 | https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html |
+| 미국 수출 칼럼 — 영문 (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
+| 미국 수출 칼럼 — 국문 (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
 | AI가 읽는 미니 쇼룸 (라이브 데모) | https://shortsevolve.com/global/showroom/ |
 | 영문 가이드 목록 | https://shortsevolve.com/global/guide/ |
 | AI 색인 (`llms.txt`) | https://shortsevolve.com/llms.txt |
 | 사이트맵 | https://shortsevolve.com/sitemap.xml |
 | 크롤러 정책 (`robots.txt`) | https://shortsevolve.com/robots.txt |
 
-## 에볼브 삼형제 (3트랙)
+## 두 트랙
 
-한 도메인 아래에 세 갈래 트랙이 있습니다. 고객과 색인 상태는 다르지만, 약속하는 것과 약속하지 않는 것의 기준은 같습니다.
+한 도메인 아래에 두 갈래 트랙이 있습니다. 고객과 색인 상태는 다르지만, 약속하는 것과 약속하지 않는 것의 기준은 같습니다.
 
-| 트랙 | 공식명 | 주소 | 대상 | 상태 (2026-12-22) |
+| 트랙 | 공식명 | 주소 | 대상 | 상태 (2026-12-23) |
 |---|---|---|---|---|
 | 트랙 1 | **쇼츠 에볼브 (Shorts Evolve)** — B2B 도맡아 제작 스튜디오 | https://shortsevolve.com/ | 브랜드·병원·프랜차이즈 | 라이브·색인됨. 아래 A·B·C·D 단가표는 트랙 1의 견적 기준 |
-| 트랙 2 | **에볼브 게이트 (Evolve Gate)** — 글로벌 원딜·OEM 쇼룸 | https://shortsevolve.com/deals/ | 쇼핑객·제조사(입점: https://shortsevolve.com/deals/partner/ — 라이브, `index, follow`) | 쇼핑객 쇼룸은 14개국어로 라이브. 오픈 전 대기 중: 첫 상품은 자사 디지털 스타터 제품의 72시간 타임딜이고, 쇼핑객 페이지는 최종 검수로 문이 열릴 때까지 `noindex, nofollow` |
-| 트랙 3 | **넥스트 에볼브 (Next Evolve)** — 4색 큐브 셀프 디지털 쇼룸·마케팅 키트 | https://shortsevolve.com/builder/ | 직접 운영하려는 글로벌 셀러·소상공인 | 베타, `index, follow` + self-canonical, 화면 FAQ 6문항과 `WebPage`+`BreadcrumbList`+`FAQPage` JSON-LD. 완전체 47만 원(트랙 1 대행가의 1/10) |
+| 트랙 2 | **에볼브 게이트 (Evolve Gate)** — 글로벌 원딜·OEM 쇼룸 | https://shortsevolve.com/deals/ | 쇼핑객·제조사(입점: https://shortsevolve.com/deals/partner/ — 라이브, `index, follow`) | 쇼핑객 쇼룸 14개국어 라이브 · 2026-12-22부터 `index, follow`. 첫 상품은 자사 디지털 스타터 제품의 72시간 타임딜(정가 200,000원 → 타임딜 99,000원, 부가세 별도 · US$75), 2026-12-23 09:00 ~ 12-26 09:00 KST, 선결제 0원 무료 예약 |
 
 지키는 경계 두 가지:
 
-- **본진과 B2B 페이지는 트랙 2·3으로 링크하지 않습니다.** 세 트랙은 각자의 문이며, "에볼브 삼형제"로 함께 소개하는 것은 사이트 밖에서입니다.
-- **자동인 것은 먼저 밝힙니다.** 트랙 3에서 24시간 도는 것은 설치된 14개국어 쇼룸과 거기에 연결된 결제·예약 링크까지이고, 설치 후 새 상품 등록·홍보·고객 응대는 구매자가 직접 운영합니다. 트랙 2의 쇼핑객 페이지는 첫 상품이 열릴 때까지 색인을 닫아 둡니다.
+- **본진과 B2B 페이지는 트랙 2로 링크하지 않습니다.** 두 트랙은 각자의 문이며, 함께 소개하는 것은 사이트 밖에서입니다.
+- **빈 진열대는 색인하지 않습니다.** 트랙 2의 쇼핑객 페이지는 진열대가 비어 있는 동안 `noindex, nofollow`로 두었고, 첫 상품이 열리는 변경과 같은 커밋에서 `noindex`를 떼며 사이트맵·`llms.txt`에 올렸습니다.
 
 전체 URL 지도와 트랙별 색인 정책은 [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md)에 있습니다.
 
 ## 핵심 요약 3줄
 
 - **검색의 변화:** 포털 키워드 1등(SEO)의 시대에서 **AI가 먼저 추천하고 인용하는 GEO(Generative Engine Optimization)** 의 시대로. **「검색의 종말(The End of Search)」** — 검색 결과 목록이 손님의 유일한 문이 아니게 된 시대에는, 손님의 언어로 사실을 말하는 쇼룸이 답입니다 ([`docs/06`](./docs/06-the-end-of-search-and-14-language-showroom.md)).
+- **미국 수출 적용 예:** [중소기업 미국 수출 마케팅 가이드](https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html) · [English](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html) · [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md)
 - **따로 맡기면 끊기는 동선:** 영상·홈페이지·마케팅을 세 곳에 따로 맡기면 비용은 커지고, 고객이 와도 구매로 이어지지 않습니다.
 - **해답 A·B·C·D:** A(17초 AI 영상) · B(5채널 확산) · C(14개국어 쇼룸·GEO) · D(구글 쇼핑 피드)를 한 몸으로 설계합니다.
 
@@ -66,7 +68,8 @@
 | `docs/02-structured-data-examples.md` | JSON-LD 예제 해설 — `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
 | `docs/03-multilingual-showroom.md` | 다국어 URL 구조, 상호 `hreflang`, 언어 전환, 사이트맵 대체 링크 — 14개국어 에볼브 게이트 쇼룸 포함 |
 | `docs/04-ai-crawlers-and-llms-txt.md` | 운영사별 AI 크롤러 이름, 복사해 쓰는 `robots.txt`, `llms.txt` 템플릿 |
-| `docs/05-three-tracks-architecture.md` | 에볼브 삼형제(쇼츠 에볼브·에볼브 게이트·넥스트 에볼브) URL 지도와 트랙별 색인 정책 |
+| `docs/05-three-tracks-architecture.md` | 두 트랙(쇼츠 에볼브·에볼브 게이트) URL 지도와 트랙별 색인 정책 |
+| `docs/07-us-export-amazon-showroom-llc.md` | 중소기업 미국 수출 — 아마존 US 입점 전 6단계, 17.00초 구조, 14개국어 제품 쇼룸, 미국 법인(LLC)·EIN·주소·우편 비서, 미국 진출 올인원(1,000만 원·5:3:2) |
 | `docs/06-the-end-of-search-and-14-language-showroom.md` | 「검색의 종말」과 14개국어 GEO 쇼룸 — 14개 언어 `hreflang`·사이트맵 블록, 오픈 당일 점검표, 솔직한 한계 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
