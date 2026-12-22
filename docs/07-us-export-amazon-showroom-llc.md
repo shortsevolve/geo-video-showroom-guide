@@ -116,25 +116,18 @@ See also [`03-multilingual-showroom.md`](./03-multilingual-showroom.md) and [`06
 
 Formation is handled through a US licensed registered agent and formation partner, with filing assistance. **This is not legal or tax advice.** Choice of state, tax and visa questions should be discussed with a licensed attorney or tax professional.
 
-## 7. US Entry All-in-One — KRW 10,000,000 (VAT separate)
+## 7. US Entry All-in-One — scope and terms (VAT separate)
 
-| Part | Amount | Included |
-|---|---|---|
-| US LLC, address and mail assistant set-up | KRW 5,300,000 | US LLC formation + EIN set-up (US partner connection and filing assistance) · US business address and office address · mail receiving and scanning assistant · first-year registered agent and address maintenance |
-| Shorts Evolve complete ecosystem A·B·C·D | KRW 4,700,000 | A six films KRW 2.4M · B five channels KRW 0.5M · C 14-language showroom and GEO KRW 1.3M · D five marketplaces KRW 0.5M |
-| **Total** | **KRW 10,000,000** | VAT separate |
+| Part | Included |
+|---|---|
+| US LLC, address and mail assistant set-up | US LLC formation + EIN set-up (US partner connection and filing assistance) · US business address and office address · mail receiving and scanning assistant · first-year registered agent and address maintenance |
+| Shorts Evolve complete ecosystem A·B·C·D | A six films · B five channels · C 14-language showroom and GEO · D five marketplaces |
 
-**Payments — 5:3:2**
-
-| Stage | Share | Amount | When |
-|---|---|---|---|
-| First payment | 50% | KRW 5,000,000 | Before work starts |
-| Second payment | 30% | KRW 3,000,000 | When US LLC formation is confirmed |
-| Final payment | 20% | KRW 2,000,000 | After the videos and showroom are complete and reviewed |
+The scope, the terms — payment schedule and timing, the year-2 maintenance — and the price are quoted individually on inquiry.
 
 - **Schedule:** about 10 days — US LLC formation 5–7 days + production 5 days. The EIN usually arrives after that (2–6 weeks for a foreign person without an SSN).
 - **Handover:** clean video files, originals and web admin rights after the balance; US company documents and the EIN original file once the balance is paid in full.
-- **From year 2:** KRW 5,000,000 a year (about KRW 410,000 a month) — US company, address, mail and tax filing management KRW 2.6M + six basic films a year KRW 2.4M (one every two months). Extra films: KRW 800,000 for two, KRW 1.6M for four.
+- **From year 2:** maintenance covers US company, address, mail and tax filing management plus six basic films a year (one every two months); the cost is quoted individually on inquiry. Extra films: KRW 800,000 for two, KRW 1.6M for four.
 
 ## 8. Module catalogue (A·B·C·D, VAT separate)
 
