@@ -73,7 +73,7 @@ Korean/English pair (`ko` ↔ `en` ↔ `x-default`), and the LightShield brand
 pages run in seven languages (`ko, en, ja, zh, hi, es, fr`). The
 fourteen-language set is the **showroom layer**: the Evolve Gate shopper page,
 the partner listing page (https://shortsevolve.com/deals/partner/), the Track 1
-C-2 showroom add-on, and the showroom a Next Evolve builder installs.
+C-2 showroom add-on, and the US export column's 14-language product showroom.
 
 We do not translate everything just to raise a number. A translated page is a
 different page, not a different offer, and every language a site claims has to
@@ -138,7 +138,7 @@ Every one of the 14 URLs lists the same alternates in `sitemap.xml`
   every language.
 - **Same scope and same limits.** What is included, what is not, and what is
   not promised do not change when the language changes.
-- **Same names.** The official names of the three tracks and of each module
+- **Same names.** The official names of the two tracks and of each module
   appear in both languages in `<title>`, the JSON-LD, the sitemap and
   `llms.txt`.
 - **Same video facts.** `VideoObject` names the language of each subtitle or
