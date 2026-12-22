@@ -69,7 +69,7 @@
 | `docs/03-multilingual-showroom.md` | 다국어 URL 구조, 상호 `hreflang`, 언어 전환, 사이트맵 대체 링크 — 14개국어 에볼브 게이트 쇼룸 포함 |
 | `docs/04-ai-crawlers-and-llms-txt.md` | 운영사별 AI 크롤러 이름, 복사해 쓰는 `robots.txt`, `llms.txt` 템플릿 |
 | `docs/05-three-tracks-architecture.md` | 두 트랙(쇼츠 에볼브·에볼브 게이트) URL 지도와 트랙별 색인 정책 |
-| `docs/07-us-export-amazon-showroom-llc.md` | 중소기업 미국 수출 — 아마존 US 입점 전 6단계, 17.00초 구조, 14개국어 제품 쇼룸, 미국 법인(LLC)·EIN·주소·우편 비서, 미국 진출 올인원(1,000만 원·5:3:2) |
+| `docs/07-us-export-amazon-showroom-llc.md` | 중소기업 미국 수출 — 아마존 US 입점 전 6단계, 17.00초 구조, 14개국어 제품 쇼룸, 미국 법인(LLC)·EIN·주소·우편 비서, 미국 진출 올인원(구성·진행 조건은 문의 시 개별 맞춤 견적) |
 | `docs/06-the-end-of-search-and-14-language-showroom.md` | 「검색의 종말」과 14개국어 GEO 쇼룸 — 14개 언어 `hreflang`·사이트맵 블록, 오픈 당일 점검표, 솔직한 한계 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
