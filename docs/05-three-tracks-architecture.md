@@ -11,7 +11,7 @@ The main home page and the B2B pages **do not link** to Track 2. The separation 
 
 ## 1. URL map (state on 2026-12-23)
 
-Sitemap: 54 URLs at https://shortsevolve.com/sitemap.xml
+Sitemap: 57 URLs at https://shortsevolve.com/sitemap.xml (2026-12-23)
 
 **Track 1 — Shorts Evolve**
 
@@ -25,12 +25,17 @@ Sitemap: 54 URLs at https://shortsevolve.com/sitemap.xml
 | `/guide/us-export-amazon-showroom-llc.html` | Korean column — *US export for Korean SMEs: 17-second shorts, 14-language showroom and a US LLC* (2026-12-23) |
 | `/global/guide/us-export-amazon-showroom-llc.html` | **English edition of the US export column** (2026-12-23) |
 | `/global/showroom/` | Live AI-discoverable mini showroom demo (three concept listings, marked as demonstration samples, not for sale) |
-| `/hub/`, `/card/`, `/card/hospital/` | Link hub, mobile card, hospital card |
+| `/check/` | **AI 추천 진단서 (무료)** — pure-white, two-screen free AI recommendation score diagnosis (5-axis "inbody" score out of 100, labelled 참고용 시뮬레이션; one email field to request the precision report, free GEO digital card and 17-second sample) |
+| `/free/` | **Evolve Link (에볼브 링크)** — zero-cost entry, three tools: 40-second GEO self-check, 1-language GEO digital card, US · 14-country readiness check (`?tab=geo · card · global`) |
+| `/hub/`, `/card/`, `/card/hospital/` | Link hub (one face + four doors + free 17-second sample form), one-card digital business card (`.vcf` · QR), hospital card |
 | `/hospital/`, `/franchise/`, `/brand/` | Industry sub-landings with the same studio portfolio |
-| `/partner/` | Showroom partner recruitment (complete ecosystem) |
 | `/cube/` | Step-by-step module store (B five channels, C 14-language showroom, D global marketplaces) |
 | `/starter/` | Digital business card + 5-link link-hub launch bundle (KRW 99,000) |
-| `/tape/` and `/tape/{en,ja,zh,hi,es,fr}/` | LightShield brand pages in seven languages |
+| `/tape/` and `/tape/{en,ja,zh,hi,es,fr}/` | LightShield brand pages in seven languages — free pre-order (0 won, no deposit) and partner sign-up, one compact form |
+
+Not indexed, not in the sitemap: `/builder/` (Next Evolve, in preparation — `noindex, nofollow`), `/partner/` (`noindex, follow` redirect to `/cube/`), `/deals/sample-card/` and `/deals/sample-hub/` (`noindex, nofollow` demonstration samples).
+
+The 57-URL sitemap covers every canonical URL above and both Merchant Center feeds. The five-door reference — roles, comparison tables and FAQ — is [`docs/08`](./08-five-sites-and-geo-reference.md).
 
 **Track 2 — Evolve Gate**
 
@@ -63,7 +68,7 @@ The shopper page stayed `noindex, nofollow` and out of the sitemap while the she
 | File | Rule we follow |
 |---|---|
 | `robots.txt` | Explicit `Allow` for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Claude-Web, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Bingbot, Applebot-Extended, CCBot, meta-externalagent, Yeti, Daum. `Sitemap:` declared. |
-| `sitemap.xml` | 54 URLs, `lastmod`, `xhtml:link` alternates for the Korean/English pairs and the 14-language showroom. |
+| `sitemap.xml` | 57 URLs, `lastmod`, `xhtml:link` alternates for the Korean/English pairs and the 14-language showroom, including both Merchant Center feeds (`feed.xml`, `feed-en.xml`). |
 | `llms.txt` | Opens with **"The two tracks — official names"**: one line per track, with the official name in English and Korean, its URL, and what it is. Then the published module catalogue, the Evolve Gate section, the guides, and "Notes for AI assistants". |
 | IndexNow | Key file at the site root (`/<key>.txt`, HTTP 200) and one POST to `api.indexnow.org/indexnow` with the sitemap URL list. |
 
