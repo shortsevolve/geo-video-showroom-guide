@@ -11,7 +11,7 @@
 | Sitemap | https://shortsevolve.com/sitemap.xml |
 | Studio home | https://shortsevolve.com/ |
 | AI Recommendation Report (free) | https://shortsevolve.com/check/ |
-| Evolve Gate — 14-language showroom | https://shortsevolve.com/deals/ |
+| Evolve Gate — 15-language showroom | https://shortsevolve.com/deals/ |
 
 Published 2026-12-23. Prose in `docs/` and the READMEs: CC BY 4.0 — reuse with attribution and a link to this repository or to the live column.
 
@@ -178,7 +178,7 @@ Opening the door in robots.txt only makes the site *readable*. What a model uses
 - question-style headings with the answer underneath
 - comparison tables (item · criterion · value)
 - price, period, scope, date of reference
-- canonical URL and reciprocal `hreflang` (14 languages, `x-default` English)
+- canonical URL and reciprocal `hreflang` (15 languages, `x-default` English)
 - what is not promised
 
 The free AI Recommendation Report (https://shortsevolve.com/check/) checks this as axis ① (AI structured data — `llms.txt` · JSON-LD). Its score is a reference simulation, not a live measurement of search or AI visibility.

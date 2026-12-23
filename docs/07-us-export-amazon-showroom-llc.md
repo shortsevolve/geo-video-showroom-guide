@@ -1,6 +1,6 @@
-# 07 · US export for Korean SMEs: Amazon US listing, 17-second shorts, a 14-language showroom and a US LLC
+# 07 · US export for Korean SMEs: Amazon US listing, 17-second shorts, a 15-language showroom and a US LLC
 
-**A practical order for a Korean SME that has a product but no route to the US market: show it in a 17-second short, write it on a 14-language product showroom, list it on Amazon US and four more global marketplaces, and be ready to receive through a US company.**
+**A practical order for a Korean SME that has a product but no route to the US market: show it in a 17-second short, write it on a 15-language product showroom, list it on Amazon US and four more global marketplaces, and be ready to receive through a US company.**
 
 This document is the repository companion to the live column:
 
@@ -26,14 +26,14 @@ Five walls arrive before a product does:
 |---|---|---|
 | Order | "US LLC first, or Amazon first?" | One product photo, a 17-second video, and a showroom |
 | Visibility | "We listed on Amazon but nobody sees it" | Video and images for the listing, plus an official showroom |
-| Language | "Isn't one English page enough?" | A 14-language showroom with reciprocal `hreflang` |
+| Language | "Isn't one English page enough?" | A 15-language showroom with reciprocal `hreflang` |
 | Company | "How do the LLC, EIN and address work?" | A US partner connection and the required papers |
 | Cost and schedule | "What does it cost if I hire each separately?" | One combined scope and the payment order |
 
 Solved separately, each wall adds its own cost and its own delay. Solved in order, they become one road:
 
 1. **Show it** — a 17-second vertical short (9:16, 1080×1920).
-2. **Write it** — a 14-language product showroom that an answer engine can read and quote.
+2. **Write it** — a 15-language product showroom that an answer engine can read and quote.
 3. **List it** — Amazon US, Walmart, Alibaba.com, Rakuten, Shopee.
 4. **Receive it** — a US LLC, EIN, US business address and mail assistant.
 
@@ -55,7 +55,7 @@ The first two rows come **before** Amazon. A buyer often asks a search engine an
 2. **Tax interview and settlement** — a foreign seller without a US tax number submits tax information on a W-8BEN-series form and connects a settlement account.
 3. **Barcode (GTIN) and product data** — each product needs a barcode; title, images, attributes and price. Image rules differ by category.
 4. **Brand Registry** — brand protection and A+ content require brand registration; a US trademark registration may be asked for.
-5. **Video and A+ content** — where the 17-second short and the 14-language showroom do their work.
+5. **Video and A+ content** — where the 17-second short and the 15-language showroom do their work.
 6. **Advertising and reviews** — turn on ads and collect reviews. Sales, ranking and approval timing cannot be promised.
 
 Screens and requirements change; always check Amazon Seller Central's latest guidance. Of these six steps, what most SMEs skip is the 17-second short and the showroom **made before the listing**.
@@ -71,9 +71,9 @@ Screens and requirements change; always check Amazon Seller Central's latest gui
 | 12.0–14.0s | One action — where to go and what to ask for | One instruction only; two produce none |
 | 14.0–17.0s | End card — brand name, market, contact route | A name needs three seconds to be read and remembered |
 
-One master is used in three places: the Amazon listing and A+ content; five channels (YouTube Shorts, Instagram Reels, TikTok, Facebook, X or Threads), each cut to its own format; and the top of the 14-language showroom. Main films run 22–25 seconds, service films 30–45 seconds, the corporate brand film is a 63-second showreel — same first-frame rule, same end card. Production starts from a photo and one line: no shoot day, no cast, no location.
+One master is used in three places: the Amazon listing and A+ content; five channels (YouTube Shorts, Instagram Reels, TikTok, Facebook, X or Threads), each cut to its own format; and the top of the 15-language showroom. Main films run 22–25 seconds, service films 30–45 seconds, the corporate brand film is a 63-second showreel — same first-frame rule, same end card. Production starts from a photo and one line: no shoot day, no cast, no location.
 
-## 5. The 14-language product showroom
+## 5. The 15-language product showroom
 
 | Language | Code | Direction | | Language | Code | Direction |
 |---|---|---|---|---|---|---|
@@ -84,13 +84,14 @@ One master is used in three places: the Amazon listing and A+ content; five chan
 | Spanish | `es` | LTR | | Thai | `th` | LTR |
 | French | `fr` | LTR | | Indonesian | `id` | LTR |
 | Hindi | `hi` | LTR | | Vietnamese | `vi` | LTR |
+| Dutch | `nl` | LTR | | | | |
 
 Rules we keep on every language page:
 
 - One canonical URL per language, self-referencing.
 - Every page names every other page through reciprocal `hreflang`, plus `x-default` (English).
 - Arabic is `<html lang="ar" dir="rtl">` and its layout mirrors.
-- Same price, same scope, same limits and same names in all 14 languages.
+- Same price, same scope, same limits and same names in all 15 languages.
 
 The seven conditions of a showroom that an answer engine reads and quotes:
 
@@ -102,7 +103,7 @@ The seven conditions of a showroom that an answer engine reads and quotes:
 6. **The same facts everywhere** — site, structured data and social profiles.
 7. **Languages linked both ways** — reciprocal `hreflang` plus `x-default`.
 
-See also [`03-multilingual-showroom.md`](./03-multilingual-showroom.md) and [`06-the-end-of-search-and-14-language-showroom.md`](./06-the-end-of-search-and-14-language-showroom.md).
+See also [`03-multilingual-showroom.md`](./03-multilingual-showroom.md) and [`06-the-end-of-search-and-15-language-showroom.md`](./06-the-end-of-search-and-15-language-showroom.md).
 
 ## 6. US LLC formation — LLC · EIN · address · mail assistant
 
@@ -121,7 +122,7 @@ Formation is handled through a US licensed registered agent and formation partne
 | Part | Included |
 |---|---|
 | US LLC, address and mail assistant set-up | US LLC formation + EIN set-up (US partner connection and filing assistance) · US business address and office address · mail receiving and scanning assistant · first-year registered agent and address maintenance |
-| Shorts Evolve complete ecosystem A·B·C·D | A six films · B five channels · C 14-language showroom and GEO · D five marketplaces |
+| Shorts Evolve complete ecosystem A·B·C·D | A six films · B five channels · C 15-language showroom and GEO · D five marketplaces |
 
 The scope, the terms — payment schedule and timing, the year-2 maintenance — and the price are quoted individually on inquiry.
 
@@ -138,10 +139,10 @@ The scope, the terms — payment schedule and timing, the year-2 maintenance —
 | A-3 | 6 main films + one 40–45 second feature film | US$1,740 (₩2,400,000) |
 | B | Five social channels — YouTube · Instagram · TikTok · Facebook · X (Twitter) or Threads | US$75 each · US$375 all five |
 | C-1 | Homepage and mini showroom — 3–5 products | US$220 (₩300,000) |
-| C-2 | 14-language set add-on — KR · EN · JA · ZH · ES · FR · HI · DE · AR (RTL) · PT · IT · TH · ID · VI | US$450 (₩600,000; ₩900,000 including Korean) |
+| C-2 | 15-language set add-on — KR · EN · JA · ZH · ES · FR · HI · DE · AR (RTL) · PT · IT · TH · ID · VI · NL | US$450 (₩600,000; ₩900,000 including Korean) |
 | C-3 · C-4 | Domestic checkout · overseas checkout | US$75 each |
 | C-5 · C-6 | Mobile card · link hub | US$75 each |
-| C full set | C-1 to C-6, 14 languages + one 63-second corporate master showreel + custom logo and 5-second 3D motion logo | US$970 (₩1,300,000) |
+| C full set | C-1 to C-6, 15 languages + one 63-second corporate master showreel + custom logo and 5-second 3D motion logo | US$970 (₩1,300,000) |
 | D | Five global marketplaces — Amazon (US) · Walmart · Alibaba.com · Rakuten · Shopee | US$75 each · US$375 all five |
 | A·B·C·D | Complete ecosystem — A-3 + B five channels + C full set + D five marketplaces | US$3,460 (₩4,700,000) |
 
@@ -155,8 +156,8 @@ USD is converted at KRW 1,380 = US$1 and confirmed on the invoice. The Starter k
 
 ## 10. Frequently asked questions (short)
 
-- **What comes first?** One 17-second short and the frame of a 14-language product showroom, made from a product photo and one line. Then the listing and the ads have material on day one.
-- **Which languages?** The 14 above, linked by reciprocal `hreflang`, `x-default` English.
+- **What comes first?** One 17-second short and the frame of a 15-language product showroom, made from a product photo and one line. Then the listing and the ads have material on day one.
+- **Which languages?** The 15 above, linked by reciprocal `hreflang`, `x-default` English.
 - **What form does the US company take?** An LLC, formed through a US licensed registered agent and formation partner; filing assistance by Shorts Evolve. Not legal or tax advice.
 - **How long?** LLC 5–7 days, EIN 2–6 weeks (foreign person, no SSN), production 5 days; about 10 days in total.
 - **Do you guarantee revenue or listing approval?** No.

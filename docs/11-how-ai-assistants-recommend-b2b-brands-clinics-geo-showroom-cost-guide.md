@@ -1,6 +1,6 @@
-# 11 · How AI assistants recommend B2B brands and clinics — the 14-language GEO showroom and the published 2026 cost table
+# 11 · How AI assistants recommend B2B brands and clinics — the 15-language GEO showroom and the published 2026 cost table
 
-**A reference companion to the third column of the Shorts Evolve GEO Magazine (2026-12-24) — the first English edition. It sets out what an AI assistant reads before it recommends a B2B brand or a clinic, the five axes of the free AI Recommendation Report, what goes on each of the 14 language pages, the limits medical advertising places on clinic content in Korea, and the published 2026 module prices.**
+**A reference companion to the third column of the Shorts Evolve GEO Magazine (2026-12-24) — the first English edition. It sets out what an AI assistant reads before it recommends a B2B brand or a clinic, the five axes of the free AI Recommendation Report, what goes on each of the 15 language pages, the limits medical advertising places on clinic content in Korea, and the published 2026 module prices.**
 
 | | URL |
 |---|---|
@@ -9,7 +9,7 @@
 | Column 01 (Korean) | https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html |
 | Column 02 (Korean) | https://shortsevolve.com/magazine/ai-crawler-robots-llms-txt-guide.html |
 | AI Recommendation Report (free, English) | https://shortsevolve.com/check/?lang=en |
-| Evolve Gate — 14-language showroom (English) | https://shortsevolve.com/deals/en/ |
+| Evolve Gate — 15-language showroom (English) | https://shortsevolve.com/deals/en/ |
 | Digital business card (English) | https://shortsevolve.com/card/?lang=en |
 | English global site | https://shortsevolve.com/global/ |
 | Published price catalogue (English) | https://shortsevolve.com/global/guide/pricing-founding-member-offer.html |
@@ -44,12 +44,12 @@ Shorts Evolve published the free AI Recommendation Report on 2026-12-23 (`https:
 | Axis | Code | What it looks at | What a full score means |
 |---|---|---|---|
 | ① AI structured data | D-01 `llms.txt` · JSON-LD | `llms.txt` and JSON-LD (Organization, FAQPage, Article, VideoObject) that match the visible text | An engine can read the company name, industry and area mechanically |
-| ② Multilingual global coverage | D-02 14 languages | Pages in 14 languages including Korean, with reciprocal hreflang and one canonical per language | The brand can be found in 14 language markets at once |
+| ② Multilingual global coverage | D-02 15 languages | Pages in 15 languages including Korean, with reciprocal hreflang and one canonical per language | The brand can be found in 15 language markets at once |
 | ③ Short-form video citation evidence | D-03 VideoObject · A | A 17-second vertical video (1080×1920) and its VideoObject structured data | The answer can attach a video as its evidence |
 | ④ External channel · Google Shopping trust | D-04 B · D | Five social channels and a product feed (Product · Offer) repeating the same name and facts | The same facts are cross-verified across sources |
 | ⑤ Instant conversion · consultation path | D-05 card · link hub · consultation | Mobile card (.vcf), link hub and a consultation button joined into one path | One tap after the recommendation opens an enquiry, booking or payment |
 
-Bands on every axis: **0–39 at risk · 40–69 caution · 70–84 normal · 85–100 top tier**. Benchmark lines: reference average 50, normal 70, top tier 85. Overall score = average of the five axes; 85+ grade A, 70–84 grade B, 40–69 grade C, 39 or below grade D. The five axes map onto the four-colour cube: **A video · B five channels · C 14-language GEO showroom · D global marketplaces**.
+Bands on every axis: **0–39 at risk · 40–69 caution · 70–84 normal · 85–100 top tier**. Benchmark lines: reference average 50, normal 70, top tier 85. Overall score = average of the five axes; 85+ grade A, 70–84 grade B, 40–69 grade C, 39 or below grade D. The five axes map onto the four-colour cube: **A video · B five channels · C 15-language GEO showroom · D global marketplaces**.
 
 **Honest note.** The score is produced by a standard AI-recommendation structure diagnostic model from the company name and representative name entered. It is a **reference simulation**, not a live crawl of search or AI results. A deep-dive measurement report, prepared by the team and sent by email on request, is where measured results are shown.
 
@@ -64,7 +64,7 @@ Bands on every axis: **0–39 at risk · 40–69 caution · 70–84 normal · 85
 
 Clinics have a seventh constraint — medical advertising rules (section 5).
 
-## 4. The 14 languages and what goes on each language page
+## 4. The 15 languages and what goes on each language page
 
 | # | Language | Code | Note |
 |---|---|---|---|
@@ -82,10 +82,11 @@ Clinics have a seventh constraint — medical advertising rules (section 5).
 | 12 | Thai | `th` | |
 | 13 | Indonesian | `id` | |
 | 14 | Vietnamese | `vi` | |
+| 15 | Dutch | `nl` | |
 
 | Layer | Element | What the engine reads there |
 |---|---|---|
-| Language links | `<link rel="alternate" hreflang="…">` for all 14 + `x-default` English; one `rel="canonical"` per language | Which language version this is, and which URL is the original |
+| Language links | `<link rel="alternate" hreflang="…">` for all 15 + `x-default` English; one `rel="canonical"` per language | Which language version this is, and which URL is the original |
 | Page content | Question-style headings, one-sentence answers, comparison tables, FAQ as Q&A pairs | The exact sentence it can quote |
 | Structured data | JSON-LD: Organization · FAQPage · Article · VideoObject · Product and Offer | The same facts in machine-readable form |
 | Media | 17-second vertical video (1080×1920) with subtitles on the first screen, wrapped in VideoObject | Video as citation evidence |
@@ -95,7 +96,7 @@ Clinics have a seventh constraint — medical advertising rules (section 5).
 
 Rules: one canonical per language, reciprocal hreflang on every page, `x-default` in English, `llms.txt` never disagreeing with the page, and `robots.txt` open to the AI crawlers first (17 crawler tokens on shortsevolve.com — see [`docs/10`](./10-ai-crawlers-robots-llms-txt-design-guide.md)).
 
-Live examples: the Evolve Gate showroom (https://shortsevolve.com/deals/en/) runs in all 14 languages with reciprocal hreflang; the English global site is https://shortsevolve.com/global/; the English digital card is https://shortsevolve.com/card/?lang=en.
+Live examples: the Evolve Gate showroom (https://shortsevolve.com/deals/en/) runs in all 15 languages with reciprocal hreflang; the English global site is https://shortsevolve.com/global/; the English digital card is https://shortsevolve.com/card/?lang=en.
 
 ## 5. Clinics — staying inside medical advertising rules
 
@@ -109,16 +110,16 @@ In Korea, the **Medical Service Act** restricts how medical institutions may adv
 | State certifications, specialties and staff credentials that exist | Invent a credential, an award, a number of procedures or a "no pain" promise |
 | Use a doctor or staff member who has consented to appear | Use a generated person presented as a real doctor or patient |
 
-Process: the clinic's own reviewer signs off on the script before production; where a market requires pre-review, the video is held until approval exists. A clinic page that an assistant can quote states the plain inventory — name, address, departments, hours, how to book, what a first visit involves, and the credentials that actually exist — in all 14 languages. This is not legal advice.
+Process: the clinic's own reviewer signs off on the script before production; where a market requires pre-review, the video is held until approval exists. A clinic page that an assistant can quote states the plain inventory — name, address, departments, hours, how to book, what a first visit involves, and the credentials that actually exist — in all 15 languages. This is not legal advice.
 
 ## 6. The 17-second vertical video as citation evidence
 
-An answer engine cannot watch a video; it reads the words and the structured data around it. The video is built to be described: 9:16 vertical, 1080×1920 MP4, subtitles in 14 languages as standard, a hook in the first three seconds, an end card in the last three with the brand name and the contact path. Main films run 22–25 seconds; service films 17, 30–33 and 40–45 seconds by package.
+An answer engine cannot watch a video; it reads the words and the structured data around it. The video is built to be described: 9:16 vertical, 1080×1920 MP4, subtitles in 15 languages as standard, a hook in the first three seconds, an end card in the last three with the brand name and the contact path. Main films run 22–25 seconds; service films 17, 30–33 and 40–45 seconds by package.
 
 - Wrap it in `VideoObject`: `name`, `description`, `thumbnailUrl`, `uploadDate`, `duration`, `contentUrl` or `embedUrl`, `inLanguage`.
 - Put it on the first screen of the showroom, next to the sentence it proves.
 - Write the description and the transcript from the same script.
-- Subtitles are part of the evidence — 14-language subtitle files.
+- Subtitles are part of the evidence — 15-language subtitle files.
 
 This is axis ③ (D-03). Production detail: https://shortsevolve.com/global/guide/five-channel-production.html
 
@@ -132,13 +133,13 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 | | A-2 | 4 main films (22–25 s) + one 30–33 s service film | 1,600,000 | US$1,160 |
 | | A-3 | 6 main films (22–25 s) + one 40–45 s feature film | 2,400,000 | US$1,740 |
 | B. Five social channels | B-1 to B-5 | YouTube · Instagram · TikTok · Facebook · X (Twitter) or Threads — opened, connected, SEO/GEO baseline, operation handover | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
-| C. Web and 14-language showroom | C-1 | Homepage · mini showroom (green) | 300,000 | US$220 |
-| | C-2 | 14-language showroom add-on (Korean included) | 600,000 (14 languages together 900,000) | US$450 (14-language showroom to US$670) |
+| C. Web and 15-language showroom | C-1 | Homepage · mini showroom (green) | 300,000 | US$220 |
+| | C-2 | 15-language showroom add-on (Korean included) | 600,000 (15 languages together 900,000) | US$450 (15-language showroom to US$670) |
 | | C-3 | Domestic checkout — bank transfer, tax invoice, Korean PG | 100,000 | US$75 |
 | | C-4 | Overseas checkout — PayPal, overseas cards, Apple Pay | 100,000 | US$75 |
 | | C-5 | Mobile card (black) | 100,000 | US$75 |
 | | C-6 | Link hub (ivory) | 100,000 | US$75 |
-| C full set | C-1 to C-6 | All 14 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,300,000 | US$970 |
+| C full set | C-1 to C-6 | All 15 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,300,000 | US$970 |
 | D. Five global marketplaces | D-1 to D-5 | Amazon (US) · Walmart · Alibaba.com · Rakuten · Shopee | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
 
 **Example combinations**
@@ -159,7 +160,7 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 | KRW 10,000 product (Kmong · Jaenung) | 1:1 expert GEO precision diagnosis report + badge-free 1-language digital card | KRW 10,000 | Paid |
 | Evolve Gate Deal 01 (https://shortsevolve.com/deals/en/) | 7-language digital card + 5-link hub 1+1; No. 1–30 adds custom logo + 5-second 3D motion logo | KRW 99,000 · US$75 (regular KRW 200,000 · US$150) | US$0 free reservation |
 
-Evolve Gate Deal 01 is a 72-hour time deal (2026-12-23 09:00 – 2026-12-26 09:00 KST), first 100 reservations: No. 1–30 add a custom logo and a 5-second 3D motion logo; No. 31–100 get the base 1+1. The 7 languages on the card are Korean, English, Japanese, Chinese, Spanish, French and Hindi — a starter card, not the 14-language showroom. Deal 02 (custom logo + 5-second 3D motion logo, single item) is US$39 (regular US$79). No fake reviews: the page shows 0 reviews posted until a customer's production and delivery are complete and verified.
+Evolve Gate Deal 01 is a 72-hour time deal (2026-12-23 09:00 – 2026-12-26 09:00 KST), first 100 reservations: No. 1–30 add a custom logo and a 5-second 3D motion logo; No. 31–100 get the base 1+1. The 7 languages on the card are Korean, English, Japanese, Chinese, Spanish, French and Hindi — a starter card, not the 15-language showroom. Deal 02 (custom logo + 5-second 3D motion logo, single item) is US$39 (regular US$79). No fake reviews: the page shows 0 reviews posted until a customer's production and delivery are complete and verified.
 
 ## 8. Free checks in five steps
 
@@ -177,7 +178,7 @@ They quote pages whose facts they can read and cross-check; size alone does not 
 **Q. Is the AI Recommendation Report a real measurement?**
 No. The score is a reference simulation from a standard diagnostic model; a deep-dive measurement report is prepared by the team on request.
 
-**Q. How much does a 14-language GEO showroom cost?**
+**Q. How much does a 15-language GEO showroom cost?**
 C-1 US$220 (KRW 300,000) + C-2 US$450 (KRW 600,000) = US$670. Full C set C-1 to C-6: US$970 (KRW 1,300,000), including a 63-second master showreel, a custom logo and a 5-second 3D motion logo. VAT excluded; USD at KRW 1,380 = US$1.
 
 **Q. How long does production take?**
@@ -186,8 +187,8 @@ Five days from a confirmed brief (a weekend inside the run runs over the weekend
 **Q. Can a clinic advertise on video at all in Korea?**
 Yes, within the Medical Service Act. A clinic video may describe the clinic, departments, hours and location, show the space and the consultation process, and explain how to book. It may not claim a treatment result, show before-and-after or patient experience as persuasion, or compare clinics. Where pre-review is required, the video is held until approval exists. Not legal advice.
 
-**Q. Does the Evolve Gate ₩99,000 deal include the 14-language showroom?**
-No. Evolve Gate Deal 01 is a separate 72-hour time deal for a 7-language digital card, a 5-link hub, a custom logo and (No. 1–30) a 5-second 3D motion logo. The 14-language showroom is the C module.
+**Q. Does the Evolve Gate ₩99,000 deal include the 15-language showroom?**
+No. Evolve Gate Deal 01 is a separate 72-hour time deal for a 7-language digital card, a 5-link hub, a custom logo and (No. 1–30) a 5-second 3D motion logo. The 15-language showroom is the C module.
 
 ## 10. Honest limits
 

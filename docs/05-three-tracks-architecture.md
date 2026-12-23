@@ -6,7 +6,7 @@ Shorts Evolve (쇼츠 에볼브) runs three tracks under one studio on one domai
 |---|---|---|---|
 | Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered |
 | Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers (free reservation, 0 won upfront) and manufacturers (partner listing) |
-| Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-colour cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Buyers who install and operate their own 14-language showroom |
+| Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-colour cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Buyers who install and operate their own 15-language showroom |
 
 The main home page and the B2B pages **do not link** to Track 2 or Track 3. The separation is deliberate: each track has a different buyer, and mixing them on the studio pages would create a promise the studio does not make.
 
@@ -23,14 +23,14 @@ Sitemap: 62 URLs at https://shortsevolve.com/sitemap.xml (2026-12-24)
 | `/guide/` and `/global/guide/` | Guide indexes (Korean 6 guides, English 6 guides) |
 | `/guide/irreplaceable-ai-geo-showroom.html` | Korean canonical column — *Portal No. 1 Is Over* |
 | `/global/guide/irreplaceable-ai-geo-showroom.html` | **English canonical column** — *Portal No. 1 Is Over: AI Recommends First and the Customer Buys On the Spot* |
-| `/guide/us-export-amazon-showroom-llc.html` | Korean column — *US export for Korean SMEs: 17-second shorts, 14-language showroom and a US LLC* (2026-12-23) |
+| `/guide/us-export-amazon-showroom-llc.html` | Korean column — *US export for Korean SMEs: 17-second shorts, 15-language showroom and a US LLC* (2026-12-23) |
 | `/global/guide/us-export-amazon-showroom-llc.html` | **English edition of the US export column** (2026-12-23) |
 | `/global/showroom/` | Live AI-discoverable mini showroom demo (three concept listings, marked as demonstration samples, not for sale) |
 | `/check/` | **AI 추천 진단서 (무료)** — pure-white, two-screen free AI recommendation score diagnosis (5-axis "inbody" score out of 100, labelled 참고용 시뮬레이션; one email field to request the precision report, free GEO digital card and 17-second sample) |
-| `/free/` | **Evolve Link (에볼브 링크)** — zero-cost entry, three tools: 40-second GEO self-check, 1-language GEO digital card, US · 14-country readiness check (`?tab=geo · card · global`) |
+| `/free/` | **Evolve Link (에볼브 링크)** — zero-cost entry, three tools: 40-second GEO self-check, 1-language GEO digital card, US · 15-country readiness check (`?tab=geo · card · global`) |
 | `/hub/`, `/card/`, `/card/hospital/` | Link hub (one face + four doors + free 17-second sample form), one-card digital business card (`.vcf` · QR), hospital card |
 | `/hospital/`, `/franchise/`, `/brand/` | Industry sub-landings with the same studio portfolio |
-| `/cube/` | Step-by-step module store (B five channels, C 14-language showroom, D global marketplaces) |
+| `/cube/` | Step-by-step module store (B five channels, C 15-language showroom, D global marketplaces) |
 | `/starter/` | Digital business card + 5-link link-hub launch bundle (KRW 99,000) |
 | `/tape/` and `/tape/{en,ja,zh,hi,es,fr}/` | LightShield brand pages in seven languages — free pre-order (0 won, no deposit) and partner sign-up, one compact form |
 
@@ -42,10 +42,10 @@ The 62-URL sitemap covers every canonical URL above, the Track 3 builder and bot
 
 | URL | What it is | Indexing |
 |---|---|---|
-| `/deals/` | Shopper page — live in 14 languages; 72-hour time deal open 2026-12-23 09:00 – 2026-12-26 09:00 KST (free reservation, 0 won upfront) | `index, follow`, in sitemap since 2026-12-22 |
-| `/deals/{en,ja,zh,es,fr,hi,de,ar,pt,it,th,id,vi}/` | The other 13 language versions of the shopper page; all 14 carry reciprocal `hreflang` plus `x-default` (English) | same policy as `/deals/` |
+| `/deals/` | Shopper page — live in 15 languages; 72-hour time deal open 2026-12-23 09:00 – 2026-12-26 09:00 KST (free reservation, 0 won upfront) | `index, follow`, in sitemap since 2026-12-22 |
+| `/deals/{en,ja,zh,es,fr,hi,de,ar,pt,it,th,id,vi,nl}/` | The other 15 language versions of the shopper page; all 15 carry reciprocal `hreflang` plus `x-default` (English) | same policy as `/deals/` |
 | `/deals/starter-1plus1/`, `/deals/logo-3d-motion/` | Landing pages for the two time-deal listings (starter 1+1 KRW 99,000 · logo + 5s 3D motion logo KRW 49,000) | `index, follow`, in sitemap |
-| `/deals/partner/` | Supplier partner page — direct contract, 0% consignment fee, listing fee 0, twice-monthly settlement, 10-second listing form; 14 `hreflang` alternates | `index, follow`, in sitemap |
+| `/deals/partner/` | Supplier partner page — direct contract, 0% consignment fee, listing fee 0, twice-monthly settlement, 10-second listing form; 15 `hreflang` alternates | `index, follow`, in sitemap |
 | `/deals/privacy/`, `/deals/terms/` | Privacy policy and terms | in sitemap |
 | `/deals/feed.xml`, `/deals/feed-en.xml` | Google Merchant Center feeds (RSS 2.0 + `g:` namespace; KRW and USD; 2 items, `in_stock`) | in sitemap |
 
@@ -53,7 +53,7 @@ The 62-URL sitemap covers every canonical URL above, the Track 3 builder and bot
 
 | URL | What it is | Indexing |
 |---|---|---|
-| `/builder/` | Self-serve 4-colour cube builder: C 14-language showroom & GEO builder (KRW 130,000, 7-day free trial), A video design kit (KRW 40,000/film), B 5-channel kit (KRW 10,000/channel), D 5 marketplaces (KRW 10,000 each · 5 for KRW 50,000); complete cube KRW 470,000, VAT separate. The page is Korean (`ko` · `x-default`) and outputs a 14-language showroom as a single HTML file | `index, follow`, in sitemap (`lastmod` 2026-12-23) |
+| `/builder/` | Self-serve 4-colour cube builder: C 15-language showroom & GEO builder (KRW 130,000, 7-day free trial), A video design kit (KRW 40,000/film), B 5-channel kit (KRW 10,000/channel), D 5 marketplaces (KRW 10,000 each · 5 for KRW 50,000); complete cube KRW 470,000, VAT separate. The page is Korean (`ko` · `x-default`) and outputs a 15-language showroom as a single HTML file | `index, follow`, in sitemap (`lastmod` 2026-12-23) |
 | `/builder/처음_시작하기.html` | Large-type start guide for buyers (three steps, three common blockers) | supporting page |
 
 ## 2. The indexing policy per track
@@ -73,14 +73,14 @@ The shopper page stayed `noindex, nofollow` and out of the sitemap while the she
 
 ### Track 3 — index once the builder is open
 
-`/builder/` stayed out of the sitemap and `noindex` while it was in preparation. It opened on 2026-12-23 and the `noindex` came off with the page's own `FAQPage`, `BreadcrumbList` and `WebPage` JSON-LD, its sitemap entry and its `llms.txt` lines. The page says plainly what it is and is **not**: a self-serve kit that installs a 14-language showroom (the connected payment and booking links run 24 hours), not a service that does the marketing for the buyer.
+`/builder/` stayed out of the sitemap and `noindex` while it was in preparation. It opened on 2026-12-23 and the `noindex` came off with the page's own `FAQPage`, `BreadcrumbList` and `WebPage` JSON-LD, its sitemap entry and its `llms.txt` lines. The page says plainly what it is and is **not**: a self-serve kit that installs a 15-language showroom (the connected payment and booking links run 24 hours), not a service that does the marketing for the buyer.
 
 ## 3. The files every track shares
 
 | File | Rule we follow |
 |---|---|
 | `robots.txt` | Explicit `Allow` for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Claude-Web, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Bingbot, Applebot-Extended, CCBot, meta-externalagent, Yeti, Daum. `Sitemap:` declared. |
-| `sitemap.xml` | 62 URLs, `lastmod`, `xhtml:link` alternates for the Korean/English pairs and the 14-language showroom, including both Merchant Center feeds (`feed.xml`, `feed-en.xml`). |
+| `sitemap.xml` | 62 URLs, `lastmod`, `xhtml:link` alternates for the Korean/English pairs and the 15-language showroom, including both Merchant Center feeds (`feed.xml`, `feed-en.xml`). |
 | `llms.txt` | Opens with a `Site map — the five live doors + brand page` table, then **"The three tracks — official names"**: one line per track, with the official name in English and Korean, its URL, and what it is. Then the published module catalogue, the Evolve Gate section, the guides, and "Notes for AI assistants". |
 | IndexNow | Key file at the site root (`/<key>.txt`, HTTP 200) and one POST to `api.indexnow.org/indexnow` with the sitemap URL list. |
 
