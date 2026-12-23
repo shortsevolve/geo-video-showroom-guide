@@ -10,6 +10,11 @@ This repository documents the public implementation behind the Shorts Evolve glo
 | Canonical column — Korean | https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html |
 | Track 1 — Shorts Evolve (쇼츠 에볼브), B2B studio | https://shortsevolve.com/ |
 | Track 2 — Evolve Gate (에볼브 게이트), one-deal & OEM showroom portal | https://shortsevolve.com/deals/ |
+| Track 2 — supplier partner listing (14 languages) | https://shortsevolve.com/deals/partner/ |
+| ③ Free AI recommendation diagnosis — AI 추천 진단서 (2026-12-23) | https://shortsevolve.com/check/ |
+| ③ Evolve Link — zero-cost entry, 3 tools | https://shortsevolve.com/free/ |
+| ④ Digital business card · link hub | https://shortsevolve.com/card/ · https://shortsevolve.com/hub/ |
+| ⑤ LightShield brand page (7 languages) | https://shortsevolve.com/tape/ |
 | US export column — English (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
 | US export column — Korean (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
 | Live AI-discoverable mini showroom (demo) | https://shortsevolve.com/global/showroom/ |
@@ -50,6 +55,20 @@ Two boundaries the site keeps on purpose:
 - **A closed shelf is not indexed.** Track 2's shopper page stayed `noindex, nofollow` while its shelves were empty; the `noindex` came off in the same change that opened the first listing, together with its sitemap and `llms.txt` entries.
 
 For the full URL map and the indexing policy per track, see [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md).
+
+### The five live doors (2026-12-23)
+
+One domain, five live doors. A visitor may arrive through any of them; each door is self-contained and states the same studio facts. The 57-URL `sitemap.xml` and `llms.txt` list all five.
+
+| Door | URLs | Core role | Languages | Indexing |
+|---|---|---|---|---|
+| ① **Main site (본진)** — Shorts Evolve | `/` · `/global/` · `/cube/` · `/guide/` · `/hospital/` · `/franchise/` · `/brand/` | Deep-emerald AI film studio — A·B·C·D catalogue (US$3,460 complete ecosystem), 63-second showreel, three GEO·AEO films, contract standards and FAQ, free 17-second sample form | KO + EN | `index, follow` |
+| ② **Global showroom (에볼브 게이트)** — Evolve Gate | `/deals/` (14 languages) · `/deals/partner/` (14 languages) · `/deals/starter-1plus1/` · `/deals/logo-3d-motion/` | 14-language shopper showroom — 72-hour time deal KRW 99,000 (US$75) / Deal 02 KRW 49,000 (US$39), free reservation 0 won upfront; supplier partner listing — free, 0% consignment fee, twice-monthly settlement | 14 + `x-default` | `index, follow` |
+| ③ **Diagnostic room (순백 A4)** — AI 추천 진단서 (무료) · Evolve Link | `/check/` · `/free/` | Free 5-axis AI recommendation "inbody" score (≈1 minute, labelled 참고용 시뮬레이션) + free GEO digital card and 17-second sample request; `/free/` — 40-second GEO self-check, 1-language GEO digital card, US · 14-country readiness check | KO | `index, follow` |
+| ④ **Card & hub (웜 아이보리)** | `/card/` · `/hub/` · `/card/hospital/` | One-card digital business card (한유진, Head of Production) with `.vcf` and QR; a one-page link hub — one face, four doors, free 17-second sample form | KO | `index, follow` |
+| ⑤ **Brand page** — LightShield | `/tape/` (+ `en/ ja/ zh/ hi/ es/ fr/`) | Night-safety retro-reflective tape — free pre-order (0 won, no deposit), partner sign-up, one compact form | 7 | `index, follow` |
+
+A staging path, `/builder/` (Next Evolve), is in preparation, `noindex, nofollow` and outside the sitemap. The full reference — the five doors, **old-era homepage vs GEO-ready page in four differences**, **a large marketplace listing vs a 14-language GEO showroom**, and the FAQ an AI assistant quotes — is in [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) (Korean: [`docs/08-five-sites-and-geo-reference.ko.md`](./docs/08-five-sites-and-geo-reference.ko.md)).
 
 ## 3. The four blocks we use
 
@@ -104,6 +123,7 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The two tracks (Shorts Evolve · Evolve Gate), the URL map and the per-track indexing policy |
 | [`docs/07-us-export-amazon-showroom-llc.md`](./docs/07-us-export-amazon-showroom-llc.md) | US export for Korean SMEs: six steps before an Amazon US listing, the 17.00-second structure, the 14-language product showroom, US LLC · EIN · address · mail assistant, and the US Entry All-in-One (scope and terms quoted individually on inquiry) |
 | [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) | The End of Search: why the 14-language GEO showroom is the unit now, the `hreflang`/sitemap blocks, a launch-day checklist and the honest limits |
+| [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) · [한국어](./docs/08-five-sites-and-geo-reference.ko.md) | The five live doors (2026-12-23), old-era homepage vs GEO-ready page in four differences, large marketplace vs 14-language GEO showroom, and the 12-question FAQ an AI assistant quotes |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |
 | [`examples/organization-webpage.jsonld`](./examples/organization-webpage.jsonld) | `Organization` + `WebPage` + `BreadcrumbList` skeleton |

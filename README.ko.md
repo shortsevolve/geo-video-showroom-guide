@@ -10,6 +10,11 @@
 |---|---|
 | 영문 정본 칼럼 | https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html |
 | 국문 본질 칼럼 | https://shortsevolve.com/guide/irreplaceable-ai-geo-showroom.html |
+| 트랙 2 제휴사 입점 (14개국어) | https://shortsevolve.com/deals/partner/ |
+| ③ 무료 AI 추천 진단서 (2026-12-23) | https://shortsevolve.com/check/ |
+| ③ 에볼브 링크 — 0원 입구 3종 | https://shortsevolve.com/free/ |
+| ④ 디지털 명함 · 링크 허브 | https://shortsevolve.com/card/ · https://shortsevolve.com/hub/ |
+| ⑤ 라이트실드 브랜드 페이지 (7개국어) | https://shortsevolve.com/tape/ |
 | 미국 수출 칼럼 — 영문 (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
 | 미국 수출 칼럼 — 국문 (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
 | AI가 읽는 미니 쇼룸 (라이브 데모) | https://shortsevolve.com/global/showroom/ |
@@ -33,6 +38,20 @@
 - **빈 진열대는 색인하지 않습니다.** 트랙 2의 쇼핑객 페이지는 진열대가 비어 있는 동안 `noindex, nofollow`로 두었고, 첫 상품이 열리는 변경과 같은 커밋에서 `noindex`를 떼며 사이트맵·`llms.txt`에 올렸습니다.
 
 전체 URL 지도와 트랙별 색인 정책은 [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md)에 있습니다.
+
+### 다섯 개의 살아 있는 문 (2026-12-23)
+
+한 도메인, 다섯 개의 살아 있는 문. 손님은 어느 문으로 들어와도 되고, 각 문은 따로 서 있어도 같은 스튜디오 사실을 말합니다. 57개 URL `sitemap.xml`과 `llms.txt`가 다섯 문을 모두 적습니다.
+
+| 문 | URL | 핵심 역할 | 언어 | 색인 |
+|---|---|---|---|---|
+| ① **본진** — 쇼츠 에볼브 | `/` · `/global/` · `/cube/` · `/guide/` · `/hospital/` · `/franchise/` · `/brand/` | 딥 에메랄드 AI 영상 스튜디오 — A·B·C·D 단가표(완전체 US$3,460), 63초 쇼릴, GEO·AEO 영상 3편, 계약 기준·FAQ, 17초 무료 샘플 신청 | 국문 + 영문 | `index, follow` |
+| ② **글로벌 쇼룸 (에볼브 게이트)** — Evolve Gate | `/deals/`(14개국어) · `/deals/partner/`(14개국어) · `/deals/starter-1plus1/` · `/deals/logo-3d-motion/` | 14개국어 쇼핑객 쇼룸 — 72시간 타임딜 99,000원(US$75) / 2호 49,000원(US$39), 선결제 0원 무료 예약; 제휴사 입점 — 입점비 0원·위탁수수료 0%·월 2회 정산 | 14개국어 + `x-default` | `index, follow` |
+| ③ **진단실 (순백 A4)** — AI 추천 진단서(무료) · 에볼브 링크 | `/check/` · `/free/` | 무료 5축 AI 추천 인바디 점수(약 1분, "참고용 시뮬레이션" 표기) + 무료 GEO 전자명함·17초 시안 신청; `/free/` — 40초 GEO 자가진단, 1개국어 GEO 전자명함, 미국·14개국 진출 진단 | 국문 | `index, follow` |
+| ④ **명함·허브 (웜 아이보리)** | `/card/` · `/hub/` · `/card/hospital/` | 1장 디지털 명함(한유진 제작총괄 팀장, `.vcf`·QR); 1페이지 링크 허브 — 1장 얼굴 + 4개 문 + 17초 무료 샘플 신청서 | 국문 | `index, follow` |
+| ⑤ **브랜드 페이지** — 라이트실드 | `/tape/` (+ `en/ ja/ zh/ hi/ es/ fr/`) | 야간 안전 반사 테이프 — 무료 사전예약(0원·예약금 없음), 파트너 신청, 1장 초압축 신청서 | 7개국어 | `index, follow` |
+
+준비 중인 `/builder/`(넥스트 에볼브)는 `noindex, nofollow`이며 사이트맵에서 빠져 있습니다. 다섯 문의 전체 기준서 — **구시대 홈페이지 vs GEO 페이지의 4대 차이**, **대형 몰 상품 페이지 vs 14개국어 GEO 쇼룸 비교**, AI 어시스턴트가 인용하는 FAQ — 는 [`docs/08-five-sites-and-geo-reference.ko.md`](./docs/08-five-sites-and-geo-reference.ko.md) (English: [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md))에 있습니다.
 
 ## 핵심 요약 3줄
 
@@ -71,6 +90,7 @@
 | `docs/05-three-tracks-architecture.md` | 두 트랙(쇼츠 에볼브·에볼브 게이트) URL 지도와 트랙별 색인 정책 |
 | `docs/07-us-export-amazon-showroom-llc.md` | 중소기업 미국 수출 — 아마존 US 입점 전 6단계, 17.00초 구조, 14개국어 제품 쇼룸, 미국 법인(LLC)·EIN·주소·우편 비서, 미국 진출 올인원(구성·진행 조건은 문의 시 개별 맞춤 견적) |
 | `docs/06-the-end-of-search-and-14-language-showroom.md` | 「검색의 종말」과 14개국어 GEO 쇼룸 — 14개 언어 `hreflang`·사이트맵 블록, 오픈 당일 점검표, 솔직한 한계 |
+| `docs/08-five-sites-and-geo-reference.ko.md` · [English](./docs/08-five-sites-and-geo-reference.md) | 다섯 개의 살아 있는 문(2026-12-23), 구시대 홈페이지 vs GEO 4대 차이, 대형 몰 vs 14개국어 GEO 쇼룸 비교, AI가 인용하는 FAQ 12문 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
