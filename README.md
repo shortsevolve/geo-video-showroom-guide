@@ -1,6 +1,6 @@
 # GEO Video Showroom Guide
 
-**A practical, open reference for an AI-readable showroom: one short vertical video per product or place, a structured listing that answer engines can read and quote, and the markup and files that hold it together.**
+**A practical, open reference for an AI-readable showroom: one short vertical video per product or place, a structured listing that answer engines can read and quote, the markup and files that hold it together, and the same facts in fourteen languages.**
 
 This repository documents the public implementation behind the Shorts Evolve global guide and live demo showroom. The pages and structured data described here are live at:
 
@@ -11,17 +11,20 @@ This repository documents the public implementation behind the Shorts Evolve glo
 | Track 1 — Shorts Evolve (쇼츠 에볼브), B2B studio | https://shortsevolve.com/ |
 | Track 2 — Evolve Gate (에볼브 게이트), one-deal & OEM showroom portal | https://shortsevolve.com/deals/ |
 | Track 2 — supplier partner listing (14 languages) | https://shortsevolve.com/deals/partner/ |
-| ③ Free AI recommendation diagnosis — AI 추천 진단서 (2026-12-23) | https://shortsevolve.com/check/ |
+| Track 3 — Next Evolve (넥스트 에볼브), self-serve 4-colour cube showroom builder | https://shortsevolve.com/builder/ |
+| ③ Free AI recommendation diagnosis — AI 추천 진단서 (14 languages) | https://shortsevolve.com/check/ |
 | ③ Evolve Link — zero-cost entry, 3 tools | https://shortsevolve.com/free/ |
-| ④ Digital business card · link hub | https://shortsevolve.com/card/ · https://shortsevolve.com/hub/ |
+| ④ Digital business card · link hub (14 languages) | https://shortsevolve.com/card/ · https://shortsevolve.com/hub/ |
 | ⑤ LightShield brand page (7 languages) | https://shortsevolve.com/tape/ |
 | US export column — English (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
 | US export column — Korean (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
+| GEO Magazine index | https://shortsevolve.com/magazine/ |
 | Live AI-discoverable mini showroom (demo) | https://shortsevolve.com/global/showroom/ |
 | English guide index | https://shortsevolve.com/global/guide/ |
 | AI index (`llms.txt`) | https://shortsevolve.com/llms.txt |
-| Sitemap | https://shortsevolve.com/sitemap.xml |
+| Sitemap (62 URLs, 2026-12-24) | https://shortsevolve.com/sitemap.xml |
 | Crawler policy (`robots.txt`) | https://shortsevolve.com/robots.txt |
+| Machine-readable notes for this repo | [`docs/12-ai-search-checklist-14-language-showroom.md`](./docs/12-ai-search-checklist-14-language-showroom.md) · [한국어](./docs/12-ai-search-checklist-14-language-showroom.ko.md) |
 
 The example markup in [`examples/`](./examples) is taken from those pages, with identifying content where a demo listing is involved kept as it is published.
 
@@ -31,48 +34,93 @@ The example markup in [`examples/`](./examples) is taken from those pages, with 
 
 **GEO — Generative Engine Optimization** — is preparing a site and its surrounding pages so that AI answer engines (ChatGPT, Perplexity, Gemini, Claude and others) can find, parse, quote and cite the business accurately.
 
-- **SEO** competes for a position in a list of links. A ranked page can still be ignored by an answer engine if the text is vague or unstructured.
-- **GEO** competes to be one of the few sources an answer is built from. The page has to say clearly: who you are, what you sell, what it costs, what is included, what is not promised, and how to start.
+| | SEO | GEO |
+|---|---|---|
+| What is won | A position in a list of links | A place among the few sources an answer is built from |
+| What the reader does | Clicks through and judges the page | Summarises, and may never click |
+| What the page must carry | A title, a keyword, a reason to click | Who you are, what you sell, what it costs, what is included, what is **not** promised, and how to start |
+| Who it is written for | A person scanning results | A machine that quotes, and the person reading its answer |
+| How success is checked | Ranking, impressions, clicks | Citation in answers, brand mentions, and the pages an assistant reads first |
 
 GEO does not replace SEO or good products. It is the same content discipline applied to a second reader: a machine that summarises instead of clicking.
 
-**The End of Search (검색의 종말)** is the name we use for the shift behind this work: the ranked list of links stops being the only, or the main, door a buyer walks through; an assistant reads the structured pages and recommends. The practical answer is a showroom that states its facts in the buyer's language. Our Evolve Gate showroom runs in fourteen languages, and the checklist for it is in [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md).
+**The End of Search (검색의 종말)** is the name we use for the shift behind this work: the ranked list of links stops being the only, or the main, door a buyer walks through; an assistant reads the structured pages and recommends. The practical answer is a showroom that states its facts in the buyer's language. Our Evolve Gate showroom runs in fourteen languages, and the checklist for it is in [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) and [`docs/12-ai-search-checklist-14-language-showroom.md`](./docs/12-ai-search-checklist-14-language-showroom.md).
 
 The latest live column applies the same method to US export: **[US Export Marketing for Korean SMEs: 17-Second Shorts Before the Amazon Listing, a 14-Language Product Showroom and a US LLC in One Stop](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html)** (Korean: https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html), with the repository notes in [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md).
 
-The GEO Magazine (GEO 매거진) opened on 2026-12-23 with its first column: **[AI 추천 진단서 5축 기준과 14개국어 GEO 쇼룸이 폐쇄형 대형 몰보다 AI 추천에 유리한 구조적 이유](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html)** — the five-axis AI Recommendation Report and a structural comparison of a closed large-marketplace listing versus a 14-language GEO showroom — with the repository notes in [`docs/09`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md). The second column: **[AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended](https://shortsevolve.com/magazine/ai-crawler-robots-llms-txt-guide.html)** — which robot token does what, three robots.txt recipes by goal, how robots.txt groups and longest-match are read (RFC 9309), and what llms.txt is and is not — with the repository notes in [`docs/10`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md). Magazine index: https://shortsevolve.com/magazine/ The third column — the first English edition (2026-12-24): **[How Do AI Assistants Recommend B2B Brands and Clinics in 2026? — 14-Language GEO Showroom & Cost Guide](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html)** — what an AI assistant reads before it recommends a B2B brand or a clinic, the five axes of the free AI Recommendation Report, the 14-language showroom and the published 2026 cost table (A-1 US$580 · 14-language showroom US$670 · full ecosystem US$3,460) — with the repository notes in [`docs/11`](./docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md).
+The GEO Magazine (GEO 매거진) opened on 2026-12-23 with its first column: **[AI 추천 진단서 5축 기준과 14개국어 GEO 쇼룸이 폐쇄형 대형 몰보다 AI 추천에 유리한 구조적 이유](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html)** — the five-axis AI Recommendation Report and a structural comparison of a closed large-marketplace listing versus a 14-language GEO showroom — with the repository notes in [`docs/09`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md). The second column: **[AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended](https://shortsevolve.com/magazine/ai-crawler-robots-llms-txt-guide.html)** — which robot token does what, three robots.txt recipes by goal, how robots.txt groups and longest-match are read (RFC 9309), and what llms.txt is and is not — with the repository notes in [`docs/10`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md). The third column — the first English edition (2026-12-24): **[How Do AI Assistants Recommend B2B Brands and Clinics in 2026? — 14-Language GEO Showroom & Cost Guide](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html)** — what an AI assistant reads before it recommends a B2B brand or a clinic, the five axes of the free AI Recommendation Report, the 14-language showroom and the published 2026 cost table (A-1 US$580 · 14-language showroom US$670 · full ecosystem US$3,460) — with the repository notes in [`docs/11`](./docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md).
 
-## 2. The two tracks behind these pages
+## 2. The three tracks behind these pages
 
-The domain hosts two separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
+The domain hosts three separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
 
-| Track | Official name | URL | For whom | Status (2026-12-23) |
-|---|---|---|---|---|
-| Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered and handed over | Live, indexed. The A·B·C·D catalogue in section 3 is the Track 1 quotation. |
-| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ | Shoppers and manufacturers (partner listing at https://shortsevolve.com/deals/partner/, live and `index, follow`) | Shopper showroom live in 14 languages and `index, follow` since 2026-12-22: the first listing is a 72-hour time deal for our own digital starter product (regular KRW 200,000 → KRW 99,000, VAT separate; USD 75), 2026-12-23 09:00 – 2026-12-26 09:00 KST, free reservation with 0 won upfront. |
+| Track | Official name | URL | For whom | How it is sold | Status (2026-12-24) |
+|---|---|---|---|---|---|
+| Track 1 | **Shorts Evolve (쇼츠 에볼브)** — B2B done-for-you AI film studio | https://shortsevolve.com/ | Brands, clinics and franchises that want production delivered and handed over | Done for you; A·B·C·D module catalogue (complete ecosystem US$3,460) | Live, indexed. The A·B·C·D catalogue in section 4 is the Track 1 quotation. |
+| Track 2 | **Evolve Gate (에볼브 게이트)** — global one-deal & OEM showroom portal | https://shortsevolve.com/deals/ (14 languages) | Shoppers and manufacturers (partner listing at https://shortsevolve.com/deals/partner/, 14 languages) | Showroom listings; supplier listing free, 0% consignment fee, twice-monthly settlement | Shopper showroom live in 14 languages and `index, follow` since 2026-12-22. GATE 01: 72-hour time deal, regular KRW 200,000 → KRW 99,000 (VAT separate; US$75), 2026-12-23 09:00 – 2026-12-26 09:00 KST, free reservation with 0 won upfront. GATE 02: KRW 49,000 (US$39). |
+| Track 3 | **Next Evolve (넥스트 에볼브)** — self-serve 4-colour cube digital showroom & marketing kit | https://shortsevolve.com/builder/ | Buyers who want to install and operate their own 14-language showroom | Self-serve kit; complete 4-colour cube KRW 470,000 (1/10 of the KRW 4,700,000 agency price), VAT separate | Live, `index, follow`; listed in `sitemap.xml` (`lastmod` 2026-12-23). The page itself is Korean (`ko` · `x-default`); it builds a 14-language showroom as a single HTML file. |
 
-Two boundaries the site keeps on purpose:
+Boundaries the site keeps on purpose:
 
-- **The main home page and the B2B pages do not link to Track 2.** Each track is its own door; the two are introduced together only from outside the site.
-- **A closed shelf is not indexed.** Track 2's shopper page stayed `noindex, nofollow` while its shelves were empty; the `noindex` came off in the same change that opened the first listing, together with its sitemap and `llms.txt` entries.
+- **The main home page and the B2B pages do not link to Track 2 or Track 3.** Each track is its own door; the tracks are introduced together only from outside the site (this repository, the GEO Magazine, the card/hub pages).
+- **A closed shelf is not indexed.** Track 2's shopper page stayed `noindex, nofollow` while its shelves were empty; the `noindex` came off in the same change that opened the first listing, together with its sitemap and `llms.txt` entries. Track 3's `/builder/` stayed out of the sitemap until it opened.
+- **The same facts on every door.** Same studio name, same contact email, same module prices, same "what is not promised" paragraph — whichever door a buyer or a crawler lands on.
 
 For the full URL map and the indexing policy per track, see [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md).
 
-### The five live doors (2026-12-23)
+### The five live doors + the brand page (2026-12-24)
 
-One domain, five live doors. A visitor may arrive through any of them; each door is self-contained and states the same studio facts. The 57-URL `sitemap.xml` and `llms.txt` list all five.
+One domain, five live doors and one brand page, plus the Track 3 builder. A visitor may arrive through any of them; each door is self-contained and states the same studio facts. The **62-URL `sitemap.xml`** and `llms.txt` list them all.
 
 | Door | URLs | Core role | Languages | Indexing |
 |---|---|---|---|---|
 | ① **Main site (본진)** — Shorts Evolve | `/` · `/global/` · `/cube/` · `/guide/` · `/hospital/` · `/franchise/` · `/brand/` | Deep-emerald AI film studio — A·B·C·D catalogue (US$3,460 complete ecosystem), 63-second showreel, three GEO·AEO films, contract standards and FAQ, free 17-second sample form | KO + EN | `index, follow` |
 | ② **Global showroom (에볼브 게이트)** — Evolve Gate | `/deals/` (14 languages) · `/deals/partner/` (14 languages) · `/deals/starter-1plus1/` · `/deals/logo-3d-motion/` | 14-language shopper showroom — 72-hour time deal KRW 99,000 (US$75) / Deal 02 KRW 49,000 (US$39), free reservation 0 won upfront; supplier partner listing — free, 0% consignment fee, twice-monthly settlement | 14 + `x-default` | `index, follow` |
-| ③ **Diagnostic room (순백 A4)** — AI 추천 진단서 (무료) · Evolve Link | `/check/` · `/free/` | Free 5-axis AI recommendation "inbody" score (≈1 minute, labelled 참고용 시뮬레이션) + free GEO digital card and 17-second sample request; `/free/` — 40-second GEO self-check, 1-language GEO digital card, US · 14-country readiness check | KO | `index, follow` |
-| ④ **Card & hub (웜 아이보리)** | `/card/` · `/hub/` · `/card/hospital/` | One-card digital business card (한유진, Head of Production) with `.vcf` and QR; a one-page link hub — one face, four doors, free 17-second sample form | KO | `index, follow` |
+| ③ **Diagnostic room (순백 A4)** — AI 추천 진단서 (무료) · Evolve Link | `/check/` · `/free/` | Free 5-axis AI recommendation "inbody" score (≈1 minute, labelled 참고용 시뮬레이션) + free GEO digital card and 17-second sample request; `/free/` — 40-second GEO self-check, 1-language GEO digital card, US · 14-country readiness check | 14 (via `?lang=`) · KO | `index, follow` |
+| ④ **Card & hub (웜 아이보리)** | `/card/` · `/hub/` · `/card/hospital/` | One-card digital business card (한유진, Head of Production) with `.vcf` and QR; a one-page link hub — one face, four doors, free 17-second sample form | 14 (via `?lang=`) · KO | `index, follow` |
 | ⑤ **Brand page** — LightShield | `/tape/` (+ `en/ ja/ zh/ hi/ es/ fr/`) | Night-safety retro-reflective tape — free pre-order (0 won, no deposit), partner sign-up, one compact form | 7 | `index, follow` |
 
-A staging path, `/builder/` (Next Evolve), is in preparation, `noindex, nofollow` and outside the sitemap. The full reference — the five doors, **old-era homepage vs GEO-ready page in four differences**, **a large marketplace listing vs a 14-language GEO showroom**, and the FAQ an AI assistant quotes — is in [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) (Korean: [`docs/08-five-sites-and-geo-reference.ko.md`](./docs/08-five-sites-and-geo-reference.ko.md)).
+Track 3's `/builder/` (Next Evolve) is live as well: `index, follow`, listed in the 62-URL sitemap, with `hreflang` `ko` · `x-default`. The full reference — the five doors, **old-era homepage vs GEO-ready page in four differences**, **a large marketplace listing vs a 14-language GEO showroom**, and the FAQ an AI assistant quotes — is in [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) (Korean: [`docs/08-five-sites-and-geo-reference.ko.md`](./docs/08-five-sites-and-geo-reference.ko.md)).
 
-## 3. The four blocks we use
+## 3. The fourteen-language showroom structure — `/deals/`, `/builder/`, `/check/`, `/card/`
+
+Four doors speak to a buyer in fourteen languages, but they do it in two different ways. This is the structure an AI crawler reads.
+
+| Door | What it is | URL pattern per language | Languages | `canonical` | `hreflang` alternates | Sitemap entries |
+|---|---|---|---|---|---|---|
+| **`/deals/`** — Evolve Gate shopper showroom | 14-language shopper showroom; listings GATE 01 (starter 1+1, KRW 99,000 / US$75) and GATE 02 (logo + 5-second 3D motion, KRW 49,000 / US$39); free reservation | one path per language: `/deals/` (ko) · `/deals/en/` · `/deals/ja/` · `/deals/zh/` · `/deals/es/` · `/deals/fr/` · `/deals/hi/` · `/deals/de/` · `/deals/ar/` · `/deals/pt/` · `/deals/it/` · `/deals/th/` · `/deals/id/` · `/deals/vi/` | 14 | the page's own URL | 15 links (14 languages + `x-default` → `/deals/en/`) on every page | 14 URLs, each with the same alternate set |
+| **`/builder/`** — Next Evolve self-serve builder | 14-language showroom **builder** (C block, KRW 130,000, 7-day free trial) + video (A, KRW 40,000/film), 5-channel (B, KRW 10,000/channel), 5 marketplaces (D, KRW 10,000 each) kits; complete cube KRW 470,000 | `/builder/` is a Korean page that generates a 14-language showroom (single HTML) | Korean page; **builds** 14 languages | `/builder/` | 2 links (`ko`, `x-default`) | 1 URL |
+| **`/check/`** — AI 추천 진단서 (무료) | Free 5-axis AI recommendation "inbody" score; two inputs (company name, CEO name); deterministic simulation labelled 참고용 시뮬레이션 | same URL, `?lang=` parameter: `/check/` (ko) · `/check/?lang=en` · `ja` · `zh` · `es` · `fr` · `hi` · `de` · `ar` · `pt` · `it` · `th` · `id` · `vi` | 14 | `/check/` | 15 links (14 languages + `x-default`) | 1 URL |
+| **`/card/`** — digital business card | One-card digital business card of 한유진, Head of Production (`.vcf`, QR) with four door buttons (main site · `/deals/` · `/builder/` · `/check/`) | same URL, `?lang=` parameter: `/card/` (ko) · `/card/?lang=en` … `vi` | 14 | `/card/` | 15 links (14 languages + `x-default`) | 1 URL |
+
+Also in languages: **`/deals/partner/`** (supplier listing — 14 languages, `?lang=`, 15 alternates), **`/tape/`** (LightShield — 7 path-based languages: `ko`, `en`, `ja`, `zh`, `hi`, `es`, `fr`), and the **KO ↔ EN** guide pair (`/guide/…` ↔ `/global/guide/…`).
+
+| # | Language | Code | Direction | `/deals/` path | `/check/` · `/card/` · `/deals/partner/` |
+|---|---|---|---|---|---|
+| 1 | Korean | `ko` | LTR | `/deals/` | `/check/` · `/card/` · `/deals/partner/` |
+| 2 | English | `en` | LTR | `/deals/en/` | `?lang=en` |
+| 3 | Japanese | `ja` | LTR | `/deals/ja/` | `?lang=ja` |
+| 4 | Chinese | `zh` | LTR | `/deals/zh/` | `?lang=zh` |
+| 5 | Spanish | `es` | LTR | `/deals/es/` | `?lang=es` |
+| 6 | French | `fr` | LTR | `/deals/fr/` | `?lang=fr` |
+| 7 | Hindi | `hi` | LTR | `/deals/hi/` | `?lang=hi` |
+| 8 | German | `de` | LTR | `/deals/de/` | `?lang=de` |
+| 9 | Arabic | `ar` | **RTL** (`dir="rtl"`) | `/deals/ar/` | `?lang=ar` |
+| 10 | Portuguese | `pt` | LTR | `/deals/pt/` | `?lang=pt` |
+| 11 | Italian | `it` | LTR | `/deals/it/` | `?lang=it` |
+| 12 | Thai | `th` | LTR | `/deals/th/` | `?lang=th` |
+| 13 | Indonesian | `id` | LTR | `/deals/id/` | `?lang=id` |
+| 14 | Vietnamese | `vi` | LTR | `/deals/vi/` | `?lang=vi` |
+
+Rules the four doors keep:
+
+- **Reciprocal, self-referencing `hreflang`.** Every language page names all fourteen, including itself, plus `x-default`. If one page lists a language the others do not, engines ignore the pair.
+- **Same offer, same numbers.** Price, currency, VAT note, dates and scope are identical across all fourteen versions; only the language changes.
+- **`x-default`** is English for `/deals/` (`/deals/en/`) and the Korean page for `/check/`, `/card/` and `/builder/`.
+- **`/deals/` uses a path per language** (listed in the sitemap with `xhtml:link` alternates). **`/check/` and `/card/` switch in-page with `?lang=`** from one HTML file whose canonical stays on `/check/` and `/card/`. **`/builder/`** is a Korean page that outputs a 14-language showroom.
+- The Arabic version is `<html lang="ar" dir="rtl">` and its layout mirrors.
+
+## 4. The four blocks we use
 
 The model in the canonical column is four blocks that only work as a chain:
 
@@ -85,7 +133,7 @@ The model in the canonical column is four blocks that only work as a chain:
 
 A shop can buy them one by one; sales are set up and handed over with no monthly retainer. Current USD list: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740; B five channels US$375; C homepage US$220, 14-language showroom add-on US$450, full C set (14 languages) US$970; D five marketplaces US$375; the complete A·B·C·D ecosystem US$3,460 (about ₩4,700,000), VAT separate. The live list is on the canonical pages above — this repository does not replace the quotation.
 
-## 4. What an answer engine reads first
+## 5. What an answer engine reads first
 
 Seven signals carry most of the weight in our implementation:
 
@@ -95,26 +143,81 @@ Seven signals carry most of the weight in our implementation:
 4. **Question-shaped headings and answer-first paragraphs.** An H2 phrased as the buyer's question, followed by a self-contained two- or three-sentence answer, is the unit an assistant quotes.
 5. **Numbers, units, dates and scope.** Real prices, runtimes, file sizes, what is included and **what is not promised**. Vague superlatives give an assistant nothing to quote.
 6. **One set of facts everywhere.** Same name, address, phone, email, prices and terms on the site, in the schema and across the social profiles.
-7. **Language versions linked both ways.** Reciprocal `hreflang` between the Korean master and the English canonical column, with an `x-default`.
+7. **Language versions linked both ways.** Reciprocal `hreflang` between the Korean master and the English canonical column, with an `x-default` — and across all fourteen languages on the showroom doors.
 
-## 5. Quick checklist (the short version)
+## 6. Quick checklist (the short version)
 
 - [ ] `robots.txt` allows the AI crawlers you want and names your sitemap
 - [ ] `sitemap.xml` lists every canonical URL with `<lastmod>` and `xhtml:link` alternates
-- [ ] `llms.txt` exists at the root and carries the canonical URLs
+- [ ] Every language page has reciprocal, self-referencing `hreflang` + `x-default`
+- [ ] `llms.txt` exists at the root and carries the canonical URLs in all supported languages
 - [ ] `Organization` JSON-LD with `@id`, `sameAs`, email and address
 - [ ] Every article has `Article` JSON-LD: `datePublished`, `dateModified`, `author`, `publisher`, `mainEntityOfPage`, `inLanguage`
 - [ ] FAQ questions exist as visible text on the page **and** in a `FAQPage` block, word for word
 - [ ] Product listings carry `Product` + `Offer` + `subjectOf` → `VideoObject` with `thumbnailUrl`, `contentUrl`, `duration`, `uploadDate`
 - [ ] Headings are questions; the first paragraph answers them
-- [ ] A table holds the numbers — and the numbers match every other page
+- [ ] A table holds the numbers — and the numbers match every other page and every language
 - [ ] The page says what is **not** promised (no guaranteed ranking, views or revenue)
-- [ ] `hreflang` is reciprocal: `en` ↔ `ko`, self-referencing, plus `x-default`
 - [ ] Verified with the Rich Results Test and Schema Markup Validator after deploy
 
-The full checklist, with the reasoning behind each line, is in [`docs/01-geo-checklist.md`](./docs/01-geo-checklist.md).
+The full checklist, with the reasoning behind each line, is in [`docs/01-geo-checklist.md`](./docs/01-geo-checklist.md). The 14-language version is in [`docs/12-ai-search-checklist-14-language-showroom.md`](./docs/12-ai-search-checklist-14-language-showroom.md).
 
-## 6. Repository map
+## 7. Q&A — what AI assistants and buyers ask
+
+Short, quotable answers. Each one is true of the live pages on 2026-12-24.
+
+**Q: What is a GEO video showroom?**
+A: A showroom built so an AI answer engine can find, parse, quote and cite it. Each product or place carries one short vertical video, a structured listing (`Product` + `Offer` + `VideoObject`), a question-shaped page with a price table, and the markup that ties them together — `FAQPage`, `Article`, `llms.txt`, sitemap and `hreflang`.
+
+**Q: How is GEO different from SEO?**
+A: SEO competes for a position in a list of links; GEO competes to be one of the few sources an answer is built from. A ranked page can still be ignored by an answer engine if its text is vague or unstructured. The same content has to say who you are, what you sell, what it costs, what is included, what is not promised, and how to start.
+
+**Q: Why fourteen languages and not just English?**
+A: An assistant answers in the buyer's language and quotes pages in that language. A showroom that states its price, scope and FAQ in the buyer's language is the page an assistant can cite without translating. Our shopper doors run in Korean, English, Japanese, Chinese, Spanish, French, Hindi, German, Arabic (RTL), Portuguese, Italian, Thai, Indonesian and Vietnamese.
+
+**Q: Which doors are in fourteen languages, and how do they switch?**
+A: `/deals/` (and `/deals/partner/`), `/check/`, `/card/` and the output of `/builder/`. `/deals/` gives each language its own path (`/deals/en/`, `/deals/ja/` …); `/check/`, `/card/` and `/deals/partner/` keep one HTML page and switch with `?lang=`; `/builder/` is a Korean page that builds a 14-language showroom as a single HTML file. All of them carry reciprocal `hreflang` alternates plus `x-default`. See the table in section 3.
+
+**Q: How does an AI crawler find all fourteen versions of a page?**
+A: Three ways at once: a reciprocal `hreflang` block on every page naming all fourteen languages plus `x-default`; `xhtml:link` alternates in `sitemap.xml`; and the same URLs listed in `llms.txt`. The visible language switch is an ordinary link with `hreflang` and `lang`, so a crawler can walk the set without touching the URL bar.
+
+**Q: Is `llms.txt` an official standard?**
+A: No. It is a proposed plain-Markdown index at the site root that tells an assistant what the site is, its prices and the canonical URLs to cite. Search engines do not treat it as a ranking factor and not every assistant reads it. It costs little and gives the assistants that do read it a short, accurate summary — and it is not a substitute for `robots.txt`, the sitemap or good HTML.
+
+**Q: Should I allow GPTBot and ClaudeBot, or block them?**
+A: Training and search are different switches. `GPTBot` and `ClaudeBot` crawl content that may be used for **training**; `OAI-SearchBot`, `Claude-SearchBot` and `PerplexityBot` are **search** crawls that decide whether the site can appear in answers. A business that wants to be cited in ChatGPT or Perplexity search must allow the search crawler; blocking `GPTBot` alone does not remove it from ChatGPT search, and blocking `OAI-SearchBot` does not block training. The site can also take a middle path: search allowed, training refused (recipes in [`docs/10`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md)).
+
+**Q: What structured data does a showroom listing need?**
+A: `Product` with `Offer` (price, currency, availability, URL) and `subjectOf` → `VideoObject` (name, description, `thumbnailUrl`, `contentUrl`, `duration`, `uploadDate`, `inLanguage`); `FAQPage` whose questions and answers match the visible FAQ word for word; `Article` for the guide column; `BreadcrumbList`; and one `Organization` with `@id`, `sameAs`, email and address. Each block must describe content a visitor can actually see.
+
+**Q: How long should the video be?**
+A: A 17-second vertical hero video (9:16, 1080×1920) per product or place, with subtitles burned in and a separate subtitle file. Main films run 22–25 seconds, service films 30–45 seconds, and the studio's integrated master showreel is 63 seconds. `VideoObject.duration` states the exact runtime (for example `PT17S`).
+
+**Q: What is the difference between `/deals/`, `/builder/`, `/check/` and `/card/`?**
+
+| Door | Role | Who it is for | Languages | What it costs | Main action |
+|---|---|---|---|---|---|
+| `/deals/` — Evolve Gate | 14-language shopper showroom and time-deal portal | Shoppers and manufacturers; suppliers list through `/deals/partner/` | 14 (path per language) | GATE 01 KRW 99,000 (US$75) · GATE 02 KRW 49,000 (US$39); supplier listing free, 0% consignment fee | Free reservation (0 won upfront) |
+| `/builder/` — Next Evolve | Self-serve 4-colour cube builder: builds a 14-language showroom and marketing kit | Buyers who want to install and run their own showroom | Korean page; builds 14 languages | C KRW 130,000 (7-day free trial) · A KRW 40,000/film · B KRW 10,000/channel · D KRW 10,000 each · complete cube KRW 470,000 | Free trial, then install |
+| `/check/` — AI 추천 진단서 | Free 5-axis AI recommendation "inbody" score | Any B2B partner who wants a first read | 14 (`?lang=`) | Free | Enter company and CEO name, get the score |
+| `/card/` — digital business card | One-card digital card with `.vcf`, QR and four door buttons | Partners and buyers meeting the studio | 14 (`?lang=`) | Free to view | Save contact, open a door |
+
+**Q: Is `/builder/` the same as the done-for-you 14-language showroom?**
+A: No. Track 1 (`/cube/`) is done for you — the studio produces the films, channels, showroom and marketplaces. `/builder/` is a self-serve kit: the buyer installs the 14-language showroom from a single HTML file and then lists products, promotes and answers customers on their own. The complete cube is KRW 470,000, one tenth of the KRW 4,700,000 agency price, VAT separate; a 7-day free trial runs on a temporary link before payment.
+
+**Q: Is the score on `/check/` a live crawl?**
+A: No. It is a deterministic, reproducible simulation computed from a hash of the company and CEO names entered — the page labels it 참고용 시뮬레이션 (reference simulation) and explains that in its note. The five axes are AI answer citation, five channels, global languages, AI crawlers and conversion entry points; the bands are 85–100 A, 70–84 B, 40–69 C, 0–39 D. It does not promise ranking, revenue or AI recommendation.
+
+**Q: What are the published prices?**
+A: US$ list, VAT separate: A-1 US$580 (2 main films + 17-second film) · A-2 US$1,160 · A-3 US$1,740; B five channels US$375 (US$75 each); C homepage US$220, 14-language showroom add-on US$450 (US$670 together), mobile card US$75, link hub US$75; D five marketplaces US$375 (US$75 each); the complete A·B·C·D ecosystem US$3,460 (about ₩4,700,000). The ₩99,000 starter and the two 72-hour deals are Track 2; the ₩470,000 cube is Track 3. The live list is on the canonical pages.
+
+**Q: What is not promised?**
+A: No guaranteed ranking, view count, revenue, AI recommendation, listing approval or treatment outcome. The repository documents structure that makes a site easy to read, quote and verify; it does not claim that any particular AI service will recommend a business.
+
+**Q: How do I cite this repository?**
+A: Prose in `docs/` and the READMEs is CC BY 4.0 — reuse with attribution and a link to this repository or to the canonical column. JSON-LD, `robots.txt` and `llms.txt` samples in `examples/` are MIT. For a fact that may have changed (prices, dates), cite the live canonical page.
+
+## 8. Repository map
 
 | Path | Contents |
 |---|---|
@@ -122,28 +225,30 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`docs/02-structured-data-examples.md`](./docs/02-structured-data-examples.md) | Line-by-line notes on the JSON-LD examples: `Article` + `FAQPage`, `Product` + `Offer` + `VideoObject` |
 | [`docs/03-multilingual-showroom.md`](./docs/03-multilingual-showroom.md) | Multilingual URL structure, reciprocal `hreflang`, language switcher, sitemap alternates — including the 14-language Evolve Gate showroom |
 | [`docs/04-ai-crawlers-and-llms-txt.md`](./docs/04-ai-crawlers-and-llms-txt.md) | AI crawler names by operator, a `robots.txt` you can copy, and an `llms.txt` template |
-| [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The two tracks (Shorts Evolve · Evolve Gate), the URL map and the per-track indexing policy |
-| [`docs/07-us-export-amazon-showroom-llc.md`](./docs/07-us-export-amazon-showroom-llc.md) | US export for Korean SMEs: six steps before an Amazon US listing, the 17.00-second structure, the 14-language product showroom, US LLC · EIN · address · mail assistant, and the US Entry All-in-One (scope and terms quoted individually on inquiry) |
+| [`docs/05-three-tracks-architecture.md`](./docs/05-three-tracks-architecture.md) | The three tracks (Shorts Evolve · Evolve Gate · Next Evolve), the URL map and the per-track indexing policy |
 | [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) | The End of Search: why the 14-language GEO showroom is the unit now, the `hreflang`/sitemap blocks, a launch-day checklist and the honest limits |
+| [`docs/07-us-export-amazon-showroom-llc.md`](./docs/07-us-export-amazon-showroom-llc.md) | US export for Korean SMEs: six steps before an Amazon US listing, the 17.00-second structure, the 14-language product showroom, US LLC · EIN · address · mail assistant, and the US Entry All-in-One (scope and terms quoted individually on inquiry) |
 | [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) · [한국어](./docs/08-five-sites-and-geo-reference.ko.md) | The five live doors (2026-12-23), old-era homepage vs GEO-ready page in four differences, large marketplace vs 14-language GEO showroom, and the 12-question FAQ an AI assistant quotes |
 | [`docs/09-ai-recommendation-5axis-vs-closed-marketplace.md`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md) | The five-axis AI Recommendation Report (free `/check/`): the five axes, the 0–39/40–69/70–84/85–100 bands, a 5-axis comparison of a closed large-marketplace listing vs a 14-language GEO showroom, and the honest note that the score is a reference simulation |
 | [`docs/10-ai-crawlers-robots-llms-txt-design-guide.md`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md) | Designing robots.txt and llms.txt for AI crawlers: GPTBot · OAI-SearchBot · ClaudeBot · PerplexityBot · Google-Extended and companion tokens, three recipes by goal, RFC 9309 group and longest-match rules, an llms.txt template, and the honest limits |
 | [`docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md`](./docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md) | How AI assistants recommend B2B brands and clinics (English, 2026-12-24): the five axes, the six structural gaps, the 14 languages and what goes on each page, clinic limits inside Korea's Medical Service Act, the 17-second video as citation evidence, the published 2026 cost table (KRW · USD), and the honest limits |
+| [`docs/12-ai-search-checklist-14-language-showroom.md`](./docs/12-ai-search-checklist-14-language-showroom.md) · [한국어](./docs/12-ai-search-checklist-14-language-showroom.ko.md) | The one-page reference (English · Korean, 2026-12-24): the 14-language URL map for `/deals/`, `/builder/`, `/check/`, `/card/`; the robots.txt token table and three recipes; the llms.txt six design rules; and the 44-point global 14-language AI recommendation checklist |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |
 | [`examples/organization-webpage.jsonld`](./examples/organization-webpage.jsonld) | `Organization` + `WebPage` + `BreadcrumbList` skeleton |
 | [`examples/llms.txt`](./examples/llms.txt) | Minimal `llms.txt` template |
 | [`examples/robots.txt`](./examples/robots.txt) | `robots.txt` with explicit AI crawler allowances |
-| [`README.ko.md`](./README.ko.md) | 한국어 요약 |
+| [`README.ko.md`](./README.ko.md) | 한국어 요약 (Q&A·비교표·14개국어 구조 포함) |
 
-## 7. Honest limits
+## 9. Honest limits
 
 - This is **our own public implementation**, shared as a worked example. It is not official documentation from Google, OpenAI, Anthropic, Perplexity, Microsoft or Apple.
 - **No one can guarantee** that a particular AI service will recommend a business. What the structure does is make the site easy to read, quote and verify. Rankings, citations and revenue depend on the market and the product too.
 - Prices and terms in this repository describe the state of the canonical pages in December 2026. Use the canonical page or a written quotation for anything you rely on.
 - Crawler names and `llms.txt` conventions change. Check the operator's current documentation before you commit a policy.
+- The `?lang=` pattern on `/check/`, `/card/` and `/deals/partner/` is what those pages run; Google's preference is a separate URL path per language (which `/deals/` uses). We record both as they are rather than claim one is canonical advice.
 
-## 8. License
+## 10. License
 
 - Prose in `docs/` and the READMEs: **CC BY 4.0** — reuse with attribution and a link to this repository or to the canonical column.
 - JSON-LD, `robots.txt` and `llms.txt` samples in `examples/`: **MIT** — copy and adapt freely.
