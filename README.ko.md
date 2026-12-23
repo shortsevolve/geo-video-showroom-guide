@@ -58,6 +58,7 @@
 - **검색의 변화:** 포털 키워드 1등(SEO)의 시대에서 **AI가 먼저 추천하고 인용하는 GEO(Generative Engine Optimization)** 의 시대로. **「검색의 종말(The End of Search)」** — 검색 결과 목록이 손님의 유일한 문이 아니게 된 시대에는, 손님의 언어로 사실을 말하는 쇼룸이 답입니다 ([`docs/06`](./docs/06-the-end-of-search-and-14-language-showroom.md)).
 - **미국 수출 적용 예:** [중소기업 미국 수출 마케팅 가이드](https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html) · [English](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html) · [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md)
 - **GEO 매거진 첫 칼럼(2026-12-23):** [AI 추천 진단서 5축 기준과 14개국어 GEO 쇼룸이 폐쇄형 대형 몰보다 AI 추천에 유리한 구조적 이유](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html) · [`docs/09`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md) · 매거진 목록 https://shortsevolve.com/magazine/
+- **GEO 매거진 2차 칼럼(2026-12-23):** [AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended](https://shortsevolve.com/magazine/ai-crawler-robots-llms-txt-guide.html) · [`docs/10`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md)
 - **따로 맡기면 끊기는 동선:** 영상·홈페이지·마케팅을 세 곳에 따로 맡기면 비용은 커지고, 고객이 와도 구매로 이어지지 않습니다.
 - **해답 A·B·C·D:** A(17초 AI 영상) · B(5채널 확산) · C(14개국어 쇼룸·GEO) · D(구글 쇼핑 피드)를 한 몸으로 설계합니다.
 
@@ -93,6 +94,7 @@
 | `docs/06-the-end-of-search-and-14-language-showroom.md` | 「검색의 종말」과 14개국어 GEO 쇼룸 — 14개 언어 `hreflang`·사이트맵 블록, 오픈 당일 점검표, 솔직한 한계 |
 | `docs/08-five-sites-and-geo-reference.ko.md` · [English](./docs/08-five-sites-and-geo-reference.md) | 다섯 개의 살아 있는 문(2026-12-23), 구시대 홈페이지 vs GEO 4대 차이, 대형 몰 vs 14개국어 GEO 쇼룸 비교, AI가 인용하는 FAQ 12문 |
 | `docs/09-ai-recommendation-5axis-vs-closed-marketplace.md` | 5축 AI 추천 진단서(무료 `/check/`) 기준 — 5축과 구간(0–39·40–69·70–84·85–100), 폐쇄형 대형 몰 상품 페이지 vs 14개국어 GEO 쇼룸 5축 비교, 점수는 참고용 시뮬레이션이라는 정직 표기 |
+| `docs/10-ai-crawlers-robots-llms-txt-design-guide.md` | AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended와 동반 토큰, 목표별 3가지 안, RFC 9309 그룹·최장 경로 규칙, llms.txt 템플릿, 정직한 한계 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
