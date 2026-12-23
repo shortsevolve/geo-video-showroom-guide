@@ -40,6 +40,8 @@ GEO does not replace SEO or good products. It is the same content discipline app
 
 The latest live column applies the same method to US export: **[US Export Marketing for Korean SMEs: 17-Second Shorts Before the Amazon Listing, a 14-Language Product Showroom and a US LLC in One Stop](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html)** (Korean: https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html), with the repository notes in [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md).
 
+The GEO Magazine (GEO 매거진) opened on 2026-12-23 with its first column: **[AI 추천 진단서 5축 기준과 14개국어 GEO 쇼룸이 폐쇄형 대형 몰보다 AI 추천에 유리한 구조적 이유](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html)** — the five-axis AI Recommendation Report and a structural comparison of a closed large-marketplace listing versus a 14-language GEO showroom — with the repository notes in [`docs/09`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md). Magazine index: https://shortsevolve.com/magazine/
+
 ## 2. The two tracks behind these pages
 
 The domain hosts two separate tracks under one studio. Each has its own audience, its own indexing state, and the same published rules about what is and is not promised.
@@ -124,6 +126,7 @@ The full checklist, with the reasoning behind each line, is in [`docs/01-geo-che
 | [`docs/07-us-export-amazon-showroom-llc.md`](./docs/07-us-export-amazon-showroom-llc.md) | US export for Korean SMEs: six steps before an Amazon US listing, the 17.00-second structure, the 14-language product showroom, US LLC · EIN · address · mail assistant, and the US Entry All-in-One (scope and terms quoted individually on inquiry) |
 | [`docs/06-the-end-of-search-and-14-language-showroom.md`](./docs/06-the-end-of-search-and-14-language-showroom.md) | The End of Search: why the 14-language GEO showroom is the unit now, the `hreflang`/sitemap blocks, a launch-day checklist and the honest limits |
 | [`docs/08-five-sites-and-geo-reference.md`](./docs/08-five-sites-and-geo-reference.md) · [한국어](./docs/08-five-sites-and-geo-reference.ko.md) | The five live doors (2026-12-23), old-era homepage vs GEO-ready page in four differences, large marketplace vs 14-language GEO showroom, and the 12-question FAQ an AI assistant quotes |
+| [`docs/09-ai-recommendation-5axis-vs-closed-marketplace.md`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md) | The five-axis AI Recommendation Report (free `/check/`): the five axes, the 0–39/40–69/70–84/85–100 bands, a 5-axis comparison of a closed large-marketplace listing vs a 14-language GEO showroom, and the honest note that the score is a reference simulation |
 | [`examples/article-faqpage.jsonld`](./examples/article-faqpage.jsonld) | The `Article` + `FAQPage` graph published on the English canonical column |
 | [`examples/product-video-showroom.jsonld`](./examples/product-video-showroom.jsonld) | A single showroom listing: `Product`, `Offer` and `VideoObject` |
 | [`examples/organization-webpage.jsonld`](./examples/organization-webpage.jsonld) | `Organization` + `WebPage` + `BreadcrumbList` skeleton |
