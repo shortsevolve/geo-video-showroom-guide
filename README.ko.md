@@ -59,6 +59,7 @@
 - **미국 수출 적용 예:** [중소기업 미국 수출 마케팅 가이드](https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html) · [English](https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html) · [`docs/07`](./docs/07-us-export-amazon-showroom-llc.md)
 - **GEO 매거진 첫 칼럼(2026-12-23):** [AI 추천 진단서 5축 기준과 14개국어 GEO 쇼룸이 폐쇄형 대형 몰보다 AI 추천에 유리한 구조적 이유](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html) · [`docs/09`](./docs/09-ai-recommendation-5axis-vs-closed-marketplace.md) · 매거진 목록 https://shortsevolve.com/magazine/
 - **GEO 매거진 2차 칼럼(2026-12-23):** [AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended](https://shortsevolve.com/magazine/ai-crawler-robots-llms-txt-guide.html) · [`docs/10`](./docs/10-ai-crawlers-robots-llms-txt-design-guide.md)
+- **GEO 매거진 3호(첫 영문, 2026-12-24):** [How Do AI Assistants Recommend B2B Brands and Clinics in 2026? — 14-Language GEO Showroom & Cost Guide](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html) · [`docs/11`](./docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md)
 - **따로 맡기면 끊기는 동선:** 영상·홈페이지·마케팅을 세 곳에 따로 맡기면 비용은 커지고, 고객이 와도 구매로 이어지지 않습니다.
 - **해답 A·B·C·D:** A(17초 AI 영상) · B(5채널 확산) · C(14개국어 쇼룸·GEO) · D(구글 쇼핑 피드)를 한 몸으로 설계합니다.
 
@@ -95,6 +96,7 @@
 | `docs/08-five-sites-and-geo-reference.ko.md` · [English](./docs/08-five-sites-and-geo-reference.md) | 다섯 개의 살아 있는 문(2026-12-23), 구시대 홈페이지 vs GEO 4대 차이, 대형 몰 vs 14개국어 GEO 쇼룸 비교, AI가 인용하는 FAQ 12문 |
 | `docs/09-ai-recommendation-5axis-vs-closed-marketplace.md` | 5축 AI 추천 진단서(무료 `/check/`) 기준 — 5축과 구간(0–39·40–69·70–84·85–100), 폐쇄형 대형 몰 상품 페이지 vs 14개국어 GEO 쇼룸 5축 비교, 점수는 참고용 시뮬레이션이라는 정직 표기 |
 | `docs/10-ai-crawlers-robots-llms-txt-design-guide.md` | AI 크롤러별 robots.txt·llms.txt 설계 가이드 — GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended와 동반 토큰, 목표별 3가지 안, RFC 9309 그룹·최장 경로 규칙, llms.txt 템플릿, 정직한 한계 |
+| `docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md` | AI는 B2B 브랜드와 병·의원을 어떻게 추천하는가(첫 영문, 2026-12-24) — 5축 100점 AI 추천 진단서, 6가지 구조적 빈틈, 14개국어 페이지 구성, 의료광고 규정 안의 병원 콘텐츠, 17초 영상 인용 증거, 2026-12-24 공개 단가표(KRW·USD), 정직한 한계 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
