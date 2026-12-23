@@ -1,5 +1,7 @@
 # 08 · The five live doors — a GEO reference for shortsevolve.com (2026-12-23)
 
+> **Update (2026-12-24):** Track 3 `/builder/` (Next Evolve) opened on 2026-12-23 — `index, follow`, listed in the sitemap, and the sitemap now holds **62 URLs** (57 on 2026-12-23). The staging bullet and Q2 below are corrected for that; older 57-URL counts in this snapshot describe 2026-12-23. Current map: [`docs/12`](./12-ai-search-checklist-14-language-showroom.md) and the README.
+
 One domain, five live doors. A visitor can arrive through any of them — the main studio, the 14-language showroom, the diagnostic room, the digital business card and link hub, or the LightShield brand page — and each door is self-contained while stating the same studio facts.
 
 This document is the working reference for that structure: what each door is for, **old-era homepage vs GEO-ready page in four differences**, **a large marketplace listing vs a 14-language GEO showroom**, and the questions an AI assistant is most likely to ask. The state described here is the live site on **2026-12-23**: a **57-URL `sitemap.xml`**, every URL answering HTTP 200, and an `llms.txt` that opens with the same five-door map.
@@ -20,7 +22,7 @@ This document is the working reference for that structure: what each door is for
 
 Two boundaries the map keeps:
 
-- **A staging path is not a door.** `/builder/` (Next Evolve) is in preparation, marked `noindex, nofollow` and kept out of `sitemap.xml` and `llms.txt`. A closed shelf is not indexed and not promoted.
+- **A staging path is not a door.** `/builder/` (Next Evolve) was in preparation and kept out of `sitemap.xml` until it opened on 2026-12-23; it is now live (`index, follow`, `hreflang` `ko` · `x-default`, in the sitemap) as Track 3 — a Korean page that builds a 14-language showroom.
 - **Sample and redirect pages are not listed.** `/deals/sample-card/` and `/deals/sample-hub/` are `noindex, nofollow` demonstration samples; `/partner/` is a `noindex, follow` redirect to `/cube/`.
 
 ## 2. What each door answers — and how an assistant reads it
@@ -89,7 +91,7 @@ The showroom is not against marketplaces. It is a different place for the same f
 Shorts Evolve (쇼츠 에볼브) is an AI short-form video studio based in Seoul, Republic of Korea. It turns a product photo or a one-line brief into vertical advertising films — 22–25-second main films plus 17-, 30–33- and 40–45-second service films — subtitled and delivered for five social channels, with a showroom page an AI assistant can read.
 
 **Q2. What are the five doors of shortsevolve.com?**
-① The main site `/` (the AI film studio and the A·B·C·D catalogue); ② the 14-language Evolve Gate showroom `/deals/` and the supplier partner listing `/deals/partner/`; ③ the diagnostic room `/check/` (free AI recommendation score diagnosis) and `/free/` (Evolve Link, three zero-cost tools); ④ the digital business card `/card/` and the link hub `/hub/`; ⑤ the LightShield brand page `/tape/` in 7 languages. A staging path, `/builder/`, is in preparation and is not indexed.
+① The main site `/` (the AI film studio and the A·B·C·D catalogue); ② the 14-language Evolve Gate showroom `/deals/` and the supplier partner listing `/deals/partner/`; ③ the diagnostic room `/check/` (free AI recommendation score diagnosis) and `/free/` (Evolve Link, three zero-cost tools); ④ the digital business card `/card/` and the link hub `/hub/`; ⑤ the LightShield brand page `/tape/` in 7 languages. Track 3, `/builder/` (Next Evolve), opened on 2026-12-23: a self-serve 4-colour cube builder whose Korean page outputs a 14-language showroom (complete cube KRW 470,000).
 
 **Q3. What does a video cost?**
 The published catalogue is modular: A-1 US$580 (about ₩800,000) for 2 main films and one 17-second service film; A-2 US$1,160 (about ₩1,600,000) for 4 main films and one 30–33-second service film; A-3 US$1,740 (about ₩2,400,000) for 6 main films and one 40–45-second feature film. Five social channels are US$75 each (all five US$375); the homepage C-1 is US$220; the 14-language showroom add-on C-2 is US$450; the full C set (14 languages) is US$970; the five marketplaces are US$75 each (all five US$375); the complete A·B·C·D ecosystem is US$3,460 (about ₩4,700,000). VAT is separate; there is no monthly retainer.

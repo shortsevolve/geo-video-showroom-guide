@@ -80,7 +80,7 @@ The Korean page links back in the same way. A visitor (and a crawler) can walk t
 - English sits under `/global/` (`/global/guide/…`), with `hreflang="en"` and `og:locale` `en_US`, alternate `ko_KR`.
 - Brand pages that exist in all seven languages sit under `/tape/<code>/…` with reciprocal links among all seven.
 - The fourteen-language Evolve Gate showroom sits under `/deals/` and `/deals/{code}/` — one path per language, reciprocal `hreflang` plus `x-default` (section 7).
-- Never put a language in a query string (`?lang=en`) — it splits the canonical URL.
+- Never put a language in a query string (`?lang=en`) for a path-based showroom — it splits the canonical URL. (Two in-page doors, `/check/` and `/card/`, do switch on `?lang=` from a single HTML file that keeps one canonical; that is a different pattern, recorded as it runs in [`docs/12`](./12-ai-search-checklist-14-language-showroom.md).)
 
 ## 5. Keeping the facts equal
 
