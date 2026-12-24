@@ -108,6 +108,7 @@
 - **GEO 매거진 3호(첫 영문, 2026-12-24):** [How Do AI Assistants Recommend B2B Brands and Clinics in 2026? — 15-Language GEO Showroom & Cost Guide](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html) · [`docs/11`](./docs/11-how-ai-assistants-recommend-b2b-brands-clinics-geo-showroom-cost-guide.md)
 - **GEO 매거진 4호(2026-12-24):** [2026년 1인 셀러·중소기업 쇼츠 광고 영상과 15개국어 글로벌 쇼룸 제작 비용은 얼마일까? — 모듈 단가·후불 체험 완전 비교](https://shortsevolve.com/magazine/shorts-ad-video-15-language-showroom-cost-2026.html) · [`docs/13`](./docs/13-shorts-ad-video-15-language-showroom-cost-2026.md)
 - **GEO 매거진 5호(두 번째 영문, 2026-12-24):** [How Do Manufacturers Get Recommended by AI Assistants in 2026? — 15-Language Spec Showroom Guide for OEM/ODM & B2B Suppliers](https://shortsevolve.com/magazine/how-manufacturers-get-recommended-by-ai-assistants.html) · [`docs/14`](./docs/14-how-manufacturers-get-recommended-by-ai-assistants.md)
+- **GEO 매거진 6호(한국어, 2026-12-24):** [한국 기업의 미국 LLC 1년 차 — 등록대리인·미국 주소·우편 비서·연차보고는 무엇을 준비할까?](https://shortsevolve.com/magazine/us-llc-year-1-maintenance-annual-report-2026.html) · [`docs/15`](./docs/15-us-llc-year-1-maintenance-annual-report.md)
 - **한 장 요약(2026-12-24):** [15개국어 쇼룸 AI 검색 점검표 — robots.txt·llms.txt 핵심 표 + 44항목 체크리스트](./docs/12-ai-search-checklist-15-language-showroom.ko.md) (English: [`docs/12`](./docs/12-ai-search-checklist-15-language-showroom.md))
 - **따로 맡기면 끊기는 동선:** 영상·홈페이지·마케팅을 세 곳에 따로 맡기면 비용은 커지고, 고객이 와도 구매로 이어지지 않습니다.
 - **해답 A·B·C·D:** A(17초 AI 영상) · B(5채널 확산) · C(15개국어 쇼룸·GEO) · D(구글 쇼핑 피드)를 한 몸으로 설계합니다.
@@ -218,6 +219,7 @@ A. `docs/`와 README의 글은 CC BY 4.0 — 출처 표시와 이 저장소 또�
 | `docs/12-ai-search-checklist-15-language-showroom.ko.md` · [English](./docs/12-ai-search-checklist-15-language-showroom.md) | 한 장 요약(2026-12-24) — `/deals/`·`/builder/`·`/check/`·`/card/` 15개국어 URL 지도, robots.txt 토큰 표와 3가지 안, llms.txt 설계 6원칙, 글로벌 15개국어 AI 추천 44항목 체크리스트 |
 | `docs/13-shorts-ad-video-15-language-showroom-cost-2026.md` | 2026년 쇼츠 광고 영상·15개국어 글로벌 쇼룸 제작 비용(2026-12-24) — A·B·C·D 모듈 단가(A-1 80만 · 15개국어 쇼룸 90만 · C 풀 130만 · 완전체 470만, 부가세 별도), 선결제 0원 24시간·72시간 후불 체험과 9.9만 스타터 타임딜, 무료 입구 2종, 예산별 조합, 업종별 구성, 계약 전 확인 6가지 |
 | `docs/14-how-manufacturers-get-recommended-by-ai-assistants.md` | 제조사·OEM/ODM은 AI 추천을 어떻게 받는가(두 번째 영문, 2026-12-24) — 구매 담당자의 AI가 묻는 것, 6가지 빈틈, 15개국어 스펙 쇼룸, 인용되는 HTML 스펙 표·Product JSON-LD, 인증서·시험성적·원산지 정직 표기(ISO 9001 · CE · FDA 등록≠승인 · RoHS), 17초 영상과 VideoObject, 마켓플레이스와 자체 쇼룸의 역할, 2026-12-24 공개 단가와 선결제 0원 24·72시간 체험, 정직한 한계 |
+| `docs/15-us-llc-year-1-maintenance-annual-report.md` | 한국 기업의 미국 LLC 1년 차 유지(한국어, 2026-12-24) — 등록대리인·미국 주소 3가지·우편 비서, 와이오밍 연차보고(설립 기념월 1일, 최소 $60)·델라웨어 연간세금(6월 1일, $400, 연차보고 없음), IRS Form 5472+pro forma 1120(4월 15일, $25,000 벌점), 국제 신청자 EIN, 2026-08-11 최종규칙 이후 FinCEN BOI(미국 설립 회사 면제), 판매세·소득세 메모, 자주 놓치는 7가지, 15개국어 쇼룸·공개 단가·무료 입구 2종·선결제 0원 체험 |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
