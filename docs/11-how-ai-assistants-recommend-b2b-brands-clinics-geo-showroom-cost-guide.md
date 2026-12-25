@@ -134,12 +134,12 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 | | A-3 | 6 main films (22–25 s) + one 40–45 s feature film | 2,400,000 | US$1,740 |
 | B. Five social channels | B-1 to B-5 | YouTube · Instagram · TikTok · Facebook · X (Twitter) or Threads — opened, connected, SEO/GEO baseline, operation handover | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
 | C. Web and 15-language showroom | C-1 | Homepage · mini showroom (green) | 300,000 | US$220 |
-| | C-2 | 15-language showroom add-on (Korean included) | 600,000 (15 languages together 900,000) | US$450 (15-language showroom to US$670) |
+| | C-2 | 15-language showroom add-on (Korean included) | 700,000 (15 languages together 1,000,000) | US$510 (15-language showroom to US$730) |
 | | C-3 | Domestic checkout — bank transfer, tax invoice, Korean PG | 100,000 | US$75 |
 | | C-4 | Overseas checkout — PayPal, overseas cards, Apple Pay | 100,000 | US$75 |
 | | C-5 | Mobile card (black) | 100,000 | US$75 |
 | | C-6 | Link hub (ivory) | 100,000 | US$75 |
-| C full set | C-1 to C-6 | All 15 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,300,000 | US$970 |
+| C full set | C-1 to C-6 | All 15 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,400,000 | US$1,030 |
 | D. Five global marketplaces | D-1 to D-5 | Amazon (US) · Walmart · Alibaba.com · Rakuten · Shopee | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
 
 **Example combinations**
@@ -148,7 +148,7 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 |---|---|---|
 | START — just the one thing | A-1 | US$580 · KRW 800,000 |
 | STORE — store and card | A-2 · C-1 · C-6 · C-5 | US$1,530 |
-| ECOSYSTEM — the complete ecosystem | A-3 · B (all five) · C-1 · C-2 · C-3 · C-4 · C-5 · C-6 · D (all five) | US$3,460 · KRW 4,700,000 |
+| ECOSYSTEM — the complete ecosystem | A-3 · B (all five) · C-1 · C-2 · C-3 · C-4 · C-5 · C-6 · D (all five) | US$3,520 · KRW 4,800,000 |
 
 **Ways in, as of 2026-12-24**
 
@@ -179,7 +179,7 @@ They quote pages whose facts they can read and cross-check; size alone does not 
 No. The score is a reference simulation from a standard diagnostic model; a deep-dive measurement report is prepared by the team on request.
 
 **Q. How much does a 15-language GEO showroom cost?**
-C-1 US$220 (KRW 300,000) + C-2 US$450 (KRW 600,000) = US$670. Full C set C-1 to C-6: US$970 (KRW 1,300,000), including a 63-second master showreel, a custom logo and a 5-second 3D motion logo. VAT excluded; USD at KRW 1,380 = US$1.
+C-1 US$220 (KRW 300,000) + C-2 US$510 (KRW 700,000) = US$730. Full C set C-1 to C-6: US$1,030 (KRW 1,400,000), including a 63-second master showreel, a custom logo and a 5-second 3D motion logo. VAT excluded; USD at KRW 1,380 = US$1.
 
 **Q. How long does production take?**
 Five days from a confirmed brief (a weekend inside the run runs over the weekend); the exact schedule is fixed at consultation; delivery after review and approval. No monthly retainer after handover.

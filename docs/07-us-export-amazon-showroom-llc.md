@@ -139,12 +139,12 @@ The scope, the terms — payment schedule and timing, the year-2 maintenance —
 | A-3 | 6 main films + one 40–45 second feature film | US$1,740 (₩2,400,000) |
 | B | Five social channels — YouTube · Instagram · TikTok · Facebook · X (Twitter) or Threads | US$75 each · US$375 all five |
 | C-1 | Homepage and mini showroom — 3–5 products | US$220 (₩300,000) |
-| C-2 | 15-language set add-on — KR · EN · JA · ZH · ES · FR · HI · DE · AR (RTL) · PT · IT · TH · ID · VI · NL | US$450 (₩600,000; ₩900,000 including Korean) |
+| C-2 | 15-language set add-on — KR · EN · JA · ZH · ES · FR · HI · DE · AR (RTL) · PT · IT · TH · ID · VI · NL | US$510 (₩700,000; ₩1,000,000 including Korean) |
 | C-3 · C-4 | Domestic checkout · overseas checkout | US$75 each |
 | C-5 · C-6 | Mobile card · link hub | US$75 each |
-| C full set | C-1 to C-6, 15 languages + one 63-second corporate master showreel + custom logo and 5-second 3D motion logo | US$970 (₩1,300,000) |
+| C full set | C-1 to C-6, 15 languages + one 63-second corporate master showreel + custom logo and 5-second 3D motion logo | US$1,030 (₩1,400,000) |
 | D | Five global marketplaces — Amazon (US) · Walmart · Alibaba.com · Rakuten · Shopee | US$75 each · US$375 all five |
-| A·B·C·D | Complete ecosystem — A-3 + B five channels + C full set + D five marketplaces | US$3,460 (₩4,700,000) |
+| A·B·C·D | Complete ecosystem — A-3 + B five channels + C full set + D five marketplaces | US$3,520 (₩4,800,000) |
 
 USD is converted at KRW 1,380 = US$1 and confirmed on the invoice. The Starter kit — digital business card + 5-link hub — is KRW 99,000 (VAT separate).
 

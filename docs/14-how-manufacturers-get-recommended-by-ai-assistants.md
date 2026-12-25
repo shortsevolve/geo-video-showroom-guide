@@ -137,11 +137,11 @@ Shorts Evolve's D module opens, sets up and lists on five marketplaces — Amazo
 | A-3 Video | 6 main films + one 40–45 s service film | 2,400,000 | US$1,740 |
 | B Five channels | Per channel | 100,000 · 500,000 for five | US$75 · US$375 |
 | C-1 Homepage · mini showroom | Question-style headings, tables, FAQ, JSON-LD; 3–5 products; domain and hosting free | 300,000 | US$220 |
-| C-2 15-language add-on | All 15 languages together | 600,000 | US$450 |
-| 15-language showroom | C-1 + C-2 | 900,000 | US$670 |
-| C full set (C-1 to C-6) | Showroom + 15 languages + domestic and overseas checkout + mobile card + link hub + 63-second showreel, custom logo, 5-second 3D motion logo | 1,300,000 | US$970 |
+| C-2 15-language add-on | All 15 languages together | 700,000 | US$510 |
+| 15-language showroom | C-1 + C-2 | 1,000,000 | US$730 |
+| C full set (C-1 to C-6) | Showroom + 15 languages + domestic and overseas checkout + mobile card + link hub + 63-second showreel, custom logo, 5-second 3D motion logo | 1,400,000 | US$1,030 |
 | D Global marketplaces | Per marketplace; five US$375 | 100,000 · 500,000 for five | US$75 · US$375 |
-| A·B·C·D complete ecosystem | A-3 + B five + C full + D five | 4,700,000 | US$3,460 |
+| A·B·C·D complete ecosystem | A-3 + B five + C full + D five | 4,800,000 | US$3,520 |
 
 Free entrances and the US$0-upfront try-then-pay structure:
 
@@ -151,7 +151,7 @@ Free entrances and the US$0-upfront try-then-pay structure:
 | GEO digital card · `/card/?lang=en` | 15-language digital business card — .vcf, QR, email, Instagram DM | Free | Open in the browser |
 | 24-hour try — Self / Entry Kit | 15-language digital card + 5-link hub 1+1 starter | US$19 · KRW 20,000 | US$0 upfront; real link for 24 hours; pay only if you keep it |
 | 24-hour try — Deal 01 (done for you) | Card + link hub + custom 3-colour logo + 5-second 3D motion logo (No. 1–30) | US$75 · KRW 99,000 (regular US$150 · KRW 200,000) | Time deal, first 100, until 2026-12-26 09:00 KST |
-| 72-hour try — C self kit | 15-language AI web showroom self kit | US$99 · KRW 130,000 | US$0 upfront; 72 hours on a trial link; original HTML after payment |
+| 72-hour try — C self kit | 15-language AI web showroom self kit | US$103 · KRW 140,000 | US$0 upfront; 72 hours on a trial link; original HTML after payment |
 
 All modules are set up and handed over; there is no monthly retainer. The trial is not a free product — it is US$0 upfront.
 

@@ -179,10 +179,10 @@ Shorts Evolve does not sell the 17.00-second service film on its own; it is the 
 | **A-3 Video** | 6 main films + one 40–45 s service film | 2,400,000 | US$1,740 |
 | **B Five channels** | YouTube, Instagram, TikTok, Facebook and X or Threads — per channel | 100,000 each · 500,000 for five | US$75 each · US$375 for five |
 | **C-1 Homepage · mini showroom** | Question-style headings, tables, FAQ and JSON-LD; 3–5 products; domain and hosting free | 300,000 | US$220 |
-| **C-2 15-language add-on** | All 15 languages together — C-1 + C-2 = the 15-language showroom | 600,000 | US$450 |
-| **C full set (C-1 to C-6)** | Showroom + 15 languages + domestic and overseas checkout + mobile card + link hub + 63-second master showreel, custom logo and 5-second 3D motion logo | 1,300,000 | US$970 |
+| **C-2 15-language add-on** | All 15 languages together — C-1 + C-2 = the 15-language showroom | 700,000 | US$510 |
+| **C full set (C-1 to C-6)** | Showroom + 15 languages + domestic and overseas checkout + mobile card + link hub + 63-second master showreel, custom logo and 5-second 3D motion logo | 1,400,000 | US$1,030 |
 | **D Global marketplaces** | Amazon US, Walmart, Alibaba.com, Rakuten, Shopee + Google Shopping feed — per marketplace | 100,000 each · 500,000 for five | US$75 each · US$375 for five |
-| **A·B·C·D complete ecosystem** | A-3 + B five channels + C full set + D five marketplaces | 4,700,000 | US$3,460 |
+| **A·B·C·D complete ecosystem** | A-3 + B five channels + C full set + D five marketplaces | 4,800,000 | US$3,520 |
 
 ### Free entrances and the US$0-upfront try-then-pay structure
 
@@ -192,7 +192,7 @@ Shorts Evolve does not sell the 17.00-second service film on its own; it is the 
 | **Free GEO digital card trial** · `/free/?tab=card&lang=en` | 1-language self-service digital business card — .vcf contact save, HTML download, built in the browser in about a minute | **Free** | Open in the browser |
 | **24-hour try, then pay — Self / Entry Kit** | 15-language digital card + 5-link hub 1+1 starter | US$19 · KRW 20,000 | Apply with US$0 upfront; use the real link for 24 hours; pay only if you keep it |
 | **24-hour try, then pay — Deal 01 (done for you)** | 15-language digital card + link hub + custom logo (3 colour versions) and 5-second 3D motion logo for No. 1–30 | US$75 · KRW 99,000 (regular US$150 · KRW 200,000) | Time deal, first 100, until 2026-12-26 09:00 KST; US$0 upfront, try 24 hours then pay |
-| **72-hour try, then pay — C self kit** | 15-language AI web showroom self kit (home, products, FAQ and terms in 15 languages · payment links · mobile card and link hub · GEO structured data) | US$99 · KRW 130,000 | Apply with US$0 upfront; 72 hours on a trial link; original HTML handed over after payment |
+| **72-hour try, then pay — C self kit** | 15-language AI web showroom self kit (home, products, FAQ and terms in 15 languages · payment links · mobile card and link hub · GEO structured data) | US$103 · KRW 140,000 | Apply with US$0 upfront; 72 hours on a trial link; original HTML handed over after payment |
 
 The trial is not a free product: it is "US$0 upfront". Nothing is charged for applying or for the trial period itself; you pay when you decide to keep what you have used. Paid media is never included in any module, and there is no monthly retainer after handover. Check the live terms at https://shortsevolve.com/deals/en/ before you reserve.
 
@@ -218,7 +218,7 @@ Because the decision to keep watching is made in the first frame. The 0.00–0.8
 Four things: the official logo, the brand name as the brand writes it, the location or market, and one contact route — held from 14.0 to 17.0 seconds. The card carries no claims and no invented awards or brand marks; generated placeholder logos are removed in the final composite.
 
 **Do you pre-produce a film so I can see a 17.00-second video first?**
-No. There is no pre-produced film before an order. You can review published production work and the 63-second master showreel, then receive a written scope and quote. The 17.00-second service film is the paid specification included in A-1. Two entrances are free — the AI Recommendation Report and the GEO digital card — and paid kits can be tried with US$0 upfront: 24 hours US$19 (KRW 20,000) or 72 hours US$99 (KRW 130,000).
+No. There is no pre-produced film before an order. You can review published production work and the 63-second master showreel, then receive a written scope and quote. The 17.00-second service film is the paid specification included in A-1. Two entrances are free — the AI Recommendation Report and the GEO digital card — and paid kits can be tried with US$0 upfront: 24 hours US$19 (KRW 20,000) or 72 hours US$103 (KRW 140,000).
 
 **How much does a 17.00-second film cost?**
 It is included in A-1: US$580 (KRW 800,000) for two 22–25-second main films plus one 17.00-second service film, with subtitles in 15 languages. A-2 is US$1,160 (KRW 1,600,000) and A-3 is US$1,740 (KRW 2,400,000). Prices exclude 10% VAT; USD is converted at KRW 1,380 = US$1 and confirmed on the invoice.
