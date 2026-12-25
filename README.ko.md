@@ -18,6 +18,7 @@
 | ③ 에볼브 링크 — 0원 입구 3종 | https://shortsevolve.com/free/ |
 | ④ 디지털 명함 · 링크 허브 (15개국어) | https://shortsevolve.com/card/ · https://shortsevolve.com/hub/ |
 | ⑤ 라이트실드 브랜드 페이지 (7개국어) | https://shortsevolve.com/tape/ |
+| ⑥ 15개국어 스마트 상담 챗봇 (15개국어, 예: `?lang=en`) | https://shortsevolve.com/chatbot/ |
 | 미국 수출 칼럼 — 영문 (2026-12-23) | https://shortsevolve.com/global/guide/us-export-amazon-showroom-llc.html |
 | 미국 수출 칼럼 — 국문 (2026-12-23) | https://shortsevolve.com/guide/us-export-amazon-showroom-llc.html |
 | GEO 매거진 | https://shortsevolve.com/magazine/ |
@@ -230,6 +231,7 @@ A. `docs/`와 README의 글은 CC BY 4.0 — 출처 표시와 이 저장소 또�
 | `docs/18-what-do-you-need-before-selling-on-amazon-us-w8ben-tax-interview-checklist.md` | 아마존 US 입점 전 무엇이 필요한가 — W-8BEN 세금 인터뷰·판매자 계정·컴플라이언스 체크리스트(네 번째 영문, 2026-12-25) — 9항목 체크리스트, 판매 플랜(개인 US$0.99/개·프로페셔널 US$39.99/월)과 추천 수수료(대부분 8~15%·최소 US$0.30), 등록 5단계와 신원 확인 서류(정부 발급 신분증·180일 이내 주소 증빙·셀피 또는 화상 통화), 세금 정보 인터뷰(전 판매자 필수 — W-9·W-8BEN·W-8BEN-E, 전자 서명 또는 FinOps Tax P.O. Box 80683 우편), W-8BEN·W-8BEN-E 필드별 기재, TIN·EIN·ITIN(국제 신청 전화 267-941-1099·팩스·우편, ITIN Form W-7 4~6주), 한미 조세조약 제14조 로열티율(15%·10%), W-8 유효기간(제공 연도 3년 뒤 12월 31일 — 2026년 제공분 2029-12-31), 검증·Form 1042-S, 판매세(Marketplace Tax Collection)·제품 컴플라이언스(CPC·FCC·FDA)·보험(월 US$10,000 초과 시 30일 내 US$1,000,000)·계정 건강 지표, 흔한 실수 7가지, 무료 입구 2종·선결제 0원 체험 |
 | `docs/19-shorts-ad-production-preparation-checklist-2026.md` | 쇼츠 광고 영상 제작 의뢰 전 준비물은 무엇일까? — 사진 몇 장·로고·한 문장으로 시작하는 법(한국어, 2026-12-25) — 준비물 다섯 가지(상호·지역·품목·로고·사진 몇 장·한 문장·연락 동선), 한 문장 치환표·다섯 칸 공식, 로고·사진 파일 점검표, 제작 절차 6단계와 표준 기간, 검수 게이트 6개, 기본 수정 2회·추가 비용, 납품 규격(9:16 MP4 1080×1920·엔드카드 3초·15개국어 자막), 업종별 준비물, 계약서 확인 5항목, 2026-12-25 공개 단가(A-1 80만/ US$580 · C-2 70만/US$510 · C 풀 140만/US$1,030 · 완전체 480만/US$3,520, 부가세 별도), 무료 입구 2종·선결제 0원 체험 |
 | `docs/20-accounting-tax-law-firms-ai-recommendation-showroom-2026.md` | 회계·세무·법률 전문직이 AI 어시스턴트에 추천받는 법 — 15개국어 전문직 쇼룸 가이드(다섯 번째 영문, 2026-12-25) — 의뢰인이 AI에게 묻는 6가지 질문과 6가지 구조적 빈틈, 전문직 광고 규정(ABA Model Rules 7.1·7.2(a)~(d)·7.3, 2018년 7.4·7.5 삭제, IRS Circular 230 §10.30, AICPA Code §1.600.001·§1.600.010·§1.510.001, 변호사법 제23조·제113조·제112조, 세무사법 제12조의7·시행령 제33조, 공인회계사법, 공인노무사법, 표시광고법 제3조·제5조), “승소율·평균 환급액·절감액 보장”을 확인 가능한 사실로 바꾸는 치환표, FTC 후기·리뷰 규칙(16 CFR 255·465), 15개국어 전문직 쇼룸 7요소(라이선스 블록·사건 유형 페이지·지역과 언어·수수료 기준·사람과 자격·확인 가능한 증거·다음 단계 1개), LegalService·AccountingService JSON-LD(hasCredential·areaServed), 17.00초 전문직 영상과 VideoObject, 2026-12-25 공개 단가(C-2 KRW 700,000/US$510·C 풀 KRW 1,400,000/US$1,030·완전체 KRW 4,800,000/US$3,520, 부가세 별도)와 무료 입구 2종·선결제 0원 체험. |
+| `docs/21-fifteen-language-chatbot-widget-guide.md` | 홈페이지·쇼핑몰에 붙이는 15개국어 상담 챗봇 위젯 가이드(영문, 2026-12-25) — 3-in-1(자동 응대 FAQ 챗봇·실시간 채팅 인계·이메일 자동 접수), 15개 언어, 브라우저 언어 감지, 코드 1줄 설치, FAQ 데이터 모델(15개/30개), 다국어 위젯 디자인 점검표(아랍어 RTL·긴 독일어 복합어·숫자 표기), 2026-12-25 공개 조건(월 KRW 9,800/US$7·1회 맞춤 대행 세팅 KRW 99,000/US$75·24시간 먼저 체험), 정직한 한계. 라이브: https://shortsevolve.com/chatbot/?lang=en |
 | `examples/*.jsonld` · `examples/llms.txt` · `examples/robots.txt` | 그대로 복사해 고칠 수 있는 예제 |
 
 ## 솔직한 한계
