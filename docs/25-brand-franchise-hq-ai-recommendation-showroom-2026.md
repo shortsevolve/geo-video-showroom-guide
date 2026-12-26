@@ -157,7 +157,8 @@ Published 2026-12-26. Prose in `docs/` and the READMEs: CC BY 4.0 — reuse with
     "@type": "ContactPoint",
     "contactType": "customer service",
     "email": "hello@example-brand.kr",
-    "availableLanguage": ["ko","en","ja","zh","es","fr","hi","de","ar","pt","it","th","id","vi","nl"]
+    "availableLanguage": ["ko","en","ja","zh","es","fr","hi","de","ar",
+                         "pt","it","th","id","vi","nl"]
   }
 }
 ```
