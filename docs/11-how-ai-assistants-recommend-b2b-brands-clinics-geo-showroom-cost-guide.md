@@ -139,7 +139,7 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 | | C-4 | Overseas checkout — PayPal, overseas cards, Apple Pay | 100,000 | US$75 |
 | | C-5 | Mobile card (black) | 100,000 | US$75 |
 | | C-6 | Link hub (ivory) | 100,000 | US$75 |
-| C full set | C-1 to C-6 | All 15 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,400,000 | US$1,030 |
+| C full set | C-1 to C-7 | All 15 languages + one 63-second master showreel + custom logo + 5-second 3D motion logo | 1,500,000 | US$1,100 |
 | D. Five global marketplaces | D-1 to D-5 | Amazon (US) · Walmart · Alibaba.com · Rakuten · Shopee | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
 
 **Example combinations**
@@ -148,7 +148,7 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 |---|---|---|
 | START — just the one thing | A-1 | US$580 · KRW 800,000 |
 | STORE — store and card | A-2 · C-1 · C-6 · C-5 | US$1,530 |
-| ECOSYSTEM — the complete ecosystem | A-3 · B (all five) · C-1 · C-2 · C-3 · C-4 · C-5 · C-6 · D (all five) | US$3,520 · KRW 4,800,000 |
+| ECOSYSTEM — the complete ecosystem | A-3 · B (all five) · C-1 · C-2 · C-3 · C-4 · C-5 · C-6 · D (all five) | US$3,590 · KRW 4,900,000 |
 
 **Ways in, as of 2026-12-24**
 
@@ -158,9 +158,9 @@ Prices are in Korean won and **exclude 10% VAT**; USD figures are converted at *
 | Free 17-second sample | One custom 17-second film made with your brand name | Free | — |
 | Evolve Link (https://shortsevolve.com/free/) | 1-language self-service trial digital card (auto-generated, bottom badge) | KRW 0 | KRW 0 |
 | KRW 10,000 product (Kmong · Jaenung) | 1:1 expert GEO precision diagnosis report + badge-free 1-language digital card | KRW 10,000 | Paid |
-| Evolve Gate Deal 01 (https://shortsevolve.com/deals/en/) | 7-language digital card + 5-link hub 1+1; No. 1–30 adds custom logo + 5-second 3D motion logo | KRW 99,000 · US$75 (regular KRW 200,000 · US$150) | US$0 free reservation |
+| Evolve Gate Deal 01 (https://shortsevolve.com/deals/en/) | 7-language digital card + 5-link hub 1+1; No. 1–30 (first 30 only) receives the full card + hub + custom logo + 5-second 3D motion logo package at 67% off | KRW 99,000 · US$75 (regular KRW 300,000 · US$225) | US$0 free reservation |
 
-Evolve Gate Deal 01 is a 72-hour time deal (2026-12-23 09:00 – 2026-12-26 09:00 KST), first 100 reservations: No. 1–30 add a custom logo and a 5-second 3D motion logo; No. 31–100 get the base 1+1. The 7 languages on the card are Korean, English, Japanese, Chinese, Spanish, French and Hindi — a starter card, not the 15-language showroom. Deal 02 (custom logo + 5-second 3D motion logo, single item) is US$39 (regular US$79). No fake reviews: the page shows 0 reviews posted until a customer's production and delivery are complete and verified.
+Evolve Gate Deal 01 is a 72-hour time deal (2026-12-23 09:00 – 2026-12-26 09:00 KST), first 30 reservations only: the full C-5 + C-6 + C-7 package (card + hub + custom logo + 5-second 3D motion logo) at 67% off. The 7 languages on the card are Korean, English, Japanese, Chinese, Spanish, French and Hindi — a starter card, not the 15-language showroom. Deal 02 (custom logo + 5-second 3D motion logo, single item) is US$39 (regular US$79). No fake reviews: the page shows 0 reviews posted until a customer's production and delivery are complete and verified.
 
 ## 8. Free checks in five steps
 
@@ -179,7 +179,7 @@ They quote pages whose facts they can read and cross-check; size alone does not 
 No. The score is a reference simulation from a standard diagnostic model; a deep-dive measurement report is prepared by the team on request.
 
 **Q. How much does a 15-language GEO showroom cost?**
-C-1 US$220 (KRW 300,000) + C-2 US$510 (KRW 700,000) = US$730. Full C set C-1 to C-6: US$1,030 (KRW 1,400,000), including a 63-second master showreel, a custom logo and a 5-second 3D motion logo. VAT excluded; USD at KRW 1,380 = US$1.
+C-1 US$220 (KRW 300,000) + C-2 US$510 (KRW 700,000) = US$730. Full C set C-1 to C-7: US$1,100 (KRW 1,500,000), including a 63-second master showreel, a custom logo and a 5-second 3D motion logo. VAT excluded; USD at KRW 1,380 = US$1.
 
 **Q. How long does production take?**
 Five days from a confirmed brief (a weekend inside the run runs over the weekend); the exact schedule is fixed at consultation; delivery after review and approval. No monthly retainer after handover.
@@ -188,7 +188,7 @@ Five days from a confirmed brief (a weekend inside the run runs over the weekend
 Yes, within the Medical Service Act. A clinic video may describe the clinic, departments, hours and location, show the space and the consultation process, and explain how to book. It may not claim a treatment result, show before-and-after or patient experience as persuasion, or compare clinics. Where pre-review is required, the video is held until approval exists. Not legal advice.
 
 **Q. Does the Evolve Gate ₩99,000 deal include the 15-language showroom?**
-No. Evolve Gate Deal 01 is a separate 72-hour time deal for a 7-language digital card, a 5-link hub, a custom logo and (No. 1–30) a 5-second 3D motion logo. The 15-language showroom is the C module.
+No. Evolve Gate Deal 01 is a separate 72-hour time deal for a 7-language digital card, a 5-link hub, a custom logo and a 5-second 3D motion logo (C-7, included in the package). The 15-language showroom is the C module.
 
 ## 10. Honest limits
 
@@ -197,5 +197,5 @@ No. Evolve Gate Deal 01 is a separate 72-hour time deal for a 7-language digital
 - No fake reviews, no invented numbers, no invented credentials.
 - Prices exclude 10% VAT; USD at KRW 1,380 = US$1 confirmed on the invoice; paid media never included; no monthly retainer after handover.
 - Crawler names and policies change — the operators' current documentation is the authority ([`docs/10`](./10-ai-crawlers-robots-llms-txt-design-guide.md)).
-- Time deals can close early once the first 100 reservations are filled.
+- Time deals can close early once the first 30 reservations are filled.
 - This article is not legal, medical or investment advice.

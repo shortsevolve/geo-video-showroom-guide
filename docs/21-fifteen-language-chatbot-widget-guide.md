@@ -78,10 +78,12 @@ A useful starting set of 15 questions for a shop: shipping time · shipping coun
 
 | Plan | Price | What is included |
 |---|---|---|
-| Monthly subscription | **KRW 9,800/month** (VAT excluded) · **US$7/month** | 15-language auto-switch widget, 15 brand FAQs (15 languages), 3-in-1 (FAQ bot · live chat · email capture), one-line install, install guide, voice input and read-aloud, optional KakaoTalk/WhatsApp buttons |
-| One-time done-for-you setup | **KRW 99,000** · **US$75** | Site analysis, 30 industry FAQs, 15-language copy and conversation flow, installation done for you |
+| 1 month | **KRW 9,800** (VAT excluded) · **US$7** | 15-language auto-switch widget, 15 brand FAQs (15 languages), 3-in-1 (FAQ bot · live chat · email capture), one-line install, install guide, voice input and read-aloud, optional KakaoTalk/WhatsApp buttons |
+| 6 months | **KRW 54,000** · **US$40** (about 8% off) | Same as the 1-month plan |
+| 1 year (recommended) | **KRW 79,000** · **US$59** (about 33% off · 4 months free) | Same as the 1-month plan |
 
-- **24-hour free trial before paying** (KRW/USD).
+- **$0 upfront — 72-hour free trial before paying** (KRW/USD).
+- **Setup is $0 and there is no separate installation product.** One line of code connects to the Shorts Evolve digital card, link hub or 15-language showroom, or to any existing homepage where one line of HTML can be added (Imweb, Cafe24, shops, clinics, academies). 15 brand-fit FAQs are included by default.
 - Included: 1 site, 1 line of code, mobile layout. Not included: free-form generative chatbot, product/order database or payment integration, human CS outsourcing, extra sites, channel accounts (customer-owned), domain/hosting fees.
 - Refund: full refund before code/installation is delivered; production faults and wrong links fixed free of charge.
 

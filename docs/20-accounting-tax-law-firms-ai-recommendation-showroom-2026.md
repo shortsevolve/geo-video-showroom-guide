@@ -38,7 +38,7 @@ A client now asks an AI assistant “who should I talk to about a tax audit in S
 
 - **An AI assistant names a professional firm from what it can read and check on the firm’s own pages** — who is licensed and in which jurisdiction, what kinds of matters, where and in what languages, how the fee is set, and the one next step. It does not hear a reputation from a waiting room; it reads a website, structured data and third-party pages. A 15-language showroom that states these facts on the firm’s own domain is the source an engine can quote.
 - **What a firm may say is limited, and the U.S. and Korean limits point the same way.** ABA Model Rule 7.1 bars false or misleading communications; 7.2(b) bars giving anything of value to a person for recommending the lawyer; 7.2(c) limits “certified specialist”; 7.3 comment [1] says a website, or an answer generated in response to electronic searches, is not a solicitation. Korea’s Attorney Act Article 23 lists seven prohibited advertisements; IRS Circular 230 §10.30 bans false, fraudulent, coercive, misleading or deceptive claims; the AICPA Code §1.600.001 does the same for members in public practice.
-- **So the showroom is built from claims that can be checked:** registration and license, fields of practice, matter types, steps and typical timelines, fee basis, and what is not promised. “Win rate 98%” and “savings guaranteed” are replaced by what happened in a defined matter type, over what period, for whom, on what calculation basis and conditions. Prices for the build are published in Section 13 (15-language showroom C-2 KRW 700,000 / US$510 · full C KRW 1,400,000 / US$1,030 · complete ecosystem KRW 4,800,000 / US$3,520, VAT excluded).
+- **So the showroom is built from claims that can be checked:** registration and license, fields of practice, matter types, steps and typical timelines, fee basis, and what is not promised. “Win rate 98%” and “savings guaranteed” are replaced by what happened in a defined matter type, over what period, for whom, on what calculation basis and conditions. Prices for the build are published in Section 13 (15-language showroom C-2 KRW 700,000 / US$510 · full C KRW 1,500,000 / US$1,100 · complete ecosystem KRW 4,900,000 / US$3,590, VAT excluded).
 
 **Table A. The short answer — six questions about professional firms and AI recommendation (as of 2026-12-25)**
 
@@ -49,7 +49,7 @@ A client now asks an AI assistant “who should I talk to about a tax audit in S
 | Can a firm call itself a “specialist” or “certified”? | Under Model Rule 7.2(c), only if certified as a specialist by an organization approved by a state authority (or accredited by the ABA) and the certifying organization is named. Korea’s Attorney Act Article 23(2)(2) prohibits any qualification or title with no legal basis. Tax accountants must show their registered name and office name (Enforcement Decree Article 33). | Table 3 · Table 4 · Table 7 |
 | Can a firm pay for a recommendation? | Model Rule 7.2(b) bars compensating, giving or promising anything of value to a person for recommending the lawyer’s services, with narrow exceptions (advertising costs, legal service plans or qualified referral services, a law-practice purchase, a non-exclusive reciprocal referral with the client informed, nominal gifts). Directory listings by practice area, without more, are not “recommendations” (comment [2]). | Table 3 · Section 03 |
 | Can a tax firm publish fees, “average refunds” or a win rate? | Circular 230 §10.30(b) allows a published fee schedule — fixed fees for specific routine services, hourly rates, a range for particular services and the initial consultation fee — and must say whether costs are extra. §10.30(a)(1) bans false, fraudulent, coercive, misleading or deceptive claims. AICPA §1.600.010 bars unjustified expectations of favorable results. Korea’s Tax Accountants Act Article 12-7 (in force 2026-06-24) and Decree Article 33 bar average refund figures without the basis, target and conditions. | Tables 5–7 · Sections 05–06 |
-| What does a professional-services showroom cost? | 2026-12-25 published module prices: 15-language showroom C-2 KRW 700,000<br>US$510 · full C KRW 1,400,000<br>US$1,030 · complete A·B·C·D ecosystem KRW 4,800,000<br>US$3,520 (VAT excluded, KRW 1,380 = US$1). Two free entry points and $0-upfront trials (24 hours KRW 99,000<br>US$75 · 72 hours KRW 140,000<br>US$103). | Tables 15–16 · Section 13 |
+| What does a professional-services showroom cost? | 2026-12-25 published module prices: 15-language showroom C-2 KRW 700,000<br>US$510 · full C KRW 1,500,000<br>US$1,100 · complete A·B·C·D ecosystem KRW 4,900,000<br>US$3,590 (VAT excluded, KRW 1,380 = US$1). Two free entry points and $0-upfront trials (24 hours KRW 99,000<br>US$75 · 72 hours KRW 150,000<br>US$110). | Tables 15–16 · Section 13 |
 
 ## 01 What do clients ask an AI assistant before they call a law, tax or accounting firm?
 
@@ -359,9 +359,9 @@ Shorts Evolve publishes its build as four modules — **A** (video), **B** (five
 | **C-2** | 15-language auto-switching showroom (14 foreign languages × KRW 50,000) | KRW 700,000 | US$510 |
 | **C-1 + C-2** | 15-language showroom including Korean | KRW 1,000,000 | US$730 |
 | **C-3 · C-4 · C-5 · C-6** | Domestic checkout · overseas checkout · mobile card · link hub — each | KRW 100,000 each | US$75 each |
-| **C full (C-1 to C-6)** | The whole 15-language showroom — includes the 63-second corporate master showreel, custom logo design and a 5-second 3D motion logo | KRW 1,400,000 | US$1,030 |
+| **C full (C-1 to C-7)** | The whole 15-language showroom — includes the 63-second corporate master showreel, custom logo design and a 5-second 3D motion logo | KRW 1,500,000 | US$1,100 |
 | **D. Global marketplaces** | Amazon US · Walmart · Alibaba.com · Rakuten · Shopee — KRW 100,000 per marketplace | Five KRW 500,000 | US$375 |
-| **A·B·C·D complete ecosystem** | A-3 + B five channels + C full + D five marketplaces | KRW 4,800,000 | US$3,520 |
+| **A·B·C·D complete ecosystem** | A-3 + B five channels + C full + D five marketplaces | KRW 4,900,000 | US$3,590 |
 
 **Table 16. Two free entry points and the $0-upfront trials**
 
@@ -370,7 +370,7 @@ Shorts Evolve publishes its build as four modules — **A** (video), **B** (five
 | **Free entry ①** | [AI Recommendation Report](https://shortsevolve.com/check/?lang=en) — a company name and a representative’s name, five axes out of 100, a reference simulation | Free |
 | **Free entry ②** | [GEO digital card trial](https://shortsevolve.com/free/?tab=card&lang=en) in one language — the finished sample is at [/card/?lang=en](https://shortsevolve.com/card/?lang=en) | Free |
 | **24-hour trial (No. 1)** | 15-language digital card + 5-link hub 1+1 — $0 upfront, try for 24 hours, then pay | KRW 99,000 · US$75 (self<br>entry kit KRW 20,000 · US$19) |
-| **72-hour trial (No. 2)** | 15-language AI web showroom self kit — one tenth of the KRW 1,400,000 list price; try for 72 hours, then pay | KRW 140,000 · US$103 |
+| **72-hour trial (No. 2)** | 15-language AI web showroom self kit — one tenth of the KRW 1,500,000 list price; try for 72 hours, then pay | KRW 150,000 · US$110 |
 
 - **The 15 languages** — Korean (ko) · English (en) · Japanese (ja) · Chinese (zh) · Spanish (es) · French (fr) · Hindi (hi) · German (de) · Arabic (ar, right-to-left) · Portuguese (pt) · Italian (it) · Thai (th) · Indonesian (id) · Vietnamese (vi) · Dutch (nl).
 - **$0 upfront, then pay** — neither trial charges you to apply or for the trial period itself; you pay when you decide to keep it. During the 72-hour trial the original HTML download and code copy stay locked; on payment the full original HTML and the permanent link are handed over.
@@ -430,7 +430,7 @@ IRS Circular 230 §10.30(b) lets a practitioner publish a written schedule of fe
 
 #### Q. What does the 15-language professional-services showroom include, and what does it cost?
 
-The showroom carries seven elements on each of 15 language pages (ko, en, ja, zh, es, fr, hi, de, ar RTL, pt, it, th, id, vi, nl): a license block, matter-type pages, area served and languages, fee basis, people with credentials, checkable proof and one next step. As of 2026-12-25 the 15-language showroom module C-2 is KRW 700,000 (US$510), the full C module KRW 1,400,000 (US$1,030) and the complete A·B·C·D ecosystem KRW 4,800,000 (US$3,520), VAT excluded at KRW 1,380 = US$1. There are two free entry points — the AI Recommendation Report and the GEO digital card trial — and $0-upfront trials: 24 hours at KRW 99,000 (US$75) and 72 hours at KRW 140,000 (US$103).
+The showroom carries seven elements on each of 15 language pages (ko, en, ja, zh, es, fr, hi, de, ar RTL, pt, it, th, id, vi, nl): a license block, matter-type pages, area served and languages, fee basis, people with credentials, checkable proof and one next step. As of 2026-12-25 the 15-language showroom module C-2 is KRW 700,000 (US$510), the full C module KRW 1,500,000 (US$1,100) and the complete A·B·C·D ecosystem KRW 4,900,000 (US$3,590), VAT excluded at KRW 1,380 = US$1. There are two free entry points — the AI Recommendation Report and the GEO digital card trial — and $0-upfront trials: 24 hours at KRW 99,000 (US$75) and 72 hours at KRW 150,000 (US$110).
 
 ## 16 What is not promised — the honest limits and official sources
 

@@ -27,7 +27,7 @@ English: [`12-ai-search-checklist-15-language-showroom.md`](./12-ai-search-check
 |---|---|---|---|---|---|
 | `/deals/` — 에볼브 게이트 쇼핑객 쇼룸 | 15개국어 쇼핑객 쇼룸: GATE 01 스타터 1+1(99,000원 · US$75), GATE 02 로고+5초 3D 모션(49,000원 · US$39), 선결제 0원 무료 예약 | 언어별 경로: `/deals/`(ko) · `/deals/en/` · `/deals/ja/` · `/deals/zh/` · `/deals/es/` · `/deals/fr/` · `/deals/hi/` · `/deals/de/` · `/deals/ar/` · `/deals/pt/` · `/deals/it/` · `/deals/th/` · `/deals/id/` · `/deals/vi/` · `/deals/nl/` | 15 | 각 페이지 자기 URL | 16개(15개국어 + `x-default` → `/deals/en/`) |
 | `/deals/partner/` — 제휴사 입점 | 무료 입점, 위탁수수료 0%, 월 2회 정산, 10초 신청서 | HTML 한 장 + `?lang=`: `/deals/partner/`(ko), `?lang=en` … `?lang=nl` | 15 | `/deals/partner/` | 16개 |
-| `/builder/` — 넥스트 에볼브 | 셀프서브 4색 큐브 빌더. C: 15개국어 쇼룸·GEO 빌더 14만 원(7일 무료 체험) · A: 영상 설계 키트 편당 4만 원 · B: 5채널 최적화 채널당 1만 원 · D: 5대 글로벌 몰 몰당 1만 원(5몰 5만 원) · 완전체 큐브 48만 원, 부가세 별도 | 한국어 페이지 한 장이 **15개국어 쇼룸(단일 HTML)** 을 출력 | 한국어 페이지, 15개국어 생산 | `/builder/` | 2개(`ko`, `x-default`) |
+| `/builder/` — 넥스트 에볼브 | 셀프서브 4색 큐브 빌더. C: 15개국어 쇼룸·GEO 빌더 15만 원(7일 무료 체험) · A: 영상 설계 키트 편당 4만 원 · B: 5채널 최적화 채널당 1만 원 · D: 5대 글로벌 몰 몰당 1만 원(5몰 5만 원) · 완전체 큐브 49만 원, 부가세 별도 | 한국어 페이지 한 장이 **15개국어 쇼룸(단일 HTML)** 을 출력 | 한국어 페이지, 15개국어 생산 | `/builder/` | 2개(`ko`, `x-default`) |
 | `/check/` — AI 추천 진단서(무료) | 무료 5축 AI 추천 인바디 점수, 입력은 상호명·대표자 이름 두 칸, 해시 기반 결정론 시뮬레이션(참고용 시뮬레이션 표기) | HTML 한 장 + `?lang=`: `/check/`(ko), `?lang=en` … `?lang=nl` | 15 | `/check/` | 16개 |
 | `/card/` — 디지털 명함 | 한유진 제작총괄 팀장의 1장 명함(`.vcf`·QR), 네 개 문 버튼(본진 · `/deals/` · `/builder/` · `/check/`) | HTML 한 장 + `?lang=`: `/card/`(ko), `?lang=en` … `?lang=nl` | 15 | `/card/` | 16개 |
 

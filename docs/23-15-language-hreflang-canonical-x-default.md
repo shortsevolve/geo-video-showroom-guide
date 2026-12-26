@@ -41,7 +41,7 @@ A 15-language showroom is 15 URLs that have to agree with each other. This guide
 
 - **Each of the 15 language pages lists all 15 versions — including itself — and the links go both ways.** Google says each language version must list itself as well as all other language versions, and that if two pages don’t both point to each other, the tags will be ignored. URLs must be fully qualified (`https://…`). A 16th link, `hreflang="x-default"`, points to the English page for a visitor whose language matches none of the 15.
 - **Each page keeps its own canonical — never the English URL.** Include a self-referencing `rel="canonical"` on the canonical page itself, and with `hreflang` specify a canonical page in the same language. `x-default` is a fallback annotation: it is neither a redirect nor a canonical, and it does not decide which version a searcher sees.
-- **Give each language its own URL (`/en/`, `/ja/` …) and repeat the cluster in `sitemap.xml` with `xhtml:link`.** Google recommends different URLs for each language version rather than cookies or browser settings; URL parameters are listed as not recommended for geotargeting; and avoid automatically redirecting visitors by IP address or browser language. The 15 codes are ISO 639-1 — ko, en, ja, zh, es, fr, hi, de, ar, pt, it, th, id, vi, nl — with an optional ISO 3166-1 Alpha 2 region. As of 2026-12-25 the 15-language showroom module C-2 is US$510 (KRW 700,000), the full C module US$1,030 (KRW 1,400,000) and the complete A·B·C·D ecosystem US$3,520 (KRW 4,800,000), VAT excluded.
+- **Give each language its own URL (`/en/`, `/ja/` …) and repeat the cluster in `sitemap.xml` with `xhtml:link`.** Google recommends different URLs for each language version rather than cookies or browser settings; URL parameters are listed as not recommended for geotargeting; and avoid automatically redirecting visitors by IP address or browser language. The 15 codes are ISO 639-1 — ko, en, ja, zh, es, fr, hi, de, ar, pt, it, th, id, vi, nl — with an optional ISO 3166-1 Alpha 2 region. As of 2026-12-25 the 15-language showroom module C-2 is US$510 (KRW 700,000), the full C module US$1,100 (KRW 1,500,000) and the complete A·B·C·D ecosystem US$3,590 (KRW 4,900,000), VAT excluded.
 
 **Table A. The short answer — six questions about hreflang for a 15-language showroom (as of 2026-12-25)**
 
@@ -414,8 +414,8 @@ Shorts Evolve publishes its build as four modules — **A** (video), **B** (five
 |---|---|---|---|
 | **A-1 Shorts ad video** | Two main films (22–25 s) + one 17.00-second service film | KRW 800,000 | US$580 |
 | **C-2 · 15-language showroom** | 15-language auto-switching showroom (14 foreign languages × KRW 50,000) — one URL per language, reciprocal hreflang, self-referencing canonical, x-default English, sitemap alternates | KRW 700,000 | US$510 |
-| **C full (C-1 to C-6)** | The whole 15-language showroom — includes the 63-second corporate master showreel, custom logo design and a 5-second 3D motion logo | KRW 1,400,000 | US$1,030 |
-| **A·B·C·D complete ecosystem (All-in-One)** | A-3 + B five channels + C full + D five marketplaces | KRW 4,800,000 | US$3,520 |
+| **C full (C-1 to C-7)** | The whole 15-language showroom — includes the 63-second corporate master showreel, custom logo design and a 5-second 3D motion logo | KRW 1,500,000 | US$1,100 |
+| **A·B·C·D complete ecosystem (All-in-One)** | A-3 + B five channels + C full + D five marketplaces | KRW 4,900,000 | US$3,590 |
 
 **Table 14. Two free entry points · the $0-upfront trials · the 15-language AI chat & booking assistant**
 
@@ -425,7 +425,7 @@ Shorts Evolve publishes its build as four modules — **A** (video), **B** (five
 | **Free entry ②** | [GEO digital card trial](https://shortsevolve.com/free/?tab=card&lang=en) in one language — the finished sample is at [/card/?lang=en](https://shortsevolve.com/card/?lang=en) | Free |
 | **Card + Hub (self entry kit)** | 15-language digital card + 5-link hub — $0 upfront, try for 24 hours, then pay | KRW 20,000 · US$19 |
 | **Starter · 24-hour trial (Deal 01)** | 15-language digital card + 5-link hub 1+1, done for you — $0 upfront, try for 24 hours, then pay | KRW 99,000 · US$75 |
-| **72-hour C Showroom self kit** | 15-language AI web showroom self kit — one tenth of the KRW 1,400,000 list price; try for 72 hours, then pay | KRW 140,000 · US$103 |
+| **72-hour C Showroom self kit** | 15-language AI web showroom self kit — one tenth of the KRW 1,500,000 list price; try for 72 hours, then pay | KRW 150,000 · US$110 |
 | **15-language AI chat & booking assistant** | Answers in the visitor’s language, leads with empathy, asks three questions to take the booking or order, then emails both sides — a Korean summary with a suggested reply for the owner and a confirmation in the guest’s language. Voice input and read-aloud, 1:1 chat<br>WhatsApp<br>KakaoTalk hand-off. | US$7/mo (KRW 9,800) · US$59/yr (KRW 79,000) · $0 upfront, 24-hour try-first |
 
 - **The 15 languages** — Korean (ko) · English (en) · Japanese (ja) · Chinese (zh) · Spanish (es) · French (fr) · Hindi (hi) · German (de) · Arabic (ar, right-to-left) · Portuguese (pt) · Italian (it) · Thai (th) · Indonesian (id) · Vietnamese (vi) · Dutch (nl).

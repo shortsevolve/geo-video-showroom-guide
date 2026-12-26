@@ -185,8 +185,8 @@ An Amazon listing is a rented shelf. Alongside it, the brand should exist as a p
 | AI Recommendation Report · `/check/?lang=en` | five-axis 100-point report (reference simulation) | **Free** |
 | Free GEO digital card trial · `/free/?tab=card&lang=en` | 1-language self-service digital card | **Free** |
 | 24-hour try, then pay — Self / Entry Kit | 15-language digital card + 5-link hub 1+1 starter | US$19 · KRW 20,000 |
-| 24-hour try, then pay — Deal 01 (done for you) | 15-language digital card + link hub + custom logo + 5-second 3D motion logo | US$75 · KRW 99,000 (regular US$150 · KRW 200,000) — first 100, until 2026-12-26 09:00 KST |
-| 72-hour try, then pay — C self kit | 15-language AI web showroom self kit | US$103 · KRW 140,000 |
+| 24-hour try, then pay — Deal 01 (done for you) | 15-language digital card + link hub + custom logo + 5-second 3D motion logo | US$75 · KRW 99,000 (regular US$225 · KRW 300,000 → 67% off, first 30 only) — first 30, until 2026-12-26 09:00 KST |
+| 72-hour try, then pay — C self kit | 15-language AI web showroom self kit | US$110 · KRW 150,000 |
 
 US$0 upfront: nothing is charged for applying or for the trial; you pay only if you keep it. Prices exclude 10% VAT; USD at KRW 1,380 = US$1. No monthly retainer after handover; paid media never included.
 

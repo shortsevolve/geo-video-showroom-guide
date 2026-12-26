@@ -53,7 +53,7 @@ The 62-URL sitemap covers every canonical URL above, the Track 3 builder and bot
 
 | URL | What it is | Indexing |
 |---|---|---|
-| `/builder/` | Self-serve 4-colour cube builder: C 15-language showroom & GEO builder (KRW 140,000, 7-day free trial), A video design kit (KRW 40,000/film), B 5-channel kit (KRW 10,000/channel), D 5 marketplaces (KRW 10,000 each · 5 for KRW 50,000); complete cube KRW 480,000, VAT separate. The page is Korean (`ko` · `x-default`) and outputs a 15-language showroom as a single HTML file | `index, follow`, in sitemap (`lastmod` 2026-12-23) |
+| `/builder/` | Self-serve 4-colour cube builder: C 15-language showroom & GEO builder (KRW 150,000, 7-day free trial), A video design kit (KRW 40,000/film), B 5-channel kit (KRW 10,000/channel), D 5 marketplaces (KRW 10,000 each · 5 for KRW 50,000); complete cube KRW 490,000, VAT separate. The page is Korean (`ko` · `x-default`) and outputs a 15-language showroom as a single HTML file | `index, follow`, in sitemap (`lastmod` 2026-12-23) |
 | `/builder/처음_시작하기.html` | Large-type start guide for buyers (three steps, three common blockers) | supporting page |
 
 ## 2. The indexing policy per track

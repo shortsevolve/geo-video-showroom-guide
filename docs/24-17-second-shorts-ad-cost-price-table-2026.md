@@ -1,6 +1,6 @@
 # 24 · How Much Does a 17-Second Shorts Ad Cost in 2026? — The Published Price Table, Module by Module
 
-**Reference summary of Shorts Evolve GEO Magazine Column 14 (English, 2026-12-26).** It answers the price question in one number: a 17.00-second shorts ad is the service film inside package A-1 — KRW 800,000 (US$580) for two 22–25-second main films and one 17.00-second service film, with 15-language subtitles and two free revisions. Around that number it lays out the whole published catalogue, module by module: A video (A-1 US$580 · A-2 US$1,160 · A-3 US$1,740), B five channels (US$375 for all five), C the 15-language showroom (C-1 US$220 + C-2 US$510 = US$730; full C set US$1,030), D five global marketplaces (US$375 for all five), and the complete ecosystem at KRW 4,800,000 (US$3,520) — exactly the sum of its parts. Then the December 2026 lines: the 15-language AI chat & booking assistant (US$7 a month · US$40 for six months · US$59 a year, $0 upfront, 72-hour try-first), the /rescue/ AI vibe-coding repair desk (from US$59), the $0-upfront 24-hour and 72-hour trials, and the two free entry points. All amounts are as of 2026-12-26, exclude 10% VAT, and use KRW 1,380 = US$1.
+**Reference summary of Shorts Evolve GEO Magazine Column 14 (English, 2026-12-26).** It answers the price question in one number: a 17.00-second shorts ad is the service film inside package A-1 — KRW 800,000 (US$580) for two 22–25-second main films and one 17.00-second service film, with 15-language subtitles and two free revisions. Around that number it lays out the whole published catalogue, module by module: A video (A-1 US$580 · A-2 US$1,160 · A-3 US$1,740), B five channels (US$375 for all five), C the 15-language showroom (C-1 US$220 + C-2 US$510 = US$730; full C set US$1,100), D five global marketplaces (US$375 for all five), and the complete ecosystem at KRW 4,900,000 (US$3,590) — exactly the sum of its parts. Then the December 2026 lines: the 15-language AI chat & booking assistant (US$7 a month · US$40 for six months · US$59 a year, $0 upfront, 72-hour try-first), the /rescue/ AI vibe-coding repair desk (from US$59), the $0-upfront 24-hour and 72-hour trials, and the two free entry points. All amounts are as of 2026-12-26, exclude 10% VAT, and use KRW 1,380 = US$1.
 
 | | URL |
 |---|---|
@@ -36,13 +36,13 @@ Based on the official Shorts Evolve pages linked in Section 17 (/cube/, /chatbot
 
 ---
 
-A 17.00-second shorts ad is not sold on its own. It is the service film inside package A-1 — KRW 800,000 (US$580) for two 22–25-second main films and one 17.00-second service film, with 15-language subtitles and two rounds of revisions included. This guide puts every published price beside it: the four modules A, B, C and D, the complete ecosystem at KRW 4,800,000 (US$3,520), the 15-language AI chat & booking assistant from US$7 a month, the AI vibe-coding repair desk, the $0-upfront trials and the two free entry points. All amounts are as of 2026-12-26 and exclude 10% VAT. It is general information, not a promise of ranking or revenue.
+A 17.00-second shorts ad is not sold on its own. It is the service film inside package A-1 — KRW 800,000 (US$580) for two 22–25-second main films and one 17.00-second service film, with 15-language subtitles and two rounds of revisions included. This guide puts every published price beside it: the four modules A, B, C and D, the complete ecosystem at KRW 4,900,000 (US$3,590), the 15-language AI chat & booking assistant from US$7 a month, the AI vibe-coding repair desk, the $0-upfront trials and the two free entry points. All amounts are as of 2026-12-26 and exclude 10% VAT. It is general information, not a promise of ranking or revenue.
 
 ### The three-line answer
 
 - **The 17.00-second film is included in A-1 — KRW 800,000 (US$580).** A-1 is two 22–25-second main films plus one 17.00-second service film, 15-language subtitles burned in with a separate subtitle file, a 9:16 vertical MP4 at 1080×1920, and two free revisions within the agreed plan. The 17.00-second film is not sold alone, and no film is produced before an order — only after a written quote and storyboard approval.
-- **The catalogue is four independent modules, and you buy only the ones you need.** A, video: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740. B, five channels: US$375 for all five (US$75 each). C, the 15-language showroom: C-1 US$220 + C-2 US$510 = US$730, full C set US$1,030. D, five global marketplaces: US$375 for all five. All four together — the complete ecosystem — is KRW 4,800,000 (US$3,520). The 15-language AI chat & booking assistant is a separate subscription: US$7 a month, US$40 for six months, US$59 a year, with $0 upfront.
-- **Nobody pays before trying.** There are two free entry points — the AI Recommendation Report (`/check/?lang=en`) and the GEO digital card trial (`/free/?tab=card&lang=en`) — and $0-upfront trials: 24-hour (card + hub kit US$19 · Starter US$75) and 72-hour (C showroom self kit US$103 · the AI assistant). Every price is set-up and hand-over; there is no monthly retainer after handover. Prices exclude 10% VAT; USD is converted at KRW 1,380 = US$1 and confirmed on the invoice.
+- **The catalogue is four independent modules, and you buy only the ones you need.** A, video: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740. B, five channels: US$375 for all five (US$75 each). C, the 15-language showroom: C-1 US$220 + C-2 US$510 = US$730, full C set US$1,100. D, five global marketplaces: US$375 for all five. All four together — the complete ecosystem — is KRW 4,900,000 (US$3,590). The 15-language AI chat & booking assistant is a separate subscription: US$7 a month, US$40 for six months, US$59 a year, with $0 upfront.
+- **Nobody pays before trying.** There are two free entry points — the AI Recommendation Report (`/check/?lang=en`) and the GEO digital card trial (`/free/?tab=card&lang=en`) — and $0-upfront trials: 24-hour (card + hub kit US$19 · Starter US$75) and 72-hour (C showroom self kit US$110 · the AI assistant). Every price is set-up and hand-over; there is no monthly retainer after handover. Prices exclude 10% VAT; USD is converted at KRW 1,380 = US$1 and confirmed on the invoice.
 
 **Table A. The short answer — six questions about 17-second shorts ad cost (as of 2026-12-26)**
 
@@ -50,10 +50,10 @@ A 17.00-second shorts ad is not sold on its own. It is the service film inside p
 |---|---|---|
 | How much does a 17-second shorts ad cost? | KRW 800,000 (US$580) — that is package A-1: two 22–25-second main films plus one 17.00-second service film, 15-language subtitles and two free revisions. The 17.00-second film is not sold on its own. | Tables 1, 3 · Section 01, 03 |
 | Can I buy only the video? | Yes. A, B, C and D are four independent modules. A-1 is the smallest video package; add channels (B), the 15-language showroom (C) or the marketplaces (D) later or never. | Table 2 · Section 02 |
-| What is the cheapest complete 15-language showroom? | C-1 (homepage · mini showroom) KRW 300,000 (US$220) + C-2 (15-language pages) KRW 700,000 (US$510) = KRW 1,000,000 (US$730). The full C set (C-1 to C-6) is KRW 1,400,000 (US$1,030). | Tables 2, 5 · Section 05 |
-| What does everything cost? | The complete ecosystem — A-3 + B (all five) + C full + D (all five) — is KRW 4,800,000 (US$3,520), which is exactly the sum of its four parts. VAT is excluded. | Tables 2, 7 · Section 07 |
-| What does the AI chat & booking assistant cost? | US$7 a month (KRW 9,800) · US$40 for six months (KRW 54,000) · US$59 a year (KRW 79,000). $0 upfront, try it for 72 hours first. A one-time setup service (KRW 99,000 · US$75) and the card + hub kit (KRW 20,000 · US$19) are optional. | Table 9 · Section 09 |
-| Can I try before paying — and what is free? | Free: the AI Recommendation Report (`/check/?lang=en`, a reference simulation) and the one-language GEO digital card trial (`/free/?tab=card&lang=en`). $0 upfront: 24-hour trials from US$19 and US$75, 72-hour trials at US$103 and for the AI assistant. | Tables 11, 12 · Sections 11–12 |
+| What is the cheapest complete 15-language showroom? | C-1 (homepage · mini showroom) KRW 300,000 (US$220) + C-2 (15-language pages) KRW 700,000 (US$510) = KRW 1,000,000 (US$730). The full C set (C-1 to C-7) is KRW 1,500,000 (US$1,100). | Tables 2, 5 · Section 05 |
+| What does everything cost? | The complete ecosystem — A-3 + B (all five) + C full + D (all five) — is KRW 4,900,000 (US$3,590), which is exactly the sum of its four parts. VAT is excluded. | Tables 2, 7 · Section 07 |
+| What does the AI chat & booking assistant cost? | US$7 a month (KRW 9,800) · US$40 for six months (KRW 54,000) · US$59 a year (KRW 79,000). $0 upfront, try it for 72 hours first. Setup is $0 — one line of code works on the digital card, link hub, 15-language showroom or any existing homepage, with 15 brand FAQs included. The card + hub kit (KRW 20,000 · US$19) is optional. | Table 9 · Section 09 |
+| Can I try before paying — and what is free? | Free: the AI Recommendation Report (`/check/?lang=en`, a reference simulation) and the one-language GEO digital card trial (`/free/?tab=card&lang=en`). $0 upfront: 24-hour trials from US$19 and US$75, 72-hour trials at US$110 and for the AI assistant. | Tables 11, 12 · Sections 11–12 |
 
 ## 01 What does a 17-second shorts ad cost in 2026? — the short answer, and what A-1 includes
 
@@ -109,10 +109,10 @@ Shorts Evolve sells in four blocks that are also the four colours of its cube. E
 | **C. 15-language showroom & GEO** | C-1 | Homepage · mini showroom — store, introduction and 3–5 products; domain and server free | 300,000 | US$220 |
 | C-2 | Foreign-language pages added — 15 languages including Korean, as one bundle | 700,000 *(C-1 + C-2 = 1,000,000)* | US$510 *(C-1 + C-2 = US$730)* |  |
 | C-3 · C-4 | Domestic checkout (bank transfer, tax invoice, Korean PG) · overseas checkout (PayPal, overseas cards, Apple Pay) | 100,000 each | US$75 each |  |
-| C-5 · C-6 | Mobile digital card · 5-link hub (for Instagram and TikTok profiles) | 100,000 each | US$75 each |  |
-| C full | C-1 to C-6 all six + one 63-second corporate master showreel + a custom logo and a 5-second 3D motion logo | 1,400,000 | US$1,030 |  |
+| C-5 · C-6 · C-7 | Mobile digital card · 5-link hub · custom logo + 5-second 3D motion logo | 100,000 each | US$75 each |  |
+| C full | C-1 to C-7 all seven (incl. C-7 custom logo + 5-second 3D motion logo) + one 63-second corporate master showreel as a gift | 1,500,000 | US$1,100 |  |
 | **D. Global marketplaces** | D-1 to D-5 | Amazon US · Walmart · Alibaba.com · Rakuten · Shopee — opening, set-up, product listing, with the Google Shopping product feed | 100,000 each · 500,000 all five | US$75 each · US$375 all five |
-| **Complete ecosystem** | A-3 + B + C full + D | All four blocks — six main films, five channels, the full 15-language showroom, five marketplaces | **4,800,000** | **US$3,520** |
+| **Complete ecosystem** | A-3 + B + C full + D | All four blocks — six main films, five channels, the full 15-language showroom, five marketplaces | **4,900,000** | **US$3,590** |
 
 The full cube page with every block’s detail is [shortsevolve.com/cube/](https://shortsevolve.com/cube/). “From” prices on that page are starting points: C-1 is KRW 300,000 “from” because the number of products and the final scope are fixed in the consultation; the video packages and the per-channel and per-marketplace lines are fixed prices.
 
@@ -159,7 +159,7 @@ Included in every channel: the name, description, contact and hours set identica
 >
 > The score is a reference simulation, not a live crawl.
 
-## 05 Module C — the 15-language showroom: C-1 to C-6, line by line
+## 05 Module C — the 15-language showroom: C-1 to C-7, line by line
 
 C is the block most people ask about second, after the video: a homepage on your own domain that reads as a showroom in 15 languages. It is sold as six modules. C-1 is the Korean homepage skeleton, and C-2 adds the other 14 languages in one bundle — together KRW 1,000,000 (US$730), which is the smallest complete 15-language showroom.
 
@@ -173,7 +173,8 @@ C is the block most people ask about second, after the video: a homepage on your
 | C-4 | Overseas checkout | PayPal, overseas cards, Apple Pay | 100,000 | US$75 |
 | C-5 | Mobile digital card | 1:1 outbound and one-tap consultation — the finished sample is at [/card/?lang=en](https://shortsevolve.com/card/?lang=en) | 100,000 | US$75 |
 | C-6 | Link hub | A single link for Instagram and TikTok profiles — all channels on one page · 0 monthly fee | 100,000 | US$75 |
-| **C full** | **C-1 to C-6 all six** | Everything above, plus one 63-second corporate master showreel, a custom logo and a 5-second 3D motion logo | **1,400,000** | **US$1,030** |
+| C-7 | Custom logo + 5-second 3D motion logo | A custom brand logo in 3 colour versions, plus a 5-second living 3D motion logo · ad-ready end card | 100,000 | US$75 |
+| **C full** | **C-1 to C-7 all seven** | Everything above (incl. C-7 custom logo + 5-second 3D motion logo), plus one 63-second corporate master showreel as a gift | **1,500,000** | **US$1,100** |
 
 What C includes beyond the pages: question-style headings, tables, FAQ and structured data (JSON-LD) so that a recommendation engine finds the evidence inside the page; a domain and server that stay free for life; and a handover after five days of stabilisation — after that there is no monthly management fee. Any purchase of the full C set is also given the 63-second master showreel, the custom logo and the 5-second 3D motion logo, whether or not you bought a video module. The 15-language cluster is built the way [GEO Magazine Column 13](https://shortsevolve.com/magazine/15-language-showroom-hreflang-canonical-x-default-2026.html) (English) describes: one URL per language, reciprocal `hreflang`, a self-referencing canonical and `x-default` to English.
 
@@ -194,7 +195,7 @@ D is the shelf, C is the branch. D opens and sets up a store on a global marketp
 
 The final quote depends on the number of products and the category, and paid media is never included. If an account already exists on a marketplace, the scope is adjusted to connection and clean-up. Before you sell on Amazon US, the separate compliance checklist — W-8BEN tax interview, account and compliance — is in [GEO Magazine Column 09](https://shortsevolve.com/magazine/amazon-us-selling-w8ben-tax-interview-checklist-2026.html) (English).
 
-## 07 The complete ecosystem — KRW 4,800,000 (US$3,520), and how it adds up
+## 07 The complete ecosystem — KRW 4,900,000 (US$3,590), and how it adds up
 
 The complete ecosystem takes the largest video package (A-3), all five channels (B), the full 15-language showroom (C full) and all five marketplaces (D). It is exactly the sum of its parts — there is no discount hidden in the package and no surcharge for buying together. What you gain is one schedule and one handover.
 
@@ -204,17 +205,17 @@ The complete ecosystem takes the largest video package (A-3), all five channels 
 |---|---|---|---|
 | A-3 | Six main films (22–25 s) + one 40–45-second feature service film | 2,400,000 | US$1,740 |
 | B · all five | YouTube · Instagram · TikTok · Facebook · X or Threads | 500,000 | US$375 |
-| C full | C-1 to C-6 + 63-second master showreel + custom logo + 5-second 3D motion logo | 1,400,000 | US$1,030 |
+| C full | C-1 to C-7 (incl. C-7 custom logo + 5-second 3D motion logo) + 63-second master showreel as a gift | 1,500,000 | US$1,100 |
 | D · all five | Amazon US · Walmart · Alibaba.com · Rakuten · Shopee + Google Shopping feed | 500,000 | US$375 |
-| **Complete ecosystem — A · B · C · D** | **4,800,000** | **US$3,520** |  |
+| **Complete ecosystem — A · B · C · D** | **4,900,000** | **US$3,590** |  |
 
 ```
 A-3    KRW 2,400,000   US$1,740
 B      KRW   500,000   US$  375
-C full KRW 1,400,000   US$1,030
+C full KRW 1,500,000   US$1,100
 D      KRW   500,000   US$  375
 --------------------------------
-Total  KRW 4,800,000   US$3,520   (VAT excluded)
+Total  KRW 4,900,000   US$3,590   (VAT excluded)
 ```
 
 Two practical notes. Prices are set-up and handover: after the work is handed over, there is no monthly agency fee — you own the domain, the pages and the files. And the USD column uses the published rate of KRW 1,380 = US$1; overseas payment is confirmed on the invoice in US dollars. Where the four blocks are used together is described in [GEO Magazine Column 03](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html) (English) and the five-axis report that explains the structure is [Column 01](https://shortsevolve.com/magazine/ai-recommendation-5axis-geo-showroom.html) (Korean).
@@ -229,7 +230,7 @@ Most buyers do not choose one module or all four. They choose a starting combina
 |---|---|---|---|---|
 | **START — just the one thing** | A-1 | 800,000 | US$580 | A one-person seller or a brand testing whether a short-film ad brings inquiries |
 | **STORE — store, card and two doors** | A-2 · C-1 · C-5 · C-6 | 2,100,000 | US$1,530 | A store, clinic, professional or freelancer who needs a film, a homepage, a mobile card and one link for every channel |
-| **ECOSYSTEM — the complete ecosystem** | A-3 · B (all five) · C full · D (all five) | 4,800,000 | US$3,520 | A brand ready to sell in 15 languages and to open five global marketplaces |
+| **ECOSYSTEM — the complete ecosystem** | A-3 · B (all five) · C full · D (all five) | 4,900,000 | US$3,590 | A brand ready to sell in 15 languages and to open five global marketplaces |
 
 How the STORE combination adds up: A-2 KRW 1,600,000 (US$1,160) + C-1 KRW 300,000 (US$220) + C-5 KRW 100,000 (US$75) + C-6 KRW 100,000 (US$75) = **KRW 2,100,000 (US$1,530)**. Add C-2 (KRW 700,000 · US$510) and the store shows its pages in 15 languages; add C-3 or C-4 when you want a checkout button on the page itself. If AI recommendation is the goal from day one and you have no video yet, C-1 + C-2 at KRW 1,000,000 (US$730) is the smallest complete 15-language showroom — the video can follow.
 
@@ -239,17 +240,18 @@ The choice between START, STORE and ECOSYSTEM is not a discount decision; the pa
 
 On 2026-12-25 Shorts Evolve added a product that is not part of the four-block cube — its three-tier subscription was finalised on 2026-12-26: a subscription **15-language AI chat & booking assistant** that sits on the shop’s own site — one line of code on one site — and answers a visitor in the browser’s own language. It is a three-in-one: an automatic reply chatbot, live chat, and email auto-receipt. It leads with empathy before it answers, asks three questions to take the booking or the order, and then sends an email to both sides at once: a Korean summary with a suggested reply for the owner, and a confirmation in the guest’s language. Voice input and read-aloud are included; 1:1 chat, KakaoTalk (for Korean visitors) and WhatsApp (for overseas visitors) can be attached as a free option.
 
-**Table 9. The 15-language AI chat & booking assistant — three subscription tiers, two optional add-ons (VAT excluded · KRW 1,380 = US$1)**
+**Table 9. The 15-language AI chat & booking assistant — three subscription tiers, one optional add-on (VAT excluded · KRW 1,380 = US$1)**
 
 | Plan | Price | What you get |
 |---|---|---|
 | **1 month** | **KRW 9,800 · US$7** a month | Browser-language auto-switch across 15 languages · brand FAQ 15 items in 15 languages · 3-in-1 (auto-reply chatbot · live chat · email auto-receipt) · email to both owner and guest · voice question and read-aloud · free option: KakaoTalk (Korea) · WhatsApp (overseas) buttons · free-question AI hybrid up to 1,000 a month (button answers are unlimited) · one site, one line of code · $0 upfront, try for 72 hours first |
 | **6 months** | **KRW 54,000 · US$40** for six months (about 8% off — KRW 9,000 a month) |  |
 | **1 year** — the recommended plan | **KRW 79,000 · US$59** a year (about 33% off — four months free, KRW 6,580 a month) |  |
-| One-time setup service (optional) | KRW 99,000 · US$75 once | Shorts Evolve analyses the site, writes 30 industry-specific FAQs in 15 languages, designs the consultation flow and installs the code |
 | Card + hub 1+1 self kit (optional) | KRW 20,000 · US$19 once | A 15-language digital card and a 5-link hub 1+1 self kit; try for 24 hours first |
 
 The terms are worth stating precisely, because they differ from the cube: the assistant is a **subscription**, not a one-time set-up. Every tier is **$0 upfront — use it for 72 hours, then pay** if you keep it. The 1-month plan is KRW 9,800 (US$7); the 6-month plan is KRW 54,000 (US$40) — KRW 9,800 × 6 = KRW 58,800, so the six-month plan saves KRW 4,800; the 1-year plan is KRW 79,000 (US$59) against KRW 117,600 at the monthly rate, about 33% off, or four months free. A trial started Friday to Sunday runs to Monday at the same time. What is not included: live human customer service, product, stock and order database integration, checkout integration, additional sites, and the accounts and verification for KakaoTalk or WhatsApp channels (those are opened in the customer’s name — the button connection itself is free). Free-question AI beyond 1,000 a month and custom-trained AI consultation are separate quotes.
+
+**No separate setup fee — one line of code, anywhere.** Paste one line of code on the Shorts Evolve digital card, link hub or 15-language showroom, or on any existing homepage you already run (Imweb, Cafe24, a shop, clinic or academy — anywhere one line of HTML can go): it connects there and answers in 15 languages. 15 brand-fit FAQs are included by default.
 
 The assistant is the answering half of a 15-language showroom: the pages explain, and the assistant takes the first question in the visitor’s language. The page and the product are at [shortsevolve.com/chatbot/?lang=en](https://shortsevolve.com/chatbot/?lang=en).
 
@@ -286,12 +288,12 @@ Every entry product can be tried before it is paid for. There are two trial leng
 | Product | What you try | Trial | Price if you keep it |
 |---|---|---|---|
 | **Card + hub 1+1 self kit** | A 15-language digital card and a 5-link hub, 1+1 — self-serve kit (.vcf save, QR code) | 24 hours | KRW 20,000 · US$19 |
-| **Starter · Deal 01** | A 15-language digital card + a 5-link hub 1+1, done for you. First 1–30 applicants also get a custom 3-colour logo and a 5-second 3D motion logo; 31–100 get the base 1+1. Regular price KRW 200,000 (US$150) | 24 hours | KRW 99,000 · US$75 |
-| **72-hour C showroom self kit** | The 15-language AI web showroom self kit: showroom body (home · products · FAQ · terms) in 15 languages + domestic and overseas checkout connection + mobile card + 5-link hub + GEO structured data. One tenth of the KRW 1,400,000 list price | 72 hours | KRW 140,000 · US$103 |
+| **Starter · Deal 01** | A 15-language digital card + a 5-link hub 1+1 + a custom 3-colour logo and a 5-second 3D motion logo (C-5 + C-6 + C-7), done by hand. Regular price KRW 300,000 (US$225: card 100,000 + hub 100,000 + logo & 3D motion 100,000) — 67% off at KRW 99,000 for the first 30 customers only | 24 hours | KRW 99,000 · US$75 |
+| **72-hour C showroom self kit** | The 15-language AI web showroom self kit: showroom body (home · products · FAQ · terms) in 15 languages + domestic and overseas checkout connection + mobile card + 5-link hub + GEO structured data. One tenth of the KRW 1,500,000 list price | 72 hours | KRW 150,000 · US$110 |
 | **15-language AI chat & booking assistant** | One site, one line of code — the full 3-in-1 assistant in the visitor’s browser language | 72 hours | KRW 9,800 (US$7) a month · KRW 54,000 (US$40)<br>6 months · KRW 79,000 (US$59) a year |
 
-- **How the 24-hour trial works.** You apply with $0 upfront and receive a real link to the card and the hub; you use it for 24 hours; if you like it, you pay and the work is finished by hand and delivered by email. The Starter’s regular price is KRW 200,000 (US$150); the time-deal price is KRW 99,000 (US$75). The 72-hour time deal for Deal 01 was announced for **2026-12-23 09:00 to 2026-12-26 09:00 KST** and can close early — check the page for the current status before applying. If you bought the KRW 20,000 kit first, the KRW 20,000 you paid is deducted: the difference to the Starter is KRW 79,000.
-- **How the 72-hour trial works.** You apply and receive a dedicated trial link on our domain (shortsevolve.com/trial/…) for 72 hours. You can use the showroom screen, the 15-language switch and the checkout path. During the trial the original HTML download and the full code copy stay locked; when you pay KRW 140,000 (US$103), the full original HTML, the permanent link and the startup guide are handed over. Reminders are sent to your email 24 hours and 1 hour before the trial expires.
+- **How the 24-hour trial works.** You apply with $0 upfront and receive a real link to the card and the hub; you use it for 24 hours; if you like it, you pay and the work is finished by hand and delivered by email. The Starter’s regular price is KRW 300,000 (US$225) — C-5 card 100,000 + C-6 hub 100,000 + C-7 logo & 3D motion 100,000; the time-deal price is KRW 99,000 (US$75), 67% off for the first 30 customers. The 72-hour time deal for Deal 01 was announced for **2026-12-23 09:00 to 2026-12-26 09:00 KST** and can close early — check the page for the current status before applying. If you bought the KRW 20,000 kit first, the KRW 20,000 you paid is deducted: the difference to the Starter is KRW 79,000.
+- **How the 72-hour trial works.** You apply and receive a dedicated trial link on our domain (shortsevolve.com/trial/…) for 72 hours. You can use the showroom screen, the 15-language switch and the checkout path. During the trial the original HTML download and the full code copy stay locked; when you pay KRW 150,000 (US$110), the full original HTML, the permanent link and the startup guide are handed over. Reminders are sent to your email 24 hours and 1 hour before the trial expires.
 - **Weekend rule.** A trial started on Friday, Saturday or Sunday runs to Monday at the same time — the weekend does not count against your 24 or 72 hours.
 - **Upfront is zero, not hidden.** Neither the 24-hour nor the 72-hour trial charges you to apply or for the trial itself; the price in the table is what you pay if you decide to keep it. Prices exclude 10% VAT.
 
@@ -342,7 +344,7 @@ The table below is guidance from the published catalogue, not a quote. Find the 
 | Testing whether a short-film ad brings inquiries | **START · A-1** | Two main films and one 17.00-second service film, 15-language subtitles included | 800,000 · US$580 |
 | A store, clinic, professional or freelancer who wants AI recommendation from day one | **C-1 + C-2** | The smallest complete 15-language showroom; add A-1 when the video is needed | 1,000,000 · US$730 |
 | A store that also wants a film, a card and one link | **STORE · A-2 · C-1 · C-5 · C-6** | Video, homepage, mobile card and link hub — the four doors a customer meets | 2,100,000 · US$1,530 |
-| Ready to sell in 15 languages and open five marketplaces | **ECOSYSTEM** | A-3 · B · C full · D — the whole cube | 4,800,000 · US$3,520 |
+| Ready to sell in 15 languages and open five marketplaces | **ECOSYSTEM** | A-3 · B · C full · D — the whole cube | 4,900,000 · US$3,590 |
 | Already have a site, but no one answers in 15 languages | **AI chat & booking assistant** | One line of code on your site; $0 upfront for 72 hours | 9,800<br>month (US$7) · 79,000<br>year (US$59) |
 | Your AI-built site stopped halfway | **/rescue/** | Free diagnosis first; one error fixed same day | from 49,000 · US$59 |
 | A Korean seller heading to Amazon US | **D-1** + Column 09 checklist | Amazon US set-up with the Google Shopping feed, after the W-8BEN checklist | 100,000 · US$75 |
@@ -360,7 +362,7 @@ Every number is VAT excluded (10%). Convert USD at KRW 1,380 = US$1 and check th
 
 #### 03. Check “from” against “bundle”
 
-C-1 is “from KRW 300,000”. C-1 + C-2 is KRW 1,000,000 (US$730) as a bundle, and the full C set is KRW 1,400,000 (US$1,030). The ecosystem of all four blocks is KRW 4,800,000 (US$3,520) — the exact sum of its parts.
+C-1 is “from KRW 300,000”. C-1 + C-2 is KRW 1,000,000 (US$730) as a bundle, and the full C set is KRW 1,500,000 (US$1,100). The ecosystem of all four blocks is KRW 4,900,000 (US$3,590) — the exact sum of its parts.
 
 #### 04. Ask what happens after handover
 
@@ -386,17 +388,17 @@ KRW 800,000 (US$580). That is package A-1: two 22–25-second main films and one
 
 No. The 17.00-second film is the service film included in A-1 and is not sold separately, and no film is produced before an order is placed. You can review published work and the 63-second master showreel (with the full C set), then get a written quote and approve the storyboard before production starts.
 
-#### Q. What is in the complete ecosystem at KRW 4,800,000 (US$3,520)?
+#### Q. What is in the complete ecosystem at KRW 4,900,000 (US$3,590)?
 
-A-3 (six 22–25-second main films plus one 40–45-second feature service film), B (all five channels), C full (C-1 to C-6, the 15-language showroom with domestic and overseas checkout, mobile card and link hub, plus the 63-second master showreel, custom logo and 5-second 3D motion logo) and D (all five global marketplaces with the Google Shopping product feed). It is exactly the sum of its parts; VAT is excluded and there is no monthly fee after handover.
+A-3 (six 22–25-second main films plus one 40–45-second feature service film), B (all five channels), C full (C-1 to C-7, the 15-language showroom with domestic and overseas checkout, mobile card and link hub, plus the 63-second master showreel, custom logo and 5-second 3D motion logo) and D (all five global marketplaces with the Google Shopping product feed). It is exactly the sum of its parts; VAT is excluded and there is no monthly fee after handover.
 
 #### Q. How much is the 15-language AI chat & booking assistant — and how do I pay?
 
-KRW 9,800 (US$7) for one month, KRW 54,000 (US$40) for six months, or KRW 79,000 (US$59) for one year — about 33% off, four months free. $0 upfront: apply, use it for 72 hours, then pay if you keep it. An optional one-time setup service is KRW 99,000 (US$75), and the card + hub 1+1 self kit is KRW 20,000 (US$19). Prices exclude 10% VAT.
+KRW 9,800 (US$7) for one month, KRW 54,000 (US$40) for six months, or KRW 79,000 (US$59) for one year — about 33% off, four months free. $0 upfront: apply, use it for 72 hours, then pay if you keep it. Setup is $0 — one line of code works on your digital card, link hub, 15-language showroom or existing homepage, and 15 brand FAQs are included. The card + hub 1+1 self kit is KRW 20,000 (US$19). Prices exclude 10% VAT.
 
 #### Q. What can I try for free, and what are the $0-upfront trials?
 
-Free: the AI Recommendation Report at /check/?lang=en (a company name and a representative’s name, five axes out of 100 — a reference simulation) and the one-language GEO digital card trial at /free/?tab=card&lang=en. $0 upfront: the 24-hour trials — card + hub 1+1 self kit KRW 20,000 (US$19) and Starter KRW 99,000 (US$75) — and the 72-hour trials — the C showroom self kit KRW 140,000 (US$103) and the 15-language AI assistant. You pay only when you decide to keep it.
+Free: the AI Recommendation Report at /check/?lang=en (a company name and a representative’s name, five axes out of 100 — a reference simulation) and the one-language GEO digital card trial at /free/?tab=card&lang=en. $0 upfront: the 24-hour trials — card + hub 1+1 self kit KRW 20,000 (US$19) and Starter KRW 99,000 (US$75) — and the 72-hour trials — the C showroom self kit KRW 150,000 (US$110) and the 15-language AI assistant. You pay only when you decide to keep it.
 
 #### Q. Are the prices with VAT, and is there a monthly fee after handover?
 
@@ -419,11 +421,11 @@ All prices exclude 10% VAT and are set-up and handover; USD is converted at KRW 
 
 | Figure or term | Official page |
 |---|---|
-| A · B · C · D modules, C-1 to C-6, the ecosystem at KRW 4,800,000 (US$3,520) | [shortsevolve.com/cube/](https://shortsevolve.com/cube/) |
-| AI chat & booking assistant — three tiers, setup service, card + hub kit | [shortsevolve.com/chatbot/?lang=en](https://shortsevolve.com/chatbot/?lang=en) |
+| A · B · C · D modules, C-1 to C-7, the ecosystem at KRW 4,900,000 (US$3,590) | [shortsevolve.com/cube/](https://shortsevolve.com/cube/) |
+| AI chat & booking assistant — three tiers and card + hub kit (setup $0) | [shortsevolve.com/chatbot/?lang=en](https://shortsevolve.com/chatbot/?lang=en) |
 | /rescue/ — three repair packages and add-ons | [shortsevolve.com/rescue/](https://shortsevolve.com/rescue/) |
 | 24-hour trial · Starter (Deal 01) | [shortsevolve.com/deals/starter-1plus1/](https://shortsevolve.com/deals/starter-1plus1/) · [Evolve Gate (EN)](https://shortsevolve.com/deals/en/) |
-| 72-hour trial · C showroom self kit at KRW 140,000 (US$103) | [shortsevolve.com/deals/showroom-72h/](https://shortsevolve.com/deals/showroom-72h/) |
+| 72-hour trial · C showroom self kit at KRW 150,000 (US$110) | [shortsevolve.com/deals/showroom-72h/](https://shortsevolve.com/deals/showroom-72h/) |
 | Free AI Recommendation Report (five axes, 100 points) | [shortsevolve.com/check/?lang=en](https://shortsevolve.com/check/?lang=en) |
 | Free GEO digital card trial (one language) | [shortsevolve.com/free/?tab=card&lang=en](https://shortsevolve.com/free/?tab=card&lang=en) |
 | Production standard, delivery format and revision terms | [shortsevolve.com/guide/production-standard-price.html](https://shortsevolve.com/guide/production-standard-price.html) |
@@ -432,7 +434,7 @@ All prices exclude 10% VAT and are set-up and handover; USD is converted at KRW 
 
 ## 18 Summary — the whole price table in one paragraph
 
-**A 17.00-second shorts ad is KRW 800,000 (US$580): package A-1 — two 22–25-second main films, one 17.00-second service film, 15-language subtitles, two free revisions, 9:16 MP4 1080×1920, VAT excluded. Around it: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740 · B five channels US$375 · C-1 US$220 · C-2 US$510 · C-1 + C-2 US$730 · C-3 to C-6 US$75 each · C full US$1,030 · D five marketplaces US$375 · the complete ecosystem US$3,520 (KRW 4,800,000) · the 15-language AI chat & booking assistant US$7 a month, US$40 for six months, US$59 a year · /rescue/ from US$59. Free: the AI Recommendation Report and the GEO digital card trial. $0 upfront: 24-hour trials from US$19 and US$75, 72-hour trials at US$103 and for the assistant. No monthly agency fee after handover.**
+**A 17.00-second shorts ad is KRW 800,000 (US$580): package A-1 — two 22–25-second main films, one 17.00-second service film, 15-language subtitles, two free revisions, 9:16 MP4 1080×1920, VAT excluded. Around it: A-1 US$580 · A-2 US$1,160 · A-3 US$1,740 · B five channels US$375 · C-1 US$220 · C-2 US$510 · C-1 + C-2 US$730 · C-3 to C-7 US$75 each · C full US$1,100 · D five marketplaces US$375 · the complete ecosystem US$3,590 (KRW 4,900,000) · the 15-language AI chat & booking assistant US$7 a month, US$40 for six months, US$59 a year · /rescue/ from US$59. Free: the AI Recommendation Report and the GEO digital card trial. $0 upfront: 24-hour trials from US$19 and US$75, 72-hour trials at US$110 and for the assistant. No monthly agency fee after handover.**
 
 Start with the free [AI Recommendation Report](https://shortsevolve.com/check/?lang=en) — a company name and a representative’s name, about a minute, five axes out of 100 (a reference simulation). Then read [Column 07](https://shortsevolve.com/magazine/how-long-should-a-shorts-ad-be-17-second-structure.html) for the 17.00-second clock, [Column 04](https://shortsevolve.com/magazine/shorts-ad-video-15-language-showroom-cost-2026.html) (Korean) for the full comparison, [Column 10](https://shortsevolve.com/magazine/shorts-ad-production-preparation-checklist-2026.html) (Korean) for what to prepare before ordering, [Column 03](https://shortsevolve.com/magazine/how-ai-assistants-recommend-b2b-brands-clinics.html) (English) for the five axes, and [the 15-language AI chat & booking assistant](https://shortsevolve.com/chatbot/?lang=en) for the answering half of the same 15 languages.
 
