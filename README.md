@@ -4,6 +4,8 @@
 
 This repository documents the public implementation behind the Shorts Evolve global guide and live demo showroom. The pages and structured data described here are live at:
 
+> **Current product lineup (December 28, 2026 · pre-open, grand opening January 1, 2027)** — [SHORTS EVOLVE 2027 showcase (15 languages)](https://github.com/shortsevolve/shorts-evolve-showcase) · [Crystal Complete](https://shortsevolve.com/crystal/) ₩10,000 (15-language 3D video digital business card + 8-link hub + phone app) · [Evolve Talk](https://shortsevolve.com/talk/) ₩9,800/month (24/7 15-language reply assistant + real-time 1:1 interpreter) · [Custom Logo + 5-Second 3D Motion Logo](https://shortsevolve.com/logo/) ₩10,000 · [Year-end 0-won gift until December 31, 2026 (local midnight)](https://shortsevolve.com/friends/) with code 「친구」 (FRIEND) · [Search visibility report](https://shortsevolve.com/check/). Documents below describe earlier stages of the site and are kept as an archive.
+
 | What | URL |
 |---|---|
 | Canonical column — English | https://shortsevolve.com/global/guide/irreplaceable-ai-geo-showroom.html |
